@@ -1,0 +1,1753 @@
+{
+  "format": "singles",
+  "source": "https://ph.baseline.live/matches/63051df7-d04e-42d2-9ead-917bc249f080",
+  "referenceSHA256": "81ed5e0132558a271681749e34a8a6449371b4585d3a0dacd496352b66abef66",
+  "games": [
+    {
+      "game": 1,
+      "score": [
+        11,
+        5
+      ],
+      "winner": "A",
+      "rallies": 34
+    },
+    {
+      "game": 2,
+      "score": [
+        1,
+        11
+      ],
+      "winner": "B",
+      "rallies": 24
+    },
+    {
+      "game": 3,
+      "score": [
+        5,
+        11
+      ],
+      "winner": "B",
+      "rallies": 43
+    }
+  ],
+  "rallies": [
+    {
+      "game": 1,
+      "time": 35,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        0,
+        0
+      ],
+      "scoreAfter": [
+        1,
+        0
+      ]
+    },
+    {
+      "game": 1,
+      "time": 50.25,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        1,
+        0
+      ],
+      "scoreAfter": [
+        2,
+        0
+      ]
+    },
+    {
+      "game": 1,
+      "time": 68.25,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        2,
+        0
+      ],
+      "scoreAfter": [
+        3,
+        0
+      ]
+    },
+    {
+      "game": 1,
+      "time": 85.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        3,
+        0
+      ],
+      "scoreAfter": [
+        4,
+        0
+      ]
+    },
+    {
+      "game": 1,
+      "time": 110.25,
+      "timeConfidence": "medium",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        4,
+        0
+      ],
+      "scoreAfter": [
+        4,
+        0
+      ]
+    },
+    {
+      "game": 1,
+      "time": 125,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        4,
+        0
+      ],
+      "scoreAfter": [
+        4,
+        0
+      ]
+    },
+    {
+      "game": 1,
+      "time": 153.25,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        4,
+        0
+      ],
+      "scoreAfter": [
+        5,
+        0
+      ]
+    },
+    {
+      "game": 1,
+      "time": 171,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        5,
+        0
+      ],
+      "scoreAfter": [
+        6,
+        0
+      ]
+    },
+    {
+      "game": 1,
+      "time": 186.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        6,
+        0
+      ],
+      "scoreAfter": [
+        7,
+        0
+      ]
+    },
+    {
+      "game": 1,
+      "time": 265.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        7,
+        0
+      ],
+      "scoreAfter": [
+        8,
+        0
+      ]
+    },
+    {
+      "game": 1,
+      "time": 281.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        8,
+        0
+      ],
+      "scoreAfter": [
+        8,
+        0
+      ]
+    },
+    {
+      "game": 1,
+      "time": 297.75,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        8,
+        0
+      ],
+      "scoreAfter": [
+        8,
+        1
+      ]
+    },
+    {
+      "game": 1,
+      "time": 318,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        8,
+        1
+      ],
+      "scoreAfter": [
+        8,
+        1
+      ]
+    },
+    {
+      "game": 1,
+      "time": 340,
+      "timeConfidence": "medium",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        8,
+        1
+      ],
+      "scoreAfter": [
+        8,
+        1
+      ]
+    },
+    {
+      "game": 1,
+      "time": 368.75,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        8,
+        1
+      ],
+      "scoreAfter": [
+        8,
+        2
+      ]
+    },
+    {
+      "game": 1,
+      "time": 402.5,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        8,
+        2
+      ],
+      "scoreAfter": [
+        8,
+        2
+      ]
+    },
+    {
+      "game": 1,
+      "time": 420.5,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        8,
+        2
+      ],
+      "scoreAfter": [
+        8,
+        2
+      ]
+    },
+    {
+      "game": 1,
+      "time": 435.75,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        8,
+        2
+      ],
+      "scoreAfter": [
+        8,
+        3
+      ]
+    },
+    {
+      "game": 1,
+      "time": 461.5,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        8,
+        3
+      ],
+      "scoreAfter": [
+        8,
+        3
+      ]
+    },
+    {
+      "game": 1,
+      "time": 488.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        8,
+        3
+      ],
+      "scoreAfter": [
+        9,
+        3
+      ]
+    },
+    {
+      "game": 1,
+      "time": 515.25,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        9,
+        3
+      ],
+      "scoreAfter": [
+        10,
+        3
+      ]
+    },
+    {
+      "game": 1,
+      "time": 534.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        10,
+        3
+      ],
+      "scoreAfter": [
+        10,
+        3
+      ]
+    },
+    {
+      "game": 1,
+      "time": 556.5,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        10,
+        3
+      ],
+      "scoreAfter": [
+        10,
+        3
+      ]
+    },
+    {
+      "game": 1,
+      "time": 582.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        10,
+        3
+      ],
+      "scoreAfter": [
+        10,
+        3
+      ]
+    },
+    {
+      "game": 1,
+      "time": 605.75,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        10,
+        3
+      ],
+      "scoreAfter": [
+        10,
+        4
+      ]
+    },
+    {
+      "game": 1,
+      "time": 621,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        10,
+        4
+      ],
+      "scoreAfter": [
+        10,
+        5
+      ]
+    },
+    {
+      "game": 1,
+      "time": 651,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        10,
+        5
+      ],
+      "scoreAfter": [
+        10,
+        5
+      ]
+    },
+    {
+      "game": 1,
+      "time": 671,
+      "timeConfidence": "medium",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        10,
+        5
+      ],
+      "scoreAfter": [
+        10,
+        5
+      ]
+    },
+    {
+      "game": 1,
+      "time": 693.75,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        10,
+        5
+      ],
+      "scoreAfter": [
+        10,
+        5
+      ]
+    },
+    {
+      "game": 1,
+      "time": 719.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        10,
+        5
+      ],
+      "scoreAfter": [
+        10,
+        5
+      ]
+    },
+    {
+      "game": 1,
+      "time": 746.75,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        10,
+        5
+      ],
+      "scoreAfter": [
+        10,
+        5
+      ]
+    },
+    {
+      "game": 1,
+      "time": 779.25,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        10,
+        5
+      ],
+      "scoreAfter": [
+        10,
+        5
+      ]
+    },
+    {
+      "game": 1,
+      "time": 800.75,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        10,
+        5
+      ],
+      "scoreAfter": [
+        10,
+        5
+      ]
+    },
+    {
+      "game": 1,
+      "time": 844.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        10,
+        5
+      ],
+      "scoreAfter": [
+        11,
+        5
+      ]
+    },
+    {
+      "game": 2,
+      "time": 991.5,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        0,
+        0
+      ],
+      "scoreAfter": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1006.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        0
+      ],
+      "scoreAfter": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1023.25,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        0
+      ],
+      "scoreAfter": [
+        0,
+        1
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1045.75,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        1
+      ],
+      "scoreAfter": [
+        0,
+        2
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1065.25,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        2
+      ],
+      "scoreAfter": [
+        0,
+        3
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1096,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        3
+      ],
+      "scoreAfter": [
+        0,
+        4
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1186.75,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        0,
+        4
+      ],
+      "scoreAfter": [
+        0,
+        4
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1202.5,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        4
+      ],
+      "scoreAfter": [
+        0,
+        4
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1220.5,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        0,
+        4
+      ],
+      "scoreAfter": [
+        0,
+        4
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1243.75,
+      "timeConfidence": "medium",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        4
+      ],
+      "scoreAfter": [
+        0,
+        4
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1270.25,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        4
+      ],
+      "scoreAfter": [
+        0,
+        5
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1288,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        5
+      ],
+      "scoreAfter": [
+        0,
+        6
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1311.25,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        0,
+        6
+      ],
+      "scoreAfter": [
+        0,
+        6
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1336.25,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        6
+      ],
+      "scoreAfter": [
+        0,
+        6
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1375.75,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        6
+      ],
+      "scoreAfter": [
+        0,
+        7
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1401.25,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        7
+      ],
+      "scoreAfter": [
+        0,
+        8
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1425.75,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        0,
+        8
+      ],
+      "scoreAfter": [
+        0,
+        8
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1436.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        0,
+        8
+      ],
+      "scoreAfter": [
+        1,
+        8
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1466.75,
+      "timeConfidence": "medium",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        1,
+        8
+      ],
+      "scoreAfter": [
+        1,
+        8
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1488.75,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        1,
+        8
+      ],
+      "scoreAfter": [
+        1,
+        9
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1591.25,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        1,
+        9
+      ],
+      "scoreAfter": [
+        1,
+        10
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1603.75,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        1,
+        10
+      ],
+      "scoreAfter": [
+        1,
+        10
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1621.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        1,
+        10
+      ],
+      "scoreAfter": [
+        1,
+        10
+      ]
+    },
+    {
+      "game": 2,
+      "time": 1643.25,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        1,
+        10
+      ],
+      "scoreAfter": [
+        1,
+        11
+      ]
+    },
+    {
+      "game": 3,
+      "time": 1783.25,
+      "timeConfidence": "medium",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        0
+      ],
+      "scoreAfter": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 3,
+      "time": 1799,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        0,
+        0
+      ],
+      "scoreAfter": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 3,
+      "time": 1815,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        0
+      ],
+      "scoreAfter": [
+        0,
+        0
+      ]
+    },
+    {
+      "game": 3,
+      "time": 1829,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        0
+      ],
+      "scoreAfter": [
+        0,
+        1
+      ]
+    },
+    {
+      "game": 3,
+      "time": 1846.5,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        0,
+        1
+      ],
+      "scoreAfter": [
+        0,
+        1
+      ]
+    },
+    {
+      "game": 3,
+      "time": 1870,
+      "timeConfidence": "medium",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        0,
+        1
+      ],
+      "scoreAfter": [
+        0,
+        1
+      ]
+    },
+    {
+      "game": 3,
+      "time": 1899.5,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        0,
+        1
+      ],
+      "scoreAfter": [
+        0,
+        1
+      ]
+    },
+    {
+      "game": 3,
+      "time": 1926.25,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        0,
+        1
+      ],
+      "scoreAfter": [
+        1,
+        1
+      ]
+    },
+    {
+      "game": 3,
+      "time": 1958,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        1,
+        1
+      ],
+      "scoreAfter": [
+        2,
+        1
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2057.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        2,
+        1
+      ],
+      "scoreAfter": [
+        2,
+        1
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2073.5,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        2,
+        1
+      ],
+      "scoreAfter": [
+        2,
+        2
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2087.5,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        2,
+        2
+      ],
+      "scoreAfter": [
+        2,
+        2
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2113.25,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        2,
+        2
+      ],
+      "scoreAfter": [
+        2,
+        2
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2127.25,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        2,
+        2
+      ],
+      "scoreAfter": [
+        2,
+        2
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2152,
+      "timeConfidence": "medium",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        2,
+        2
+      ],
+      "scoreAfter": [
+        2,
+        2
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2180.5,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        2,
+        2
+      ],
+      "scoreAfter": [
+        2,
+        3
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2199.5,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        2,
+        3
+      ],
+      "scoreAfter": [
+        2,
+        4
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2296,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        2,
+        4
+      ],
+      "scoreAfter": [
+        2,
+        5
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2311.5,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "A",
+      "scoreBefore": [
+        2,
+        5
+      ],
+      "scoreAfter": [
+        2,
+        5
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2327.25,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        2,
+        5
+      ],
+      "scoreAfter": [
+        2,
+        5
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2347,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "A",
+      "winner": "B",
+      "scoreBefore": [
+        2,
+        5
+      ],
+      "scoreAfter": [
+        2,
+        6
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2445.5,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        2,
+        6
+      ],
+      "scoreAfter": [
+        2,
+        7
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2456.75,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        2,
+        7
+      ],
+      "scoreAfter": [
+        2,
+        7
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2472.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        2,
+        7
+      ],
+      "scoreAfter": [
+        3,
+        7
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2522.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        3,
+        7
+      ],
+      "scoreAfter": [
+        3,
+        7
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2538.5,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        3,
+        7
+      ],
+      "scoreAfter": [
+        3,
+        8
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2551.75,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        3,
+        8
+      ],
+      "scoreAfter": [
+        3,
+        8
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2579.5,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        3,
+        8
+      ],
+      "scoreAfter": [
+        3,
+        8
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2599.25,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        3,
+        8
+      ],
+      "scoreAfter": [
+        3,
+        9
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2616.5,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        3,
+        9
+      ],
+      "scoreAfter": [
+        3,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2635.25,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        3,
+        10
+      ],
+      "scoreAfter": [
+        3,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2665.75,
+      "timeConfidence": "medium",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        3,
+        10
+      ],
+      "scoreAfter": [
+        3,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2690.75,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        3,
+        10
+      ],
+      "scoreAfter": [
+        3,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2712.75,
+      "timeConfidence": "medium",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        3,
+        10
+      ],
+      "scoreAfter": [
+        3,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2735.25,
+      "timeConfidence": "medium",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        3,
+        10
+      ],
+      "scoreAfter": [
+        3,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2760.5,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        3,
+        10
+      ],
+      "scoreAfter": [
+        3,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2783.75,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        3,
+        10
+      ],
+      "scoreAfter": [
+        3,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2844.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        3,
+        10
+      ],
+      "scoreAfter": [
+        4,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2865.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        4,
+        10
+      ],
+      "scoreAfter": [
+        4,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2890.25,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        4,
+        10
+      ],
+      "scoreAfter": [
+        4,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 2916.75,
+      "timeConfidence": "high",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "A",
+      "scoreBefore": [
+        4,
+        10
+      ],
+      "scoreAfter": [
+        5,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 3017,
+      "timeConfidence": "medium",
+      "server": "A",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        5,
+        10
+      ],
+      "scoreAfter": [
+        5,
+        10
+      ]
+    },
+    {
+      "game": 3,
+      "time": 3038.25,
+      "timeConfidence": "high",
+      "server": "B",
+      "serverNumber": 1,
+      "near": "B",
+      "winner": "B",
+      "scoreBefore": [
+        5,
+        10
+      ],
+      "scoreAfter": [
+        5,
+        11
+      ]
+    }
+  ]
+}

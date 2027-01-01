@@ -1,0 +1,594 @@
+.live-link {
+  width: 100%;
+  text-align: left;
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 15px 22px;
+  color: #f2fcf9;
+  border-radius: 16px;
+  border: 1px solid #30554d;
+  background: linear-gradient(100deg, #173831, #102623 48%, #152225);
+}
+.live-link:hover {
+  border-color: #7adabe;
+}
+.live-link-icon {
+  display: grid;
+  place-items: center;
+  color: #9cf8d9;
+  background: #215347;
+  width: 46px;
+  height: 46px;
+  flex: none;
+  border-radius: 50%;
+}
+.live-link-icon svg.lucide {
+  width: 24px;
+  height: 24px;
+}
+.live-link b,
+.live-link small {
+  display: block;
+}
+.live-link b {
+  font-size: 18px;
+}
+.live-link small {
+  color: #adcbc3;
+  margin-top: 2px;
+}
+.live-link > .lucide {
+  margin-left: auto;
+  color: #9cf8d9;
+}
+.live-bars {
+  width: 88px;
+  stroke: #83e4c9;
+  stroke-width: 3;
+  stroke-linecap: round;
+  margin-left: auto;
+}
+.live-bars + .lucide {
+  margin-left: 12px;
+}
+.lc {
+  max-width: 1090px;
+  margin: auto;
+}
+.lc-head,
+.lc-head > span,
+.lc-heading,
+.lc-state,
+.lc-test,
+.lc-instruction,
+.lc-bottom span:first-child,
+.lc-said {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.lc-head {
+  margin-bottom: 20px;
+  gap: 20px;
+}
+.lc-head .link {
+  align-self: center;
+  color: #abcdc3;
+}
+.lc-head h1 {
+  font-size: 25px;
+}
+.lc-head > span {
+  margin-left: auto;
+  color: var(--lime);
+  font:
+    700 23px ui-monospace,
+    monospace;
+}
+.lc-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(360px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.lc-panel,
+.lc-setup {
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid var(--edge);
+  background: #141d22;
+  min-width: 0;
+}
+.lc-heading {
+  padding: 15px 20px;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 14px;
+}
+.lc-state {
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  color: #aed0c8;
+  gap: 8px;
+}
+.lc-state i {
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  border-radius: 50%;
+}
+.lc-state.active {
+  color: var(--lime);
+}
+.lc-state.finished {
+  color: #81e5d6;
+}
+.lc-image {
+  background:
+    radial-gradient(ellipse, #20423e, transparent 73%), linear-gradient(#213430 1px, transparent 1px),
+    linear-gradient(90deg, #213430 1px, transparent 1px), #0b161b;
+  background-size:
+    100% 100%,
+    32px 32px,
+    32px 32px,
+    auto;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.lc-guide {
+  display: block;
+  width: 100%;
+  max-height: 410px;
+}
+.lc-filming {
+  background: #070c0f;
+  min-height: 130px;
+}
+.lc-feed {
+  position: relative;
+  width: 100%;
+  max-height: 56dvh;
+}
+.lc-feed.reverse {
+  transform: scaleX(-1);
+}
+.lc-feed video,
+.lc-feed svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+.lc-loading {
+  position: absolute;
+  background: #0b191eea;
+  border-radius: 12px;
+  padding: 12px 20px;
+  color: #bcddd6;
+}
+.lc-camera-start {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-top: 7px;
+  color: #c9dcdf;
+  font-size: 13px;
+}
+.lc-camera-start button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 0 11px;
+  border: 1px solid #649c8e;
+  border-radius: 8px;
+  background: #1c443b;
+  color: #b3f7dc;
+  font-size: 13px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.lc-camera-start button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 1px;
+}
+.lc-camera-beats {
+  padding: 10px 12px 0;
+}
+.lc-rhythm-note {
+  display: block;
+  padding-top: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #b6d8d2;
+}
+.lc-instruction {
+  padding: 18px 20px;
+  gap: 14px;
+}
+.lc-instruction .lucide {
+  width: 27px;
+  height: 27px;
+  color: #90ebd3;
+}
+.lc-instruction b {
+  font-size: 20px;
+}
+.lc-instruction p {
+  font-size: 14px;
+  margin-top: 3px;
+}
+.lc-turn-audio {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  margin-top: 3px;
+}
+.lc-turn-audio .link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 40px;
+  padding: 4px 0;
+  color: #96ebd6;
+  font-size: 14px;
+}
+.lc-turn-audio .link .lucide {
+  width: 17px;
+  height: 17px;
+}
+.lc-turn-audio small {
+  color: #afc6c8;
+  font-size: 12px;
+}
+.lc-panel progress {
+  height: 5px;
+  border-radius: 0;
+  display: block;
+}
+.lc-setup {
+  padding: 22px;
+  display: grid;
+  gap: 20px;
+}
+.lc-setup > div {
+  min-width: 0;
+}
+.lc-setup h3 {
+  font-size: 18px;
+}
+.lc-options {
+  display: flex;
+  margin: 13px 0 10px;
+  background: #0c1217;
+  padding: 4px;
+  border-radius: 11px;
+  gap: 4px;
+}
+.lc-options button {
+  border-radius: 8px;
+  min-height: 42px;
+  flex: 1;
+  color: #b6c3cd;
+  font-size: 14px;
+  font-weight: 600;
+}
+.lc-options button[aria-pressed='true'] {
+  color: #102b23;
+  background: #91ecd2;
+}
+.lc-reference,
+.lc-paced {
+  background: #122a2b;
+  border: 1px solid #375956;
+  border-radius: 14px;
+  padding: 10px 14px 12px;
+  display: grid;
+  gap: 5px;
+}
+.lc-paced > div,
+.lc-paced b,
+.lc-count {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.lc-paced > div {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.lc-paced b {
+  font-size: 15px;
+  color: #c1f864;
+}
+.lc-paced .link {
+  padding: 6px 0;
+  color: #a2efd5;
+  font-size: 14px;
+}
+.lc-paced .link svg {
+  width: 16px;
+  height: 16px;
+}
+.lc-paced p {
+  margin: 0;
+  line-height: 1.55;
+  font-size: 15px;
+  color: white;
+}
+.lc-paced small {
+  font-size: 13px;
+  line-height: 1.4;
+  color: #a9c6c5;
+}
+.lc-count span {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  height: 34px;
+  border: 1px solid #425558;
+  color: #adbfc1;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.lc-count [data-completed='true'] {
+  background: #1b4e48;
+  border-color: #2f6f64;
+  color: #b4f5dc;
+}
+.lc-count [data-current='true'] {
+  background: #c0f65a;
+  color: #172420;
+  border-color: #c0f65a;
+}
+.lc-goal {
+  font-size: 14px;
+  margin-top: 8px;
+  padding: 10px 12px;
+  background: #122a2b;
+  border-radius: 10px;
+  color: #d1ecec;
+}
+.lc-reference .link {
+  display: block;
+  color: #93edd2;
+  min-height: 38px;
+}
+.lc-setup p {
+  font-size: 14px;
+  color: #b4c8ce;
+}
+.lc-choices,
+.lc-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.lc-choices select {
+  font-size: 15px;
+  min-height: 45px;
+  padding: 9px;
+}
+.lc-setup .btn {
+  border-radius: 10px;
+}
+.lc-test {
+  gap: 14px;
+}
+.lc-test .btn {
+  flex-shrink: 0;
+  color: #a9f5dc;
+  padding-inline: 12px;
+}
+.lc-bottom {
+  display: grid;
+  margin: 20px 3px;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+.lc-bottom span:first-child {
+  color: #c3d4d9;
+  font-weight: 600;
+}
+.lc-numbers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  gap: 4px;
+}
+.lc-numbers strong {
+  display: block;
+  font-size: clamp(17px, 2vw, 23px);
+  margin-top: 5px;
+  font-variant-numeric: tabular-nums;
+}
+.lc-numbers > div + div {
+  border-left: 1px solid #34444b;
+}
+.lc-numbers > div:nth-child(2) strong {
+  color: var(--lime);
+}
+.lc-said {
+  border-top: 1px solid #304148;
+  padding-top: 16px;
+  font-size: 14px;
+  color: #95e7d1;
+}
+.lc-stop {
+  background: #52292b;
+  border-color: #8c4046;
+  color: #ffd2ce;
+}
+.lc-notice {
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  border: 1px solid #665539;
+  background: #28241b;
+  color: #ffdf9b;
+}
+.lc-done {
+  padding-block: 55px;
+  background: #102423e6;
+  text-align: center;
+  width: 100%;
+}
+.lc-done .lucide {
+  width: 44px;
+  height: 44px;
+  color: var(--lime);
+  margin-bottom: 12px;
+}
+.lc-done p {
+  margin-top: 6px;
+}
+@media (max-width: 880px) {
+  .lc {
+    max-width: 620px;
+  }
+  .lc-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .lc-guide {
+    max-height: 25dvh;
+  }
+  .lc-setup {
+    padding: 17px;
+    gap: 15px;
+  }
+  .lc-feed {
+    max-height: 39dvh;
+  }
+  .lc-heading {
+    padding: 11px 15px;
+  }
+  .lc-instruction {
+    padding: 12px 15px;
+    gap: 10px;
+  }
+  .lc-instruction b {
+    font-size: 17px;
+  }
+  .lc-instruction p {
+    font-size: 13px;
+    margin-top: 1px;
+  }
+  .lc-head {
+    margin-bottom: 14px;
+    gap: 12px;
+  }
+  .lc-head h1 {
+    font-size: 21px;
+  }
+  .lc-head > span {
+    font-size: 20px;
+  }
+  .lc-running {
+    gap: 10px;
+    padding: 13px;
+  }
+  .lc-actions .btn {
+    padding: 10px 5px;
+  }
+  .lc-options {
+    margin: 8px 0;
+  }
+  .lc-choices {
+    gap: 10px;
+  }
+  .live-link {
+    padding: 14px;
+    gap: 11px;
+  }
+  .live-link b {
+    font-size: 16px;
+  }
+  .live-link small {
+    font-size: 12px;
+  }
+  .live-bars {
+    display: none;
+  }
+  .live-link > .lucide {
+    margin-left: auto;
+  }
+  .live-link-icon {
+    width: 39px;
+    height: 39px;
+  }
+}
+@media (max-width: 420px) {
+  .lc-setup {
+    padding: 13px;
+  }
+  .lc-choices select {
+    font-size: 14px;
+    padding-inline: 6px;
+  }
+  .lc-setup .btn.big {
+    font-size: 15px;
+    padding-inline: 5px;
+  }
+  .lc-test {
+    gap: 9px;
+  }
+  .lc-test small {
+    font-size: 12px;
+  }
+  .lc-test .btn {
+    font-size: 13px;
+    padding: 8px;
+  }
+  .lc-options button {
+    font-size: 13px;
+  }
+  .lc-heading {
+    font-size: 13px;
+  }
+  .lc-said {
+    font-size: 13px;
+  }
+  .lc-guide {
+    max-height: 20dvh;
+  }
+}
+@media (max-width: 760px) {
+  body:has(.lc) .head nav {
+    display: none;
+  }
+  main:has(.lc) {
+    padding-top: 12px;
+    padding-bottom: max(20px, env(safe-area-inset-bottom));
+  }
+  .lc-guide {
+    max-height: clamp(122px, calc(100dvh - 711px), 188px);
+  }
+  .lc-head {
+    margin-bottom: 8px;
+  }
+  .lc-setup {
+    gap: 12px;
+  }
+  .lc-choices label {
+    gap: 4px;
+  }
+  .lc-setup p {
+    line-height: 1.55;
+  }
+  .lc-panel .lc-instruction {
+    padding-block: 9px;
+  }
+  .lc-feed {
+    max-height: min(39dvh, max(170px, calc(100dvh - 500px)));
+  }
+}

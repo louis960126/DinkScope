@@ -1,0 +1,136 @@
+.wrist-path {
+  width: 100%;
+  min-width: 0;
+  color: #d7e6e7;
+  font-variant-numeric: tabular-nums;
+  container-type: inline-size;
+}
+.wp-legend,
+.wp-legend span,
+.wp-reading,
+.wp-control {
+  display: flex;
+  align-items: center;
+}
+.wp-legend {
+  gap: 17px;
+  font-size: 13px;
+  padding-bottom: 9px;
+}
+.wp-legend span {
+  gap: 6px;
+  white-space: nowrap;
+}
+.wp-legend i {
+  width: 15px;
+  height: 3px;
+  position: relative;
+  border-radius: 3px;
+}
+.wp-legend .wp-band {
+  height: 11px;
+  background: #203c54;
+  border: 1px dashed #84bcf6;
+}
+.wp-draw {
+  background: #7bf1db;
+}
+.wp-send {
+  background: #ffc26f;
+}
+.wp-draw::before,
+.wp-send::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  position: absolute;
+  top: -2px;
+  left: 4px;
+  background: inherit;
+}
+.wp-draw::before {
+  border-radius: 50%;
+}
+.wrist-path > svg {
+  display: block;
+  width: 100%;
+  max-height: 253px;
+  background: #0b1921;
+  border-radius: 12px;
+}
+.wp-note {
+  color: #a7c2d4;
+  font-size: 13px;
+  margin-top: 7px;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.wp-reading {
+  font-size: 13px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding-top: 7px;
+}
+.wp-reading span,
+.wp-reading b {
+  white-space: nowrap;
+}
+.wp-reading b {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.wp-reading b::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  margin-inline: 2px;
+  border-radius: 50%;
+  background: currentColor;
+  border: 2px solid #0a1c22;
+  box-shadow: 0 0 0 1.5px #fff;
+}
+.wp-control {
+  padding-top: 5px;
+  gap: 10px;
+}
+.wp-control button {
+  width: 39px;
+  height: 39px;
+  flex: none;
+  border-radius: 10px;
+  border: 1px solid #31434b;
+  background: #1b2a32;
+  color: #d7e9e6;
+}
+.wp-control button:hover:not(:disabled) {
+  background: #254141;
+}
+.wp-control button svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+.wp-control input[type='range'] {
+  min-width: 0;
+  flex: 1;
+  margin: 0;
+  height: 37px;
+  cursor: pointer;
+  accent-color: #bff65a;
+}
+@container (max-width: 315px) {
+  .wp-reading,
+  .wp-legend,
+  .wp-note {
+    font-size: 12px;
+  }
+  .wp-legend {
+    gap: 12px;
+  }
+}

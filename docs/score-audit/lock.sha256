@@ -1,0 +1,14 @@
+495629dd5dd2dd5058a155c2e5cefa1aa5e6f7d262898d27c50261e9868ba01a  singles-predictions.json
+38572430c143ac0fa4ed0eafe86bb754b898dbddbccf57b354617b659e1b500b  doubles-predictions.json
+4ebd05a157862fcf1682d474c5b07068a773b48a40594303619e5f2b93157004  ../../scripts/score-predict.mjs
+57f95fee7bbf63788d4768349acceda0c87e1209915c373c2184d1e438139f73  ../../scripts/mask-broadcast.py
+4f4dbd0b296912c5421732b1dbd20856dda7acf694a5d436f3ce5c3fad6838c3  ../../scripts/observe-serves.py
+c42b82d5ff17837f1b86725301ae87285b6351a69f1caa682f4a0cdf6c83fa16  ../../tests/score-blind.mjs
+4436b4986d408378ca503fe57a65b41b90a06ee56932129af87c5b301f4ccb83  ../../src/matchScore.ts
+b4de8a7f63d7a1911618e22a4f718249bfede1145d46d6bb65422cbab96720c3  ../../src/matchSkill.ts
+03f49b6cbf729b8b9df4bd2ac392b5d38879889d7861a330a8bfbd5941a6b415  ../../src/matchPose.ts
+cd5bf15ab91e4860dcf55a8fd915a36d82de5a24e97b02afb6b3bf53642ca5df  ../../src/matchPlayers.ts
+3147912381d4ce66077bb2c08cf400004e51be33492f46f14b816423f84df035  ../../src/matchDecode.ts
+7956ed7d105a98521057aa03a2de0072f4db5dbcbfe03a902a191e40e404c845  ../../src/matchBall.ts
+59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a  ../../models/pose_landmarker_lite.task
+4b59100025bea1235a84c1038879a6cccc9f6c49f5e41144e91e74d99e780993  ../../models/efficientdet_lite0.tflite

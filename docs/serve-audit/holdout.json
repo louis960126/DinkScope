@@ -1,0 +1,510 @@
+{
+  "input": {
+    "key": "holdout",
+    "format": "doubles",
+    "corners": [
+      {
+        "x": 0.309375,
+        "y": 0.3138888888888889
+      },
+      {
+        "x": 0.6671875,
+        "y": 0.3138888888888889
+      },
+      {
+        "x": 0.8796875,
+        "y": 0.9722222222222222
+      },
+      {
+        "x": 0.1125,
+        "y": 0.975
+      }
+    ],
+    "digest": "ce3fcc6221944d01c5f484554ce1482bf98da23e4ba9193b0ddd8050138c912d",
+    "frames": 1920,
+    "visible": 1605,
+    "observations": [
+      {
+        "time": 16.5,
+        "start": 16.5,
+        "stop": 35.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 0
+      },
+      {
+        "time": 35.833333,
+        "start": 35.833333,
+        "stop": 44.833333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 0
+      },
+      {
+        "time": 51.666667,
+        "start": 51.666667,
+        "stop": 61.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 0
+      },
+      {
+        "time": 61.333333,
+        "start": 61.333333,
+        "stop": 84.666667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 0
+      },
+      {
+        "time": 99,
+        "start": 99,
+        "stop": 117.5,
+        "end": "far",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 1
+      },
+      {
+        "time": 138.333333,
+        "start": 138.333333,
+        "stop": 144.166667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 1
+      },
+      {
+        "time": 151.58333349999998,
+        "start": 150.58333349999998,
+        "stop": 171,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 181.4833335,
+        "start": 180.4833335,
+        "stop": 189.166667,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 205.5,
+        "start": 204.5,
+        "stop": 213,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 221,
+        "start": 220,
+        "stop": 239.666667,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 244,
+        "start": 244,
+        "stop": 252.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 0
+      },
+      {
+        "time": 266.5,
+        "start": 266.5,
+        "stop": 282.833333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 0
+      },
+      {
+        "time": 283.666667,
+        "start": 283.666667,
+        "stop": 293.333333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 0.706
+      }
+    ],
+    "duration": 320,
+    "mode": "WebCodecs"
+  },
+  "guide": {
+    "marks": [
+      {
+        "time": 16.5,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 35.833333,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 51.666667,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 61.333333,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 99,
+        "end": "far",
+        "relation": 1,
+        "uncertain": true
+      },
+      {
+        "time": 138.333333,
+        "end": "far",
+        "relation": 1,
+        "uncertain": true
+      },
+      {
+        "time": 151.58333349999998,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 181.4833335,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 205.5,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 221,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 244,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 266.5,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 283.666667,
+        "end": "far",
+        "relation": 0.706,
+        "uncertain": true
+      }
+    ],
+    "settings": {
+      "format": "doubles",
+      "firstNear": "A",
+      "target": 11,
+      "winBy": 2,
+      "bestOf": 3
+    }
+  },
+  "rows": [
+    {
+      "mark": {
+        "time": 16.5,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      "index": 0,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 35.833333,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      "index": 1,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 51.666667,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      "index": 2,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 61.333333,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      "index": 3,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "依發球輪次推測",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 99,
+        "end": "far",
+        "relation": 1,
+        "uncertain": true
+      },
+      "index": 4,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "依發球輪次推測",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 138.333333,
+        "end": "far",
+        "relation": 1,
+        "uncertain": true
+      },
+      "index": 5,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "依發球輪次推測",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 151.58333349999998,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 6,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 181.4833335,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 7,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 205.5,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 8,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "兩球後換隊，推測改二發",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 221,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 9,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 244,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      "index": 10,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 266.5,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      "index": 11,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 283.666667,
+        "end": "far",
+        "relation": 0.706,
+        "uncertain": true
+      },
+      "index": 12,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": null,
+      "reason": "沒有下一球",
+      "check": true
+    }
+  ],
+  "board": {
+    "rules": {
+      "format": "doubles",
+      "firstNear": "A",
+      "target": 11,
+      "winBy": 2,
+      "bestOf": 3,
+      "firstServe": "A",
+      "scoring": "sideout"
+    },
+    "rallies": [
+      {
+        "time": 16.5,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 35.833333,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 51.666667,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 61.333333,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 99,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 138.333333,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 151.58333349999998,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 181.4833335,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 205.5,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 221,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 244,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 266.5,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 283.666667,
+        "winner": null,
+        "candidate": null
+      }
+    ]
+  },
+  "alignment": {
+    "lead": 3,
+    "lag": 3,
+    "anchor": "time",
+    "sameGame": false
+  }
+}

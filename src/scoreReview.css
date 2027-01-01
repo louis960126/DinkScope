@@ -1,0 +1,54 @@
+/* Keep decisions beside the player on narrow screens, ahead of the overlay
+   toggles and editing tools. The normal playback controls stay available. */
+.mx-stage:has(> .mx-review) > :is(.mx-toggles, .mx-toggles ~ *, .mx-edit):not(.mx-review) {
+  order: 1;
+}
+.mx-review {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 7px;
+  padding: 10px 14px 4px;
+  border: 1px solid #405547;
+  border-radius: 14px;
+  background: #141f20;
+  font-variant-numeric: tabular-nums;
+}
+.mx-review > .between {
+  gap: 0 6px;
+}
+.mx-review > .between > small {
+  color: #bdc9cc;
+}
+.mx-review progress {
+  height: 4px;
+}
+.mx-review .link {
+  min-height: 42px;
+  color: #addffb;
+}
+.mx-review .btn {
+  border-radius: 10px;
+  padding-inline: 6px;
+}
+.mx-review-choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+.mx-review .mx-no-candidate {
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  background: #0d171a;
+  border-radius: 10px;
+  color: #d0dade;
+}
+@media (max-width: 480px) {
+  .mx-review {
+    padding-inline: 10px;
+    gap: 5px;
+  }
+  .mx-review > .between > small {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,3406 @@
+{
+  "input": {
+    "key": "s",
+    "format": "singles",
+    "corners": [
+      {
+        "x": 0.3911007025761124,
+        "y": 0.18333333333333332
+      },
+      {
+        "x": 0.5995316159250585,
+        "y": 0.18333333333333332
+      },
+      {
+        "x": 0.8067915690866511,
+        "y": 0.7541666666666667
+      },
+      {
+        "x": 0.19437939110070257,
+        "y": 0.7583333333333333
+      }
+    ],
+    "digest": "ca0d1bdcb88915325ca7b8376eadddec099f74fdf57a43dbc412b954fa45f96d",
+    "frames": 18308,
+    "visible": 5759,
+    "observations": [
+      {
+        "time": 34.73,
+        "start": 33.73,
+        "stop": 44,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 50.35,
+        "start": 50,
+        "stop": 58.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 68.35,
+        "start": 68,
+        "stop": 76.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 86.183,
+        "start": 85.833333,
+        "stop": 95.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 110.683,
+        "start": 110.333333,
+        "stop": 119.666667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 125.35,
+        "start": 125,
+        "stop": 139.833333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 154.897,
+        "start": 153.897,
+        "stop": 158.5,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 171.35,
+        "start": 171,
+        "stop": 176.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 186.397,
+        "start": 185.397,
+        "stop": 196.333333,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 265.683,
+        "start": 265.333333,
+        "stop": 277.666667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 281.85,
+        "start": 281.5,
+        "stop": 289.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 297.85,
+        "start": 297.5,
+        "stop": 303.166667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 318.35,
+        "start": 318,
+        "stop": 327,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 340.517,
+        "start": 340.166667,
+        "stop": 351.666667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 368.85,
+        "start": 368.5,
+        "stop": 374.333333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 403.183,
+        "start": 402.833333,
+        "stop": 415.833333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 420.85,
+        "start": 420.5,
+        "stop": 425.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 437.25,
+        "start": 436.25,
+        "stop": 445,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 461.683,
+        "start": 461.333333,
+        "stop": 473.833333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 489.183,
+        "start": 488.833333,
+        "stop": 496.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 515.517,
+        "start": 515.166667,
+        "stop": 521.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 535.183,
+        "start": 534.833333,
+        "stop": 544.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 558.583,
+        "start": 557.583,
+        "stop": 565.333333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 582.517,
+        "start": 582.166667,
+        "stop": 592.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 606.35,
+        "start": 606,
+        "stop": 610.166667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 621.35,
+        "start": 621,
+        "stop": 630.166667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 651.35,
+        "start": 651,
+        "stop": 660.166667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 672.183,
+        "start": 671.833333,
+        "stop": 678.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 694.183,
+        "start": 693.833333,
+        "stop": 705.833333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 720.517,
+        "start": 720.166667,
+        "stop": 730.5,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 750.917,
+        "start": 749.917,
+        "stop": 758.333333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 780.017,
+        "start": 779.666667,
+        "stop": 787.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 801.917,
+        "start": 800.917,
+        "stop": 812.833333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 844.517,
+        "start": 844.166667,
+        "stop": 852,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 991.683,
+        "start": 991.333333,
+        "stop": 1001.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1007.183,
+        "start": 1006.833333,
+        "stop": 1015.166667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1024.017,
+        "start": 1023.666667,
+        "stop": 1029.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1046.017,
+        "start": 1045.666667,
+        "stop": 1052.5,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1066.183,
+        "start": 1065.833333,
+        "stop": 1074,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1096.35,
+        "start": 1096,
+        "stop": 1110.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1186.517,
+        "start": 1186.166667,
+        "stop": 1193.666667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1203.417,
+        "start": 1202.417,
+        "stop": 1211.666667,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1220.85,
+        "start": 1220.5,
+        "stop": 1229.5,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1244.017,
+        "start": 1243.666667,
+        "stop": 1249.833333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1268.517,
+        "start": 1268.166667,
+        "stop": 1280.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 0
+      },
+      {
+        "time": 1288.183,
+        "start": 1287.833333,
+        "stop": 1294.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1312.683,
+        "start": 1312.333333,
+        "stop": 1319.666667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1336.517,
+        "start": 1336.166667,
+        "stop": 1345.666667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1375.517,
+        "start": 1375.166667,
+        "stop": 1387.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1402.397,
+        "start": 1401.397,
+        "stop": 1407.5,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1426.017,
+        "start": 1425.666667,
+        "stop": 1432.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1437.75,
+        "start": 1436.75,
+        "stop": 1445.833333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1466.517,
+        "start": 1466.166667,
+        "stop": 1472.666667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1489.183,
+        "start": 1488.833333,
+        "stop": 1494,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1591.35,
+        "start": 1591,
+        "stop": 1602.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1603.897,
+        "start": 1602.897,
+        "stop": 1613.5,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1622.35,
+        "start": 1622,
+        "stop": 1629,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1644.017,
+        "start": 1643.666667,
+        "stop": 1650.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1783.517,
+        "start": 1783.166667,
+        "stop": 1792.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1799.183,
+        "start": 1798.833333,
+        "stop": 1804.333333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1815.397,
+        "start": 1814.397,
+        "stop": 1822.833333,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1829.183,
+        "start": 1828.833333,
+        "stop": 1835.5,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1846.683,
+        "start": 1846.333333,
+        "stop": 1859.166667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1870.683,
+        "start": 1870.333333,
+        "stop": 1882.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1899.683,
+        "start": 1899.333333,
+        "stop": 1909.666667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1926.35,
+        "start": 1926,
+        "stop": 1939.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1958.017,
+        "start": 1957.666667,
+        "stop": 1963,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2057.23,
+        "start": 2056.23,
+        "stop": 2069.333333,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2074.017,
+        "start": 2073.666667,
+        "stop": 2078.666667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2088.25,
+        "start": 2087.25,
+        "stop": 2102.666667,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2113.183,
+        "start": 2112.833333,
+        "stop": 2121.666667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2128.35,
+        "start": 2128,
+        "stop": 2136,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2152.683,
+        "start": 2152.333333,
+        "stop": 2159.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2180.683,
+        "start": 2180.333333,
+        "stop": 2184.166667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 0
+      },
+      {
+        "time": 2200.017,
+        "start": 2199.666667,
+        "stop": 2205.833333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2296.35,
+        "start": 2296,
+        "stop": 2304,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2311.683,
+        "start": 2311.333333,
+        "stop": 2319.833333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2327.183,
+        "start": 2326.833333,
+        "stop": 2336.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2347.35,
+        "start": 2347,
+        "stop": 2355.166667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2445.23,
+        "start": 2444.23,
+        "stop": 2456.666667,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2458.397,
+        "start": 2457.397,
+        "stop": 2466.5,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2473.017,
+        "start": 2472.666667,
+        "stop": 2479.833333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2523.917,
+        "start": 2522.917,
+        "stop": 2527.666667,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2538.85,
+        "start": 2538.5,
+        "stop": 2543.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2552.017,
+        "start": 2551.666667,
+        "stop": 2563.666667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2579.683,
+        "start": 2579.333333,
+        "stop": 2586.166667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2600.183,
+        "start": 2599.833333,
+        "stop": 2606.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2617.017,
+        "start": 2616.666667,
+        "stop": 2623.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2635.183,
+        "start": 2634.833333,
+        "stop": 2646.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2665.517,
+        "start": 2665.166667,
+        "stop": 2676.5,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2690.683,
+        "start": 2690.333333,
+        "stop": 2704.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2712.683,
+        "start": 2712.333333,
+        "stop": 2728.166667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2735.517,
+        "start": 2735.166667,
+        "stop": 2748.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2760.85,
+        "start": 2760.5,
+        "stop": 2769,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2784.183,
+        "start": 2783.833333,
+        "stop": 2797,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2845.75,
+        "start": 2844.75,
+        "stop": 2853.833333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2866.517,
+        "start": 2866.166667,
+        "stop": 2874,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2890.35,
+        "start": 2890,
+        "stop": 2898.666667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2916.85,
+        "start": 2916.5,
+        "stop": 2924.666667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 3018.017,
+        "start": 3017.666667,
+        "stop": 3027.666667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 3039.183,
+        "start": 3038.833333,
+        "stop": 3045.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      }
+    ],
+    "duration": 3051.3,
+    "mode": "WebCodecs"
+  },
+  "guide": {
+    "marks": [
+      {
+        "time": 34.73,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 50.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 68.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 86.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 110.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 125.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 154.897,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 171.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 186.397,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 265.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 281.85,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 297.85,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 318.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 340.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 368.85,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 403.183,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 420.85,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 437.25,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 461.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 489.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 515.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 535.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 558.583,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 582.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 606.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 621.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 651.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 672.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 694.183,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 720.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 750.917,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 780.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 801.917,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 844.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 991.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1007.183,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1024.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1046.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1066.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1096.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1186.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1203.417,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1220.85,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1244.017,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1268.517,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 1288.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1312.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1336.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1375.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1402.397,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1426.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1437.75,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1466.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1489.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1591.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1603.897,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1622.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1644.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1783.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1799.183,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1815.397,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1829.183,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1846.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1870.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1899.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1926.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1958.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2057.23,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2074.017,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2088.25,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2113.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2128.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2152.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2180.683,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 2200.017,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2296.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2311.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2327.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2347.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2445.23,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2458.397,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2473.017,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2523.917,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2538.85,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2552.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2579.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2600.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2617.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2635.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2665.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2690.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2712.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2735.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2760.85,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2784.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2845.75,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2866.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2890.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2916.85,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 3018.017,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 3039.183,
+        "end": "near",
+        "relation": 0
+      }
+    ],
+    "settings": {
+      "format": "singles",
+      "firstNear": "A",
+      "target": 11,
+      "winBy": 1,
+      "bestOf": 3
+    }
+  },
+  "rows": [
+    {
+      "mark": {
+        "time": 34.73,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 0,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 50.35,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 1,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 68.35,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 2,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 86.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 3,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 110.683,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 4,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 125.35,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 5,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 154.897,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 6,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 171.35,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 7,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 186.397,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 8,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 265.683,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 9,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 281.85,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 10,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 297.85,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 11,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 318.35,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 12,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 340.517,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 13,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 368.85,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 14,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 403.183,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 15,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 420.85,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 16,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 437.25,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 17,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 461.683,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 18,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 489.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 19,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 515.517,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 20,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 535.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 21,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 558.583,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 22,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 582.517,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 23,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 606.35,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 24,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 621.35,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 25,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 651.35,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 26,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 672.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 27,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 694.183,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 28,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 720.517,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 29,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 750.917,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 30,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 780.017,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 31,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 801.917,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 32,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 844.517,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 33,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "推測局末，請確認",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 991.683,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 34,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "turn": "game",
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1007.183,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 35,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1024.017,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 36,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1046.017,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 37,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1066.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 38,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1096.35,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 39,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1186.517,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 40,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1203.417,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 41,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1220.85,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 42,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1244.017,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 43,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 1268.517,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      "index": 44,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 1288.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 45,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1312.683,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 46,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1336.517,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 47,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1375.517,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 48,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1402.397,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 49,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1426.017,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 50,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1437.75,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 51,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1466.517,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 52,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1489.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 53,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1591.35,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 54,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1603.897,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 55,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1622.35,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 56,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1644.017,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 57,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "推測局末，請確認",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 1783.517,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 58,
+      "server": "A",
+      "near": "A",
+      "game": 3,
+      "turn": "game",
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1799.183,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 59,
+      "server": "B",
+      "near": "A",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1815.397,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 60,
+      "server": "A",
+      "near": "A",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1829.183,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 61,
+      "server": "B",
+      "near": "A",
+      "game": 3,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1846.683,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 62,
+      "server": "B",
+      "near": "A",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1870.683,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 63,
+      "server": "A",
+      "near": "A",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1899.683,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 64,
+      "server": "B",
+      "near": "A",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1926.35,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 65,
+      "server": "A",
+      "near": "A",
+      "game": 3,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1958.017,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 66,
+      "server": "A",
+      "near": "A",
+      "game": 3,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2057.23,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 67,
+      "server": "A",
+      "near": "A",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2074.017,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 68,
+      "server": "B",
+      "near": "A",
+      "game": 3,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2088.25,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 69,
+      "server": "B",
+      "near": "A",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2113.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 70,
+      "server": "A",
+      "near": "A",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2128.35,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 71,
+      "server": "B",
+      "near": "A",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2152.683,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 72,
+      "server": "A",
+      "near": "A",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 2180.683,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      "index": 73,
+      "server": "B",
+      "near": "A",
+      "game": 3,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 2200.017,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 74,
+      "server": "B",
+      "near": "A",
+      "game": 3,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2296.35,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 75,
+      "server": "B",
+      "near": "A",
+      "game": 3,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2311.683,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 76,
+      "server": "B",
+      "near": "A",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2327.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 77,
+      "server": "A",
+      "near": "A",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2347.35,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 78,
+      "server": "B",
+      "near": "A",
+      "game": 3,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 2445.23,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 79,
+      "server": "B",
+      "near": "B",
+      "game": 3,
+      "turn": "swap",
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2458.397,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 80,
+      "server": "B",
+      "near": "B",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2473.017,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 81,
+      "server": "A",
+      "near": "B",
+      "game": 3,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2523.917,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 82,
+      "server": "A",
+      "near": "B",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2538.85,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 83,
+      "server": "B",
+      "near": "B",
+      "game": 3,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2552.017,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 84,
+      "server": "B",
+      "near": "B",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2579.683,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 85,
+      "server": "A",
+      "near": "B",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2600.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 86,
+      "server": "B",
+      "near": "B",
+      "game": 3,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2617.017,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 87,
+      "server": "B",
+      "near": "B",
+      "game": 3,
+      "candidate": "B",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2635.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 88,
+      "server": "B",
+      "near": "B",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2665.517,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 89,
+      "server": "A",
+      "near": "B",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2690.683,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 90,
+      "server": "B",
+      "near": "B",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2712.683,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 91,
+      "server": "A",
+      "near": "B",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2735.517,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 92,
+      "server": "B",
+      "near": "B",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2760.85,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 93,
+      "server": "A",
+      "near": "B",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2784.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 94,
+      "server": "B",
+      "near": "B",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2845.75,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 95,
+      "server": "A",
+      "near": "B",
+      "game": 3,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2866.517,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 96,
+      "server": "A",
+      "near": "B",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2890.35,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 97,
+      "server": "B",
+      "near": "B",
+      "game": 3,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2916.85,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 98,
+      "server": "A",
+      "near": "B",
+      "game": 3,
+      "candidate": "A",
+      "reason": "同隊續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 3018.017,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 99,
+      "server": "A",
+      "near": "B",
+      "game": 3,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 3039.183,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 100,
+      "server": "B",
+      "near": "B",
+      "game": 3,
+      "candidate": "B",
+      "reason": "推測局末，請確認",
+      "check": true
+    }
+  ],
+  "board": {
+    "rules": {
+      "format": "singles",
+      "firstNear": "A",
+      "target": 11,
+      "winBy": 1,
+      "bestOf": 3,
+      "firstServe": "A",
+      "scoring": "sideout"
+    },
+    "rallies": [
+      {
+        "time": 34.73,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 50.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 68.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 86.183,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 110.683,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 125.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 154.897,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 171.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 186.397,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 265.683,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 281.85,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 297.85,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 318.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 340.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 368.85,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 403.183,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 420.85,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 437.25,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 461.683,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 489.183,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 515.517,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 535.183,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 558.583,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 582.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 606.35,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 621.35,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 651.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 672.183,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 694.183,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 720.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 750.917,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 780.017,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 801.917,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 844.517,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 991.683,
+        "winner": null,
+        "candidate": "A",
+        "near": "B"
+      },
+      {
+        "time": 1007.183,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1024.017,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1046.017,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1066.183,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1096.35,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1186.517,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1203.417,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1220.85,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1244.017,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1268.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1288.183,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1312.683,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1336.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1375.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1402.397,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1426.017,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1437.75,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1466.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1489.183,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1591.35,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1603.897,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1622.35,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1644.017,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1783.517,
+        "winner": null,
+        "candidate": "B",
+        "near": "A"
+      },
+      {
+        "time": 1799.183,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1815.397,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1829.183,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1846.683,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1870.683,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1899.683,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1926.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1958.017,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2057.23,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2074.017,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2088.25,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2113.183,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2128.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2152.683,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2180.683,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2200.017,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2296.35,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2311.683,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2327.183,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2347.35,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2445.23,
+        "winner": null,
+        "candidate": "B",
+        "near": "B"
+      },
+      {
+        "time": 2458.397,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2473.017,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2523.917,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2538.85,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2552.017,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2579.683,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2600.183,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2617.017,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2635.183,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2665.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2690.683,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2712.683,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2735.517,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2760.85,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2784.183,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2845.75,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2866.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2890.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2916.85,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 3018.017,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 3039.183,
+        "winner": null,
+        "candidate": "B"
+      }
+    ]
+  },
+  "alignment": {
+    "lead": 3,
+    "lag": 3,
+    "anchor": "time",
+    "sameGame": true
+  }
+}

@@ -1,0 +1,133 @@
+.ab-block {
+  min-width: 0;
+  scroll-margin-top: 22px;
+}
+.ab-block > small {
+  display: block;
+  margin: 5px 0;
+  line-height: 1.6;
+}
+.ab-row {
+  border-bottom: 1px solid var(--edge);
+}
+.ab-row:first-of-type {
+  border-top: 1px solid var(--edge);
+  margin-top: 12px;
+}
+.ab-row:last-of-type {
+  margin-bottom: 10px;
+}
+.ab-row > summary {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(74px, 1fr) minmax(24px, 1fr) 54px 15px;
+  list-style: none;
+  min-height: 48px;
+  gap: 7px;
+  padding: 7px 0;
+  font-size: 14px;
+}
+.ab-row > summary::-webkit-details-marker {
+  display: none;
+}
+.ab-row > summary svg {
+  color: var(--muted);
+}
+.ab-row[open] > summary svg {
+  transform: rotate(180deg);
+}
+.ab-score {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.ab-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--lime);
+}
+.ab-value.pending {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.ab-score small,
+.ab-info small {
+  display: block;
+  font-weight: 500;
+  font-size: 12px;
+}
+.ab-info small {
+  margin-top: 3px;
+}
+.ab-score .up {
+  color: #91ebd8;
+}
+.ab-score .down,
+.ab-detail .ab-caution {
+  color: #ffbe88;
+}
+.ab-track {
+  display: block;
+  overflow: hidden;
+  border-radius: 4px;
+  height: 7px;
+  background: #2a3841;
+}
+.ab-track i {
+  display: block;
+  height: 100%;
+  background: var(--lime);
+  border-radius: inherit;
+}
+.ab-match .ab-track i {
+  background: #6be8cf;
+}
+.ab-match .ab-value:not(.pending) {
+  color: #6be8cf;
+}
+.ab-match .ab-row > summary {
+  grid-template-columns: minmax(102px, 1.4fr) minmax(22px, 1fr) 54px 15px;
+}
+.ab-detail {
+  border-radius: 12px;
+  background: #0e161b;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+}
+.ab-detail p {
+  font-size: 14px;
+  margin: 0 0 8px;
+  color: #c6d1d7;
+}
+.ab-detail b {
+  color: #f2f5fa;
+}
+.ab-detail .link {
+  min-height: 40px;
+}
+.ab-detail .between {
+  gap: 4px 10px;
+}
+.ab-jump {
+  align-self: flex-start;
+}
+.skill {
+  scroll-margin-top: 32px;
+}
+.ab-block:focus {
+  outline: none;
+}
+@media (max-width: 380px) {
+  .ab-row > summary {
+    gap: 5px;
+  }
+  .ab-match .ab-row > summary {
+    grid-template-columns: minmax(89px, 1.4fr) minmax(16px, 1fr) 49px 15px;
+  }
+  .ab-value {
+    font-size: 14px;
+  }
+  .ab-detail {
+    padding: 10px;
+  }
+}

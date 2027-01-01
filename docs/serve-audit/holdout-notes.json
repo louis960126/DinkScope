@@ -1,0 +1,36 @@
+{
+  "source": "m-bestreset.mp4",
+  "method": "Manual frame review with original source scoreboard used as secondary evidence. Time denotes approximate serve contact or the first visible exchange when an edit cuts into play. End denotes approximate point termination. These are manual observations, not official match records.",
+  "partialFirstVisible": [
+    88.63,
+    194.33,
+    253.0
+  ],
+  "cutAtServeOrFollowThrough": [
+    61.3,
+    266.37
+  ],
+  "ambiguousLineCallWinners": [
+    88.63,
+    266.37
+  ],
+  "replaysExcluded": [
+    [
+      44.9,
+      50.73
+    ],
+    [
+      278.3,
+      282.97
+    ],
+    [
+      293.4,
+      305
+    ]
+  ],
+  "cautions": [
+    "The original edit omits points. Do not reconstruct a continuous score.",
+    "The selected exchanges strongly favor the near team. Compare to an always-near baseline.",
+    "Do not guess service for mid-exchange cuts or assign a winner to ambiguous line calls."
+  ]
+}

@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'"
+    />
+    <title>DinkScope 陪練試用室</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --text: #f5faf6;
+        --mute: #b0c4c6;
+        --bg: #091114;
+        --border: #2c4146;
+        --green: #bbf762;
+        --mint: #94ebd3;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: radial-gradient(ellipse 77% 42% at 50% 0%, #113329, transparent), var(--bg);
+        color: var(--text);
+        font:
+          16px/1.6 'Segoe UI',
+          'Microsoft JhengHei',
+          sans-serif;
+      }
+      main {
+        max-width: 1080px;
+        margin: auto;
+        padding: 0 24px;
+      }
+      header,
+      footer,
+      .links,
+      .row,
+      .head,
+      .app {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header {
+        padding: 23px 0 18px;
+        border-bottom: 1px solid var(--border);
+        font-size: 14px;
+        color: var(--mute);
+      }
+      .logo {
+        color: var(--text);
+        font-size: 24px;
+        font-weight: 760;
+        letter-spacing: -0.5px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .logo svg {
+        width: 35px;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(300px, 41%);
+        gap: 40px;
+        margin: 38px 0 18px;
+      }
+      .tag {
+        letter-spacing: 0.15em;
+        color: var(--mint);
+        font-weight: 700;
+        font-size: 14px;
+      }
+      h1 {
+        font-size: clamp(34px, 4.1vw, 52px);
+        letter-spacing: -0.035em;
+        line-height: 1.25;
+        margin: 13px 0 18px;
+      }
+      h1 span {
+        color: var(--green);
+      }
+      h2 {
+        font-size: 21px;
+        margin: 0;
+      }
+      p {
+        margin: 10px 0 16px;
+        color: var(--mute);
+      }
+      button,
+      a {
+        font: inherit;
+        color: inherit;
+        cursor: pointer;
+        touch-action: manipulation;
+      }
+      a {
+        color: var(--mint);
+        text-underline-offset: 4px;
+      }
+      button {
+        border: 1px solid var(--border);
+        background: #111e22;
+        text-align: left;
+        border-radius: 14px;
+        padding: 12px;
+      }
+      button:hover,
+      a.btn:hover {
+        border-color: var(--green);
+      }
+      :focus-visible {
+        outline: 3px solid var(--mint);
+        outline-offset: 3px;
+      }
+      .row,
+      .links {
+        justify-content: flex-start;
+      }
+      .btn {
+        display: inline-block;
+        background: #162527;
+        border: 1px solid var(--border);
+        padding: 11px 18px;
+        text-decoration: none;
+        font-weight: 700;
+        border-radius: 13px;
+        color: var(--text);
+      }
+      .hero .links {
+        gap: 8px;
+      }
+      .hero .links a {
+        font-size: 15px;
+        padding: 11px 13px;
+      }
+      .btn.main {
+        background: var(--green);
+        color: #132017;
+      }
+      .deck {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin: 12px 0 8px;
+      }
+      .deck b,
+      .deck small {
+        display: block;
+      }
+      .deck b {
+        font-size: 17px;
+      }
+      .deck small {
+        font-size: 14px;
+        margin-top: 4px;
+        color: var(--mute);
+      }
+      .deck i {
+        font-size: 13px;
+        color: var(--mint);
+        font-style: normal;
+        display: block;
+        letter-spacing: 0.12em;
+      }
+      [aria-pressed='true'] {
+        background: #153d32;
+        border-color: var(--mint);
+      }
+      [aria-pressed='true'] b {
+        color: var(--mint);
+      }
+      .screen {
+        padding: 13px 14px;
+        background: #0f2023;
+        border-radius: 25px;
+        border: 1px solid #35545a;
+        align-self: start;
+      }
+      video {
+        width: 100%;
+        display: block;
+        object-fit: contain;
+        background: #000;
+        height: clamp(420px, 66vh, 620px);
+        border-radius: 15px;
+      }
+      .screen .head {
+        margin-top: 8px;
+        font-size: 14px;
+      }
+      .screen .head a {
+        padding: 4px;
+      }
+      #now {
+        font-weight: 650;
+      }
+      #chapters {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 6px;
+        margin-top: 12px;
+      }
+      #chapters button,
+      #repeat,
+      #pace {
+        padding: 7px;
+        font-size: 14px;
+        border-radius: 10px;
+        min-height: 42px;
+        text-align: center;
+        color: var(--text);
+      }
+      #chapters button {
+        padding-inline: 3px;
+      }
+      #chapters time {
+        display: block;
+        color: var(--mint);
+        font-size: 12px;
+        font-variant-numeric: tabular-nums;
+      }
+      #chapters [aria-current],
+      #words [aria-current] {
+        background: #143d34;
+        border-color: var(--mint);
+      }
+      #repeat {
+        padding-inline: 11px;
+      }
+      #repeat[aria-pressed='true'] {
+        color: var(--green);
+        border-color: var(--green);
+      }
+      #repeat:disabled {
+        opacity: 0.6;
+        cursor: default;
+      }
+      #pace {
+        font: inherit;
+        background: #14282b;
+        border: 1px solid var(--border);
+      }
+      .screen .transport {
+        font-size: 14px;
+        color: var(--mute);
+        gap: 10px;
+        margin-top: 9px;
+      }
+      .screen.wide video {
+        height: auto;
+        aspect-ratio: 16 / 9;
+      }
+      .screen.wide #chapters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .deck time {
+        float: right;
+        font-size: 13px;
+        color: var(--mute);
+        font-variant-numeric: tabular-nums;
+      }
+      @media (max-width: 900px) {
+        #chapters {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 660px) {
+        #chapters {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        .screen:not(.wide) video {
+          height: clamp(255px, 53dvh, 550px);
+        }
+      }
+      #error {
+        color: #ffd5a2;
+      }
+      .voice {
+        margin: 23px 0 24px;
+        background: #112325;
+        padding: 14px 16px;
+        border-radius: 18px;
+      }
+      .voice small {
+        color: var(--mute);
+      }
+      audio {
+        width: 100%;
+        display: block;
+        margin-top: 11px;
+        height: 42px;
+      }
+      .voice b {
+        color: var(--mint);
+      }
+      details {
+        padding: 10px 0;
+        border-bottom: 1px solid var(--border);
+      }
+      summary {
+        color: var(--mint);
+        cursor: pointer;
+        font-weight: 650;
+        padding: 5px 0;
+      }
+      #words {
+        max-height: 280px;
+        overflow: auto;
+        margin-top: 8px;
+        display: grid;
+        gap: 5px;
+      }
+      #words button {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+      }
+      #words time {
+        color: var(--mint);
+        font-variant-numeric: tabular-nums;
+      }
+      #ear {
+        margin: 25px 0;
+        scroll-margin-top: 12px;
+        background: linear-gradient(115deg, #13382e, #101f24 72%);
+      }
+      #ear .note {
+        margin: 6px 0 15px;
+      }
+      #ear .links {
+        font-size: 14px;
+      }
+      #cueMode {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4px;
+        padding: 4px;
+        border-radius: 14px;
+        background: #091a1b;
+      }
+      #cueMode button {
+        min-height: 44px;
+        padding: 7px 16px;
+        text-align: center;
+        font-weight: 700;
+        color: var(--mute);
+        border: 0;
+        border-radius: 10px;
+        background: transparent;
+      }
+      #cueMode [aria-pressed='true'],
+      #swingSteps [aria-current] {
+        color: #0d271e;
+        background: var(--green);
+      }
+      #swingSteps {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 6px;
+        margin: 6px 0 14px;
+        padding: 0;
+        list-style: none;
+      }
+      #swingSteps li {
+        text-align: center;
+        font-weight: 700;
+        color: var(--mute);
+        background: #1d383a;
+        border-radius: 10px;
+        padding: 7px 0;
+        margin: 0;
+      }
+      #swingSteps small {
+        display: block;
+        font-size: 13px;
+      }
+      #sets {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 8px;
+        margin: 8px 0 12px;
+      }
+      #sets button {
+        font-weight: 600;
+        padding: 10px 12px;
+        border-radius: 12px;
+      }
+      #sets button time {
+        display: block;
+        font-weight: 500;
+        color: var(--mint);
+        font-size: 13px;
+      }
+      #sets [aria-current] {
+        background: #20483a;
+        border-color: var(--green);
+        color: var(--green);
+      }
+      #activeCue {
+        font-size: clamp(18px, 2.1vw, 25px);
+        font-weight: 700;
+        letter-spacing: 0.01em;
+      }
+      .countPanel {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 22px;
+        min-height: 76px;
+      }
+      .countPanel small {
+        color: var(--mint);
+        font-weight: 700;
+      }
+      #pulses {
+        display: flex;
+        gap: 5px;
+        margin-top: 5px;
+      }
+      #pulses i {
+        height: 6px;
+        width: 21px;
+        display: block;
+        border-radius: 5px;
+        background: #39564f;
+      }
+      #pulses i.past {
+        background: var(--green);
+      }
+      #ear .transport {
+        margin-top: 14px;
+        font-size: 14px;
+      }
+      #rhythm {
+        font: inherit;
+        color: var(--text);
+        padding: 5px;
+        background: #132425;
+        border: 1px solid #53716b;
+        border-radius: 8px;
+      }
+      @media (max-width: 480px) {
+        #cueMode {
+          width: 100%;
+        }
+        #cueMode button {
+          padding-inline: 5px;
+        }
+      }
+      @media (max-width: 1060px) {
+        #sets {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 6px;
+        }
+        #sets button {
+          font-size: 14px;
+          padding: 10px 3px;
+          text-align: center;
+        }
+        #activeCue {
+          width: 100%;
+          min-height: 2.7em;
+        }
+      }
+      section.practice {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin: 25px 0 10px;
+      }
+      .box {
+        padding: 22px;
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        background: #101c20;
+      }
+      .box h2 {
+        color: var(--green);
+      }
+      li {
+        margin: 7px 0;
+      }
+      ol {
+        padding-left: 23px;
+      }
+      .note,
+      footer {
+        font-size: 14px;
+        color: var(--mute);
+      }
+      footer {
+        padding: 16px 0 32px;
+        line-height: 1.8;
+      }
+      @media (max-width: 420px) {
+        #sets {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 780px) {
+        .hero {
+          grid-template-columns: minmax(0, 1fr) minmax(258px, 40%);
+          gap: 14px;
+        }
+        main {
+          padding: 0 15px;
+        }
+        .deck {
+          grid-template-columns: 1fr;
+        }
+        .deck b {
+          display: inline;
+        }
+        .deck i {
+          display: inline;
+          margin-right: 7px;
+        }
+        .deck small {
+          margin-left: 27px;
+        }
+        .screen {
+          position: sticky;
+          top: 12px;
+        }
+      }
+      @media (max-width: 660px) {
+        .hero,
+        section.practice {
+          display: block;
+        }
+        .hero {
+          margin-top: 24px;
+        }
+        .screen,
+        .box {
+          position: static;
+          margin-top: 14px;
+        }
+        .deck {
+          grid-template-columns: 1fr 1fr;
+          gap: 8px;
+        }
+        .deck small {
+          margin: 2px 0 0;
+        }
+        .deck i {
+          display: block;
+        }
+        .deck b {
+          font-size: 16px;
+        }
+        video {
+          height: min(66vh, 560px);
+        }
+        .logo {
+          font-size: 21px;
+        }
+        .logo svg {
+          width: 30px;
+        }
+        header {
+          font-size: 12px;
+          padding: 16px 0;
+        }
+        .voice {
+          margin: 16px 0;
+        }
+        .btn {
+          padding: 10px 13px;
+        }
+        .box {
+          padding: 17px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="logo">@@ICON@@ DinkScope</div>
+        <span>@@VERSION@@　／　內部試用</span>
+      </header>
+      <div class="hero">
+        <div>
+          <div class="tag">匹克球　·　即時陪練</div>
+          <h1>看清楚動作，<br /><span>跟著口令練。</span></h1>
+          <p>
+            跟著 AI
+            教練分解圖，從預備、拉拍、擊球練到送拍。選擇持拍手，戴上耳機聽台灣華語口令。想聽個人修正，請開啟「即時陪練」。
+          </p>
+          <div class="links">
+            <a class="btn main" href="@@NAME@@-form.html">跟練五拍 ↗</a>
+            <a class="btn" href="@@NAME@@-trainer.html">免安裝試三拍 ↗</a>
+            <a class="btn" href="#ear">耳機帶練 ↓</a>
+            <a class="btn" href="#practice">安裝說明 ↓</a>
+          </div>
+          <div class="voice">
+            <div class="head">
+              <b>Gemini 台灣華語女聲</b><a href="@@NAME@@-terms.html">用語對照與 82 句口令 ↗</a>
+            </div>
+            <audio aria-label="陪練口令試聽" controls preload="metadata" src="@@NAME@@-coach.mp3"></audio>
+          </div>
+          <h2>選一段實際操作</h2>
+          <div class="deck" role="group" aria-label="示範影片"></div>
+        </div>
+        <div class="screen" id="player">
+          <video
+            controls
+            playsinline
+            preload="metadata"
+            aria-label="試用影片"
+            src="@@NAME@@-rotation.mp4"
+          ></video>
+          <div class="head">
+            <span id="now" aria-live="polite"></span><a id="movie" href="@@NAME@@-rotation.mp4">另開影片 ↗</a>
+          </div>
+          <div id="chapters" role="group" aria-label="跳至影片段落"></div>
+          <div class="head transport">
+            <label
+              >速度
+              <select id="pace" aria-label="示範影片速度">
+                <option value=".5">0.5×</option>
+                <option value=".75">0.75×</option>
+                <option value="1" selected>1×</option>
+                <option value="1.25">1.25×</option>
+              </select>
+            </label>
+            <button id="repeat" type="button" aria-pressed="false" disabled>重複這段</button>
+          </div>
+          <div id="error" role="alert"></div>
+        </div>
+      </div>
+      <details>
+        <summary>展開逐句字幕，點一句跳到那一段</summary>
+        <div id="words"></div>
+        <div class="row"><a id="srt" href="@@NAME@@-rotation.zh-TW.srt" download>下載繁中字幕</a></div>
+      </details>
+      <section id="ear" class="box" aria-labelledby="ear-title">
+        <h2 id="ear-title">戴耳機，跟著空揮 30 拍</h2>
+        <p class="note">
+          每組練 5 拍，原速每 6 秒一拍。教練報數時先預備，再跟著 4 個口令完成一次揮拍。想聽動作修正，請開啟<a
+            href="@@NAME@@-trainer.html"
+            >即時陪練</a
+          >。
+        </p>
+        <div class="head">
+          <div id="cueMode" role="group" aria-label="耳機帶練口令">
+            <button type="button" data-mode="words" aria-pressed="true">中文口令</button>
+            <button type="button" data-mode="numbers" aria-pressed="false">數字口令</button>
+          </div>
+          <div class="links">
+            <a id="earMp3" href="@@NAME@@-earphone.mp3" download>下載中文口令 MP3</a>
+            <a id="earSrt" href="@@NAME@@-earphone.zh-TW.srt" download>逐句字幕</a>
+          </div>
+        </div>
+        <div id="sets" role="group" aria-label="從這一組開始"></div>
+        <div class="countPanel">
+          <div>
+            <small id="position">正手抽球・開放式 · 預備</small>
+            <div aria-hidden="true" id="pulses"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div id="activeCue">先聽轉身提示，再揮第一拍。</div>
+        </div>
+        <ol id="swingSteps" aria-label="每次揮拍的四個步驟"></ol>
+        <audio
+          id="track"
+          aria-label="六組空揮帶練"
+          controls
+          preload="metadata"
+          src="@@NAME@@-earphone.mp3"
+        ></audio>
+        <div class="head transport">
+          <label
+            >報拍間隔
+            <select id="rhythm">
+              <option value="1" selected>6 秒</option>
+              <option value=".8">7.5 秒</option>
+              <option value="1.2">5 秒</option>
+            </select></label
+          >
+          <label><input type="checkbox" id="oneSet" /> 只練這一組</label>
+        </div>
+        <p class="note">
+          數字一到四依序代表拉拍、擊球、送拍、回位。發球第一步先放低。丁克球只要小幅拉拍，第三步改成輕推。
+        </p>
+        <div class="row films">
+          <a class="btn" href="@@NAME@@-shadow-right.mp4">看右手版 ↗</a>
+          <a class="btn" href="@@NAME@@-shadow-left.mp4">看左手版 ↗</a>
+          <span class="note">中文口令　·　直式 MP4　·　4 分 41 秒</span>
+        </div>
+        <div class="row poses">
+          <a href="@@NAME@@-poses-right.png">右手分解圖 ↗</a>
+          <a href="@@NAME@@-poses-left.png">左手分解圖 ↗</a>
+          <span class="note">六組動作各四張，隨時停下來看。</span>
+        </div>
+        <div class="row stance-pair">
+          <a href="@@NAME@@-stances-right.png">右手正手站姿對照 ↗</a>
+          <a href="@@NAME@@-stances-left.png">左手正手站姿對照 ↗</a>
+          <span class="note">上下兩排分別是開放式與跨步式。</span>
+        </div>
+      </section>
+      <section class="practice" id="practice" aria-label="開始體驗">
+        <div class="box">
+          <h2>01　選擇測試版</h2>
+          <p>
+            可用電腦上的 Chrome 開啟<a href="@@NAME@@-trainer.html">免安裝陪練</a>，或<a
+              href="@@NAME@@-trainer-clean.html"
+              >只用自己的影片</a
+            >。iPhone 目前可先看左右手 MP4 或聽帶練 MP3，尚無 App 安裝檔。
+          </p>
+          <div class="row">
+            <a class="btn" href="android/@@NAME@@-test.apk" download>Android APK</a
+            ><a class="btn" href="@@NAME@@-windows-x64.zip" download>Windows ZIP</a>
+          </div>
+          <p class="note">
+            <b>Android</b>　把 android 資料夾中的 APK 和發球測試片傳到手機。先備份舊版資料，再用檔案管理員開啟
+            APK。這是測試簽章，遇到簽章衝突先保留舊版。
+          </p>
+          <p class="note">
+            <b>Windows x64</b>　完整解壓 Windows ZIP，保留資料夾內的檔案，執行 DinkScope.exe。此版未簽章。
+          </p>
+          <p class="note">免安裝版的計畫只保留到關閉或重新整理，可先另存文字。</p>
+        </div>
+        <div class="box">
+          <h2>02　載入範例看三拍</h2>
+          <p>
+            <b>電腦上直接試</b>　用 Chrome 開啟<a href="@@NAME@@-trainer.html">免安裝陪練</a
+            >，按「用範例試三拍」，再按「開始影片比對」。
+          </p>
+          <p>
+            <b>在 App 試</b>　先<a href="@@NAME@@-practice-sample.mp4" download>儲存發球測試片</a
+            >。從首頁選「即時陪練 → 球種標準」，選發球和右手。按「用練習影片比對」，選剛才的影片，分析整段。
+          </p>
+          <p>
+            <b>看肩髖怎麼轉</b>　選第 3
+            拍，點俯視圖的「拉拍」和「送拍」。比較藍綠色肩線、橘色髖線，再按「聽轉身提示」。
+          </p>
+          <div class="note">同一次實拍發球重播三次，含預備停格。可用來試操作，無法從這段影片推算準確率。</div>
+        </div>
+      </section>
+      <details>
+        <summary>試用限制與素材說明</summary>
+        <p>
+          請完整解壓，保留所有相對位置。操作導覽沿用先前錄製的示範。想比較正手的開放式與跨步式，請開啟「跟練五拍」或左右手帶練影片。分解圖只用來看動作方向，切換站姿不影響評分。即時陪練會使用你的相機，適用於單人正面慢練。肩髖俯視圖是單鏡頭估計，無法確認發力先後、拍面、觸球瞬間或發球違例。請先試音，確認媒體聲音由耳機傳出。
+        </p>
+        <p>
+          試用素材只供本機檢視，請勿公開散布。發球測試片取自美軍 Pfc. Tayshawn Hutcherson 拍攝的 Tropic
+          Lightning Week Pickleball Tournament（DVIDS
+          1032572），經裁切、停格與重播。其他素材來源見各影片的片尾或檔案資訊。出鏡人物及所屬單位均未替本產品背書。
+        </p>
+        <p>陪練使用 Gemini 3.8 Flash-Lite TTS 預先合成的台灣華語女聲，離線就能播放。</p>
+      </details>
+      <footer>本頁不開啟相機或麥克風。<a href="@@NAME@@-replay.html">看比賽多視角回放 ↗</a></footer>
+    </main>
+    <script>
+      @@PLAYER@@
+    </script>
+  </body>
+</html>

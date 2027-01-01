@@ -1,0 +1,2251 @@
+{
+  "input": {
+    "key": "d",
+    "format": "doubles",
+    "corners": [
+      {
+        "x": 0.3911007025761124,
+        "y": 0.18333333333333332
+      },
+      {
+        "x": 0.5995316159250585,
+        "y": 0.18333333333333332
+      },
+      {
+        "x": 0.8067915690866511,
+        "y": 0.7541666666666667
+      },
+      {
+        "x": 0.19437939110070257,
+        "y": 0.7583333333333333
+      }
+    ],
+    "digest": "df2d1965edd7b5ca13917854c6b620a5b35d260c7c1d65b8fe9a5293878f124b",
+    "frames": 14855,
+    "visible": 4335,
+    "observations": [
+      {
+        "time": 112.25,
+        "start": 111.25,
+        "stop": 119.833333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 148.517,
+        "start": 148.166667,
+        "stop": 152.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 171.683,
+        "start": 171.333333,
+        "stop": 180.666667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": -0.212
+      },
+      {
+        "time": 198.683,
+        "start": 198.333333,
+        "stop": 210,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 230.417,
+        "start": 229.417,
+        "stop": 236.5,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": -0.278
+      },
+      {
+        "time": 244.517,
+        "start": 244.166667,
+        "stop": 246.666667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 268.35,
+        "start": 268,
+        "stop": 273.666667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": -0.385
+      },
+      {
+        "time": 279.85,
+        "start": 279.5,
+        "stop": 291.333333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0.385
+      },
+      {
+        "time": 309.23,
+        "start": 305.666667,
+        "stop": 320.5,
+        "end": "near",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 1
+      },
+      {
+        "time": 333.017,
+        "start": 332.666667,
+        "stop": 339.666667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 0
+      },
+      {
+        "time": 359.85,
+        "start": 359.5,
+        "stop": 366.5,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": -0.179
+      },
+      {
+        "time": 396.75,
+        "start": 395.75,
+        "stop": 409.166667,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0.179
+      },
+      {
+        "time": 425.083,
+        "start": 424.083,
+        "stop": 434.833333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 1
+      },
+      {
+        "time": 445.027,
+        "start": 444.027,
+        "stop": 454.166667,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 466.73,
+        "start": 463.833333,
+        "stop": 472.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": -0.349
+      },
+      {
+        "time": 489.017,
+        "start": 488.666667,
+        "stop": 508,
+        "end": "near",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 0.616
+      },
+      {
+        "time": 528.583,
+        "start": 527.583,
+        "stop": 537.333333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 548.517,
+        "start": 548.166667,
+        "stop": 553.666667,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0.691
+      },
+      {
+        "time": 566.75,
+        "start": 565.75,
+        "stop": 572,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": -1
+      },
+      {
+        "time": 606.75,
+        "start": 605.75,
+        "stop": 614.833333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 1
+      },
+      {
+        "time": 631.917,
+        "start": 630.917,
+        "stop": 636.666667,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 1
+      },
+      {
+        "time": 664.35,
+        "start": 664,
+        "stop": 670,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 697.36,
+        "start": 696.36,
+        "stop": 708.833333,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": -1
+      },
+      {
+        "time": 727.083,
+        "start": 726.083,
+        "stop": 734.666667,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 851.25,
+        "start": 850.25,
+        "stop": 858.166667,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 1
+      },
+      {
+        "time": 879.417,
+        "start": 878.417,
+        "stop": 888.166667,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": -0.958
+      },
+      {
+        "time": 906.35,
+        "start": 906,
+        "stop": 911.833333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0.958
+      },
+      {
+        "time": 922.35,
+        "start": 922,
+        "stop": 926.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 952.563,
+        "start": 951.563,
+        "stop": 964.166667,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 1
+      },
+      {
+        "time": 969.35,
+        "start": 969,
+        "stop": 981,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": -0.818
+      },
+      {
+        "time": 994.417,
+        "start": 993.417,
+        "stop": 1002.166667,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1015.683,
+        "start": 1015.333333,
+        "stop": 1018,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 1
+      },
+      {
+        "time": 1043.083,
+        "start": 1042.083,
+        "stop": 1047.333333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 1
+      },
+      {
+        "time": 1068.75,
+        "start": 1067.75,
+        "stop": 1075,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 1
+      },
+      {
+        "time": 1087.25,
+        "start": 1086.25,
+        "stop": 1094.5,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": -1
+      },
+      {
+        "time": 1236.417,
+        "start": 1235.417,
+        "stop": 1245.833333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0.718
+      },
+      {
+        "time": 1273.35,
+        "start": 1273,
+        "stop": 1291.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1292.527,
+        "start": 1291.527,
+        "stop": 1311.166667,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": -0.995
+      },
+      {
+        "time": 1312.417,
+        "start": 1311.417,
+        "stop": 1322.5,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1333.25,
+        "start": 1332.25,
+        "stop": 1348.833333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0.536
+      },
+      {
+        "time": 1367.083,
+        "start": 1366.083,
+        "stop": 1377.666667,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0.988
+      },
+      {
+        "time": 1381.017,
+        "start": 1380.666667,
+        "stop": 1403,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": -0.8
+      },
+      {
+        "time": 1430.517,
+        "start": 1430.166667,
+        "stop": 1434.833333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0.8
+      },
+      {
+        "time": 1463.73,
+        "start": 1462.73,
+        "stop": 1472.166667,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1492.35,
+        "start": 1492,
+        "stop": 1497.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0.701
+      },
+      {
+        "time": 1516.36,
+        "start": 1515.36,
+        "stop": 1522,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0.701
+      },
+      {
+        "time": 1558.527,
+        "start": 1557.527,
+        "stop": 1565.5,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": -0.564
+      },
+      {
+        "time": 1580.563,
+        "start": 1579.563,
+        "stop": 1584.833333,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0.564
+      },
+      {
+        "time": 1631.86,
+        "start": 1630.86,
+        "stop": 1637,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0.727
+      },
+      {
+        "time": 1764.85,
+        "start": 1764.5,
+        "stop": 1773,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0.727
+      },
+      {
+        "time": 1786.517,
+        "start": 1786.166667,
+        "stop": 1795.166667,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0.306
+      },
+      {
+        "time": 1808.517,
+        "start": 1808.166667,
+        "stop": 1819.333333,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 1828.85,
+        "start": 1828.5,
+        "stop": 1836,
+        "end": "far",
+        "sideView": true,
+        "uncertain": false,
+        "relation": -0.938
+      },
+      {
+        "time": 1861.183,
+        "start": 1860.833333,
+        "stop": 1870,
+        "end": "near",
+        "sideView": true,
+        "uncertain": true,
+        "relation": 0
+      },
+      {
+        "time": 1890.73,
+        "start": 1889.73,
+        "stop": 1902.5,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": -0.988
+      },
+      {
+        "time": 1934.85,
+        "start": 1934.5,
+        "stop": 1949.5,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0.988
+      },
+      {
+        "time": 1962.897,
+        "start": 1961.833333,
+        "stop": 1971,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0.644
+      },
+      {
+        "time": 1982.36,
+        "start": 1981.36,
+        "stop": 1992.166667,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0.644
+      },
+      {
+        "time": 2006.75,
+        "start": 2005.75,
+        "stop": 2012.333333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2045.583,
+        "start": 2044.583,
+        "stop": 2058.833333,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0.769
+      },
+      {
+        "time": 2065.917,
+        "start": 2064.917,
+        "stop": 2072.5,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": -0.296
+      },
+      {
+        "time": 2105.917,
+        "start": 2104.917,
+        "stop": 2110.5,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 0.296
+      },
+      {
+        "time": 2219.25,
+        "start": 2218.25,
+        "stop": 2226.5,
+        "end": "far",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 1
+      },
+      {
+        "time": 2241.017,
+        "start": 2240.666667,
+        "stop": 2246.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": 0
+      },
+      {
+        "time": 2272.683,
+        "start": 2272.333333,
+        "stop": 2276.833333,
+        "end": "near",
+        "sideView": true,
+        "uncertain": false,
+        "relation": -1
+      },
+      {
+        "time": 2374.397,
+        "start": 2373.397,
+        "stop": 2381.833333,
+        "end": "near",
+        "sideView": false,
+        "uncertain": false,
+        "relation": 1
+      }
+    ],
+    "duration": 2475.833333,
+    "mode": "WebCodecs"
+  },
+  "guide": {
+    "marks": [
+      {
+        "time": 112.25,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 148.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 171.683,
+        "end": "near",
+        "relation": -0.212
+      },
+      {
+        "time": 198.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 230.417,
+        "end": "far",
+        "relation": -0.278
+      },
+      {
+        "time": 244.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 268.35,
+        "end": "near",
+        "relation": -0.385
+      },
+      {
+        "time": 279.85,
+        "end": "near",
+        "relation": 0.385
+      },
+      {
+        "time": 309.23,
+        "end": "near",
+        "relation": 1,
+        "uncertain": true
+      },
+      {
+        "time": 333.017,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 359.85,
+        "end": "far",
+        "relation": -0.179
+      },
+      {
+        "time": 396.75,
+        "end": "far",
+        "relation": 0.179
+      },
+      {
+        "time": 425.083,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 445.027,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 466.73,
+        "end": "near",
+        "relation": -0.349
+      },
+      {
+        "time": 489.017,
+        "end": "near",
+        "relation": 0.616,
+        "uncertain": true
+      },
+      {
+        "time": 528.583,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 548.517,
+        "end": "far",
+        "relation": 0.691
+      },
+      {
+        "time": 566.75,
+        "end": "far",
+        "relation": -1
+      },
+      {
+        "time": 606.75,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 631.917,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 664.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 697.36,
+        "end": "near",
+        "relation": -1
+      },
+      {
+        "time": 727.083,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 851.25,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 879.417,
+        "end": "far",
+        "relation": -0.958
+      },
+      {
+        "time": 906.35,
+        "end": "far",
+        "relation": 0.958
+      },
+      {
+        "time": 922.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 952.563,
+        "end": "near",
+        "relation": 1
+      },
+      {
+        "time": 969.35,
+        "end": "near",
+        "relation": -0.818
+      },
+      {
+        "time": 994.417,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1015.683,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 1043.083,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 1068.75,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 1087.25,
+        "end": "far",
+        "relation": -1
+      },
+      {
+        "time": 1236.417,
+        "end": "far",
+        "relation": 0.718
+      },
+      {
+        "time": 1273.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1292.527,
+        "end": "near",
+        "relation": -0.995
+      },
+      {
+        "time": 1312.417,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1333.25,
+        "end": "far",
+        "relation": 0.536
+      },
+      {
+        "time": 1367.083,
+        "end": "far",
+        "relation": 0.988
+      },
+      {
+        "time": 1381.017,
+        "end": "far",
+        "relation": -0.8
+      },
+      {
+        "time": 1430.517,
+        "end": "far",
+        "relation": 0.8
+      },
+      {
+        "time": 1463.73,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1492.35,
+        "end": "near",
+        "relation": 0.701
+      },
+      {
+        "time": 1516.36,
+        "end": "near",
+        "relation": 0.701
+      },
+      {
+        "time": 1558.527,
+        "end": "near",
+        "relation": -0.564
+      },
+      {
+        "time": 1580.563,
+        "end": "near",
+        "relation": 0.564
+      },
+      {
+        "time": 1631.86,
+        "end": "near",
+        "relation": 0.727
+      },
+      {
+        "time": 1764.85,
+        "end": "near",
+        "relation": 0.727
+      },
+      {
+        "time": 1786.517,
+        "end": "near",
+        "relation": 0.306
+      },
+      {
+        "time": 1808.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1828.85,
+        "end": "far",
+        "relation": -0.938
+      },
+      {
+        "time": 1861.183,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 1890.73,
+        "end": "near",
+        "relation": -0.988
+      },
+      {
+        "time": 1934.85,
+        "end": "near",
+        "relation": 0.988
+      },
+      {
+        "time": 1962.897,
+        "end": "near",
+        "relation": 0.644
+      },
+      {
+        "time": 1982.36,
+        "end": "near",
+        "relation": 0.644
+      },
+      {
+        "time": 2006.75,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2045.583,
+        "end": "far",
+        "relation": 0.769
+      },
+      {
+        "time": 2065.917,
+        "end": "far",
+        "relation": -0.296
+      },
+      {
+        "time": 2105.917,
+        "end": "far",
+        "relation": 0.296
+      },
+      {
+        "time": 2219.25,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 2241.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2272.683,
+        "end": "near",
+        "relation": -1
+      },
+      {
+        "time": 2374.397,
+        "end": "near",
+        "relation": 1
+      }
+    ],
+    "settings": {
+      "format": "doubles",
+      "firstNear": "A",
+      "target": 11,
+      "winBy": 1,
+      "bestOf": 3
+    }
+  },
+  "rows": [
+    {
+      "mark": {
+        "time": 112.25,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 0,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 148.517,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 1,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "兩球後換隊，推測改二發",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 171.683,
+        "end": "near",
+        "relation": -0.212
+      },
+      "index": 2,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 198.683,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 3,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "兩球後換隊，推測改二發",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 230.417,
+        "end": "far",
+        "relation": -0.278
+      },
+      "index": 4,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 244.517,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 5,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "下一球改由搭檔發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 268.35,
+        "end": "near",
+        "relation": -0.385
+      },
+      "index": 6,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 279.85,
+        "end": "near",
+        "relation": 0.385
+      },
+      "index": 7,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "推測原發球員續發",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 309.23,
+        "end": "near",
+        "relation": 1,
+        "uncertain": true
+      },
+      "index": 8,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 333.017,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      "index": 9,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": null,
+      "reason": "同隊換人時刻不明",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 359.85,
+        "end": "far",
+        "relation": -0.179
+      },
+      "index": 10,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": null,
+      "reason": "同隊換人時刻不明",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 396.75,
+        "end": "far",
+        "relation": 0.179
+      },
+      "index": 11,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": null,
+      "reason": "同隊換人時刻不明",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 425.083,
+        "end": "far",
+        "relation": 1
+      },
+      "index": 12,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 445.027,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 13,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "下一球改由搭檔發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 466.73,
+        "end": "near",
+        "relation": -0.349
+      },
+      "index": 14,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "推測原發球員續發",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 489.017,
+        "end": "near",
+        "relation": 0.616,
+        "uncertain": true
+      },
+      "index": 15,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 528.583,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 16,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 548.517,
+        "end": "far",
+        "relation": 0.691
+      },
+      "index": 17,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "下一球改由搭檔發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 566.75,
+        "end": "far",
+        "relation": -1
+      },
+      "index": 18,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 606.75,
+        "end": "far",
+        "relation": 1
+      },
+      "index": 19,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 631.917,
+        "end": "far",
+        "relation": 1
+      },
+      "index": 20,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 664.35,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 21,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "兩球後換隊，推測改二發",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 697.36,
+        "end": "near",
+        "relation": -1
+      },
+      "index": 22,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 727.083,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 23,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 851.25,
+        "end": "far",
+        "relation": 1
+      },
+      "index": 24,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "下一球改由搭檔發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 879.417,
+        "end": "far",
+        "relation": -0.958
+      },
+      "index": 25,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 906.35,
+        "end": "far",
+        "relation": 0.958
+      },
+      "index": 26,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 922.35,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 27,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 952.563,
+        "end": "near",
+        "relation": 1
+      },
+      "index": 28,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "下一球改由搭檔發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 969.35,
+        "end": "near",
+        "relation": -0.818
+      },
+      "index": 29,
+      "server": "A",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 994.417,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 30,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1015.683,
+        "end": "far",
+        "relation": 1
+      },
+      "index": 31,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1043.083,
+        "end": "far",
+        "relation": 1
+      },
+      "index": 32,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1068.75,
+        "end": "far",
+        "relation": 1
+      },
+      "index": 33,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "A",
+      "reason": "下一球改由搭檔發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1087.25,
+        "end": "far",
+        "relation": -1
+      },
+      "index": 34,
+      "server": "B",
+      "near": "A",
+      "game": 1,
+      "candidate": "B",
+      "reason": "推測局末，請確認",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 1236.417,
+        "end": "far",
+        "relation": 0.718
+      },
+      "index": 35,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "turn": "game",
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1273.35,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 36,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "兩球後換隊，推測改二發",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 1292.527,
+        "end": "near",
+        "relation": -0.995
+      },
+      "index": 37,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1312.417,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 38,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1333.25,
+        "end": "far",
+        "relation": 0.536
+      },
+      "index": 39,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1367.083,
+        "end": "far",
+        "relation": 0.988
+      },
+      "index": 40,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "下一球改由搭檔發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1381.017,
+        "end": "far",
+        "relation": -0.8
+      },
+      "index": 41,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1430.517,
+        "end": "far",
+        "relation": 0.8
+      },
+      "index": 42,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1463.73,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 43,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1492.35,
+        "end": "near",
+        "relation": 0.701
+      },
+      "index": 44,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1516.36,
+        "end": "near",
+        "relation": 0.701
+      },
+      "index": 45,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "下一球改由搭檔發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1558.527,
+        "end": "near",
+        "relation": -0.564
+      },
+      "index": 46,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1580.563,
+        "end": "near",
+        "relation": 0.564
+      },
+      "index": 47,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1631.86,
+        "end": "near",
+        "relation": 0.727
+      },
+      "index": 48,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1764.85,
+        "end": "near",
+        "relation": 0.727
+      },
+      "index": 49,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1786.517,
+        "end": "near",
+        "relation": 0.306
+      },
+      "index": 50,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1808.517,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 51,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "兩球後換隊，推測改二發",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 1828.85,
+        "end": "far",
+        "relation": -0.938
+      },
+      "index": 52,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 1861.183,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      "index": 53,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "下一球改由搭檔發球",
+      "check": true
+    },
+    {
+      "mark": {
+        "time": 1890.73,
+        "end": "near",
+        "relation": -0.988
+      },
+      "index": 54,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1934.85,
+        "end": "near",
+        "relation": 0.988
+      },
+      "index": 55,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1962.897,
+        "end": "near",
+        "relation": 0.644
+      },
+      "index": 56,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 1982.36,
+        "end": "near",
+        "relation": 0.644
+      },
+      "index": 57,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2006.75,
+        "end": "far",
+        "relation": 0
+      },
+      "index": 58,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2045.583,
+        "end": "far",
+        "relation": 0.769
+      },
+      "index": 59,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "下一球改由搭檔發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2065.917,
+        "end": "far",
+        "relation": -0.296
+      },
+      "index": 60,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2105.917,
+        "end": "far",
+        "relation": 0.296
+      },
+      "index": 61,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2219.25,
+        "end": "far",
+        "relation": 1
+      },
+      "index": 62,
+      "server": "A",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "換隊發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2241.017,
+        "end": "near",
+        "relation": 0
+      },
+      "index": 63,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "A",
+      "reason": "下一球改由搭檔發球",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2272.683,
+        "end": "near",
+        "relation": -1
+      },
+      "index": 64,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "推測原發球員續發",
+      "check": false
+    },
+    {
+      "mark": {
+        "time": 2374.397,
+        "end": "near",
+        "relation": 1
+      },
+      "index": 65,
+      "server": "B",
+      "near": "B",
+      "game": 2,
+      "candidate": "B",
+      "reason": "推測局末，請確認",
+      "check": true
+    }
+  ],
+  "board": {
+    "rules": {
+      "format": "doubles",
+      "firstNear": "A",
+      "target": 11,
+      "winBy": 1,
+      "bestOf": 3,
+      "firstServe": "B",
+      "scoring": "sideout"
+    },
+    "rallies": [
+      {
+        "time": 112.25,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 148.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 171.683,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 198.683,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 230.417,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 244.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 268.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 279.85,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 309.23,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 333.017,
+        "winner": null,
+        "candidate": null
+      },
+      {
+        "time": 359.85,
+        "winner": null,
+        "candidate": null
+      },
+      {
+        "time": 396.75,
+        "winner": null,
+        "candidate": null
+      },
+      {
+        "time": 425.083,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 445.027,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 466.73,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 489.017,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 528.583,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 548.517,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 566.75,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 606.75,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 631.917,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 664.35,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 697.36,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 727.083,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 851.25,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 879.417,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 906.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 922.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 952.563,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 969.35,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 994.417,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1015.683,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1043.083,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1068.75,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1087.25,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1236.417,
+        "winner": null,
+        "candidate": "B",
+        "near": "B"
+      },
+      {
+        "time": 1273.35,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1292.527,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1312.417,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1333.25,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1367.083,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1381.017,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1430.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1463.73,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1492.35,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1516.36,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1558.527,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1580.563,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1631.86,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1764.85,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1786.517,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1808.517,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1828.85,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1861.183,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 1890.73,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1934.85,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1962.897,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 1982.36,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2006.75,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2045.583,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2065.917,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2105.917,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2219.25,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2241.017,
+        "winner": null,
+        "candidate": "A"
+      },
+      {
+        "time": 2272.683,
+        "winner": null,
+        "candidate": "B"
+      },
+      {
+        "time": 2374.397,
+        "winner": null,
+        "candidate": "B"
+      }
+    ]
+  },
+  "alignment": {
+    "lead": 3,
+    "lag": 3,
+    "anchor": "time",
+    "sameGame": true
+  }
+}

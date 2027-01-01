@@ -1,0 +1,96 @@
+.practice-record {
+  min-width: 0;
+  gap: 12px;
+}
+.practice-record h3 {
+  flex: 1 1 150px;
+}
+.practice-record .link,
+.practice-repeat {
+  min-height: 42px;
+}
+.practice-record button.link {
+  align-self: center;
+}
+.practice-conditions {
+  font-size: 14px;
+  color: #cbd6dd;
+}
+.practice-trend {
+  padding: 13px 12px 11px;
+  background: #0e161b;
+  border-radius: 13px;
+}
+.practice-trend b {
+  font-size: 14px;
+}
+.practice-trend .between {
+  gap: 4px 10px;
+}
+.practice-chart {
+  display: flex;
+  margin-top: 11px;
+  gap: 3px;
+}
+.practice-chart button {
+  flex: 1;
+  display: grid;
+  min-width: 0;
+  justify-items: center;
+  padding: 6px 0;
+  gap: 5px;
+  border-radius: 8px;
+  font-size: 13px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.practice-chart button[aria-pressed='true'] {
+  background: #233326;
+  color: var(--lime);
+}
+.practice-chart button:hover {
+  background: #263437;
+}
+.practice-chart i {
+  position: relative;
+  width: min(55%, 28px);
+  height: 66px;
+  background: #25323a;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.practice-chart i span {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  border-radius: 5px;
+  background: #78baa8;
+}
+.practice-chart button[aria-pressed='true'] i span {
+  background: var(--lime);
+}
+.practice-chart small {
+  font-size: 12px;
+}
+.practice-note {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #dee7ea;
+}
+.practice-repeat {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 4px 9px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: #202c2c;
+  color: var(--lime);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.practice-repeat span {
+  color: #dee7ea;
+  font-size: 14px;
+}

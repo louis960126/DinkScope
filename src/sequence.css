@@ -1,0 +1,119 @@
+.sequence-panel {
+  scroll-margin: 18px;
+}
+.sequence-panel h2 svg,
+.seq-summary svg {
+  color: var(--lime);
+}
+.seq-summary {
+  padding: 11px 14px;
+  border-radius: 11px;
+  background: #1a302c;
+  border: 1px solid #345048;
+  color: #d0f6db;
+  font-size: 14px;
+}
+.seq-summary p {
+  color: #dcece5;
+  font-size: 13px;
+}
+.seq-list {
+  border-radius: 12px;
+  overflow-y: auto;
+  max-height: 460px;
+  scrollbar-width: thin;
+  border: 1px solid var(--edge);
+  background: #11181e;
+}
+.seq-axis {
+  position: relative;
+  background: #0d1419;
+  height: 42px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+.seq-axis i,
+.seq-axis b {
+  position: absolute;
+  bottom: 0;
+  background: #556f85;
+  min-width: 2px;
+  border-right: 1px solid #18232a;
+  border-radius: 2px 2px 0 0;
+}
+.seq-axis i[data-chosen='true'] {
+  background: var(--lime);
+}
+.seq-axis b {
+  height: 100%;
+  background: #fff;
+  transform: translateX(-1px);
+  width: 2px;
+  border: none;
+}
+.seq-item + .seq-item {
+  border-top: 1px solid var(--edge);
+}
+.seq-item[data-expanded='true'] {
+  background: #1a252d;
+}
+.seq-top {
+  display: grid;
+  grid-template-columns: 38px 1fr 40px 40px;
+  align-items: center;
+  min-height: 67px;
+  padding-right: 4px;
+}
+.seq-top label {
+  padding: 12px 4px;
+  align-items: center;
+  cursor: pointer;
+}
+.seq-top button[aria-expanded='true'] svg {
+  transform: rotate(180deg);
+}
+.seq-range {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-height: 55px;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+.seq-range b {
+  font-size: 15px;
+}
+.seq-range small {
+  font-size: 12px;
+}
+.seq-edit {
+  padding: 4px 14px 15px;
+}
+.seq-edit .row.wrap {
+  gap: 8px;
+}
+.seq-edit .link.red {
+  align-self: center;
+  min-height: 36px;
+}
+@media (max-width: 420px) {
+  .sequence-panel .row.wrap .btn {
+    flex: 1 1 auto;
+  }
+  .seq-top {
+    grid-template-columns: 32px 1fr 34px 34px;
+  }
+  .seq-top .icon {
+    width: 34px;
+  }
+  .seq-range b {
+    font-size: 13px;
+  }
+  .seq-range small {
+    font-size: 11px;
+  }
+  .seq-edit {
+    padding-inline: 10px;
+  }
+}

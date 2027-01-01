@@ -1,0 +1,230 @@
+[
+  {
+    "group": "ppa",
+    "visible": 2574,
+    "omitted": 89,
+    "unknown": 750,
+    "base": {
+      "correct": 1530,
+      "wrong": 263,
+      "miss": 781,
+      "markersOnUnknown": 141
+    },
+    "guess": {
+      "correct": 1442,
+      "wrong": 11,
+      "miss": 1121,
+      "markersOnUnknown": 8
+    },
+    "assisted": {
+      "correct": 1941,
+      "wrong": 264,
+      "miss": 369,
+      "markersOnUnknown": 149
+    }
+  },
+  {
+    "group": "ppa2",
+    "visible": 2557,
+    "omitted": 46,
+    "unknown": 852,
+    "base": {
+      "correct": 1509,
+      "wrong": 265,
+      "miss": 783,
+      "markersOnUnknown": 194
+    },
+    "guess": {
+      "correct": 1579,
+      "wrong": 1,
+      "miss": 977,
+      "markersOnUnknown": 10
+    },
+    "assisted": {
+      "correct": 1978,
+      "wrong": 265,
+      "miss": 314,
+      "markersOnUnknown": 202
+    }
+  },
+  {
+    "group": "ppa2full",
+    "visible": 2603,
+    "omitted": 0,
+    "unknown": 852,
+    "base": {
+      "correct": 1583,
+      "wrong": 253,
+      "miss": 767,
+      "markersOnUnknown": 197
+    },
+    "guess": {
+      "correct": 1633,
+      "wrong": 1,
+      "miss": 969,
+      "markersOnUnknown": 10
+    },
+    "assisted": {
+      "correct": 2042,
+      "wrong": 253,
+      "miss": 308,
+      "markersOnUnknown": 205
+    }
+  },
+  {
+    "group": "aopc",
+    "visible": 16,
+    "omitted": 0,
+    "unknown": 84,
+    "base": {
+      "correct": 2,
+      "wrong": 0,
+      "miss": 14,
+      "markersOnUnknown": 0
+    },
+    "guess": {
+      "correct": 2,
+      "wrong": 0,
+      "miss": 14,
+      "markersOnUnknown": 0
+    },
+    "assisted": {
+      "correct": 3,
+      "wrong": 0,
+      "miss": 13,
+      "markersOnUnknown": 0
+    }
+  },
+  {
+    "group": "doubles",
+    "visible": 87,
+    "omitted": 0,
+    "unknown": 37,
+    "base": {
+      "correct": 77,
+      "wrong": 4,
+      "miss": 6,
+      "markersOnUnknown": 14
+    },
+    "guess": {
+      "correct": 20,
+      "wrong": 8,
+      "miss": 59,
+      "markersOnUnknown": 2
+    },
+    "assisted": {
+      "correct": 79,
+      "wrong": 4,
+      "miss": 4,
+      "markersOnUnknown": 16
+    }
+  },
+  {
+    "group": "fiesta40",
+    "visible": 31,
+    "omitted": 0,
+    "unknown": 29,
+    "base": {
+      "correct": 18,
+      "wrong": 5,
+      "miss": 8,
+      "markersOnUnknown": 9
+    },
+    "guess": {
+      "correct": 2,
+      "wrong": 8,
+      "miss": 21,
+      "markersOnUnknown": 7
+    },
+    "assisted": {
+      "correct": 18,
+      "wrong": 7,
+      "miss": 6,
+      "markersOnUnknown": 15
+    }
+  },
+  {
+    "group": "tustin35",
+    "visible": 44,
+    "omitted": 0,
+    "unknown": 16,
+    "base": {
+      "correct": 0,
+      "wrong": 0,
+      "miss": 44,
+      "markersOnUnknown": 0
+    },
+    "guess": {
+      "correct": 2,
+      "wrong": 1,
+      "miss": 41,
+      "markersOnUnknown": 0
+    },
+    "assisted": {
+      "correct": 2,
+      "wrong": 1,
+      "miss": 41,
+      "markersOnUnknown": 0
+    }
+  },
+  {
+    "group": "944593",
+    "visible": 42,
+    "omitted": 0,
+    "unknown": 12,
+    "base": {
+      "correct": 32,
+      "wrong": 4,
+      "miss": 6,
+      "markersOnUnknown": 7
+    },
+    "guess": {
+      "correct": 3,
+      "wrong": 5,
+      "miss": 34,
+      "markersOnUnknown": 0
+    },
+    "assisted": {
+      "correct": 32,
+      "wrong": 6,
+      "miss": 4,
+      "markersOnUnknown": 7
+    }
+  },
+  {
+    "group": "1032572",
+    "visible": 43,
+    "omitted": 0,
+    "unknown": 11,
+    "base": {
+      "correct": 36,
+      "wrong": 5,
+      "miss": 2,
+      "markersOnUnknown": 9
+    },
+    "guess": {
+      "correct": 24,
+      "wrong": 0,
+      "miss": 19,
+      "markersOnUnknown": 0
+    },
+    "assisted": {
+      "correct": 37,
+      "wrong": 5,
+      "miss": 1,
+      "markersOnUnknown": 9
+    }
+  },
+  {
+    "group": "d11",
+    "visible": 94,
+    "omitted": 0,
+    "unknown": 6,
+    "guess": {
+      "correct": 9,
+      "wrong": 1,
+      "miss": 84,
+      "markersOnUnknown": 0
+    }
+  }
+]

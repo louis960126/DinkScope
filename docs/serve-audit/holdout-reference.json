@@ -1,0 +1,98 @@
+[
+  {
+    "time": 16.0,
+    "end": 34.0,
+    "server": "near",
+    "winner": "near"
+  },
+  {
+    "time": 35.73,
+    "end": 42.3,
+    "server": "far",
+    "winner": "near"
+  },
+  {
+    "time": 51.43,
+    "end": 58.5,
+    "server": "near",
+    "winner": "near"
+  },
+  {
+    "time": 61.3,
+    "end": 82.3,
+    "server": "far",
+    "winner": "near"
+  },
+  {
+    "time": 88.63,
+    "end": 97.7,
+    "server": null,
+    "winner": null
+  },
+  {
+    "time": 99.1,
+    "end": 116.4,
+    "server": "far",
+    "winner": "far"
+  },
+  {
+    "time": 136.9,
+    "end": 141.75,
+    "server": "far",
+    "winner": "near"
+  },
+  {
+    "time": 151.8,
+    "end": 170.25,
+    "server": "far",
+    "winner": "near"
+  },
+  {
+    "time": 181.3,
+    "end": 185.8,
+    "server": "near",
+    "winner": "near"
+  },
+  {
+    "time": 194.33,
+    "end": 200.8,
+    "server": null,
+    "winner": "near"
+  },
+  {
+    "time": 206.04,
+    "end": 210.25,
+    "server": "far",
+    "winner": "near"
+  },
+  {
+    "time": 220.66,
+    "end": 235.72,
+    "server": "far",
+    "winner": "near"
+  },
+  {
+    "time": 243.7,
+    "end": 249.96,
+    "server": "near",
+    "winner": "near"
+  },
+  {
+    "time": 253.0,
+    "end": 262.1,
+    "server": null,
+    "winner": "near"
+  },
+  {
+    "time": 266.37,
+    "end": 275.3,
+    "server": "far",
+    "winner": null
+  },
+  {
+    "time": 283.47,
+    "end": 290.86,
+    "server": "far",
+    "winner": "near"
+  }
+]

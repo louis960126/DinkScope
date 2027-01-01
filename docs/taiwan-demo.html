@@ -1,0 +1,1646 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0b1014" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'"
+    />
+    <title>雙北揪團 · DinkScope</title>
+    <style>
+      #clearThread[hidden] {
+        display: none;
+      }
+      :root {
+        --ink: #0b1014;
+        --panel: #141b21;
+        --soft: #1c262e;
+        --line: #2b373f;
+        --fog: #a6b5bf;
+        --lime: #c0f65a;
+        --lemon: #e3ffa8;
+        --peach: #ffb18c;
+        font-family:
+          Inter,
+          -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          'PingFang TC',
+          'Microsoft JhengHei',
+          sans-serif;
+        background: var(--ink);
+        color: #f3f7fa;
+        font-size: 15px;
+        line-height: 1.55;
+        font-variant-numeric: tabular-nums;
+        -webkit-font-smoothing: antialiased;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body,
+      h1,
+      h2,
+      h3,
+      p,
+      ul,
+      figure {
+        margin: 0;
+      }
+      body {
+        overflow-wrap: anywhere;
+      }
+      body:has(dialog[open]) {
+        overflow: hidden;
+      }
+      h1,
+      h2,
+      h3,
+      strong,
+      b {
+        line-height: 1.35;
+      }
+      h1 {
+        font-size: clamp(25px, 4vw, 34px);
+        letter-spacing: 0.02em;
+      }
+      h2 {
+        font-size: 20px;
+      }
+      h3 {
+        font-size: 16px;
+      }
+      p,
+      small,
+      .muted {
+        color: var(--fog);
+      }
+      p {
+        font-size: 14px;
+      }
+      small {
+        font-size: 13px;
+      }
+      ul {
+        padding: 0;
+        list-style: none;
+      }
+      svg {
+        flex: none;
+        vertical-align: middle;
+      }
+      button,
+      a,
+      input,
+      select,
+      textarea {
+        color: inherit;
+        font: inherit;
+      }
+      button,
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        cursor: pointer;
+        font-weight: 600;
+        text-decoration: none;
+        min-height: 44px;
+        border: 0;
+        background: transparent;
+        border-radius: 12px;
+        padding: 0 13px;
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+      }
+      button:disabled {
+        opacity: 0.45;
+        cursor: default;
+      }
+      :focus-visible {
+        outline: 3px solid var(--lime);
+        outline-offset: 3px;
+      }
+      .primary {
+        background: var(--lime);
+        color: #14200b;
+        font-weight: 750;
+      }
+      .secondary {
+        background: var(--soft);
+        border: 1px solid #33424c;
+      }
+      .danger {
+        color: #ffac9f;
+      }
+      .destructive {
+        background: #ffac9f;
+        color: #391613;
+      }
+      .quiet {
+        padding-inline: 5px;
+        color: var(--fog);
+        font-size: 14px;
+      }
+      .link {
+        color: var(--lime);
+        font-weight: 650;
+        padding-inline: 4px;
+        font-size: 14px;
+      }
+      .icon {
+        width: 44px;
+        padding: 0;
+        color: var(--fog);
+      }
+      .wide {
+        width: 100%;
+      }
+      .row,
+      .spread {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-width: 0;
+      }
+      .spread {
+        justify-content: space-between;
+      }
+      .wrap {
+        width: min(1080px, 100% - 32px);
+        margin-inline: auto;
+      }
+      .stack {
+        display: grid;
+        gap: 16px;
+        min-width: 0;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-top: env(safe-area-inset-top);
+      }
+      .top {
+        min-height: 68px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+      }
+      .brand {
+        font-size: 21px;
+        letter-spacing: -0.7px;
+        font-weight: 750;
+        gap: 8px;
+        white-space: nowrap;
+      }
+      .brand svg {
+        width: 33px;
+        height: 33px;
+      }
+      .avatar {
+        flex: none;
+        display: inline-grid;
+        place-items: center;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        color: #c7e5ff;
+        background: #243f55;
+        font-size: 14px;
+        font-weight: 700;
+      }
+      .avatar.me {
+        background: var(--lime);
+        color: #20300e;
+      }
+      .avatar.c1 {
+        background: #443745;
+        color: #ffcaea;
+      }
+      .avatar.c2 {
+        background: #19463d;
+        color: #94ead3;
+      }
+      .avatar.c3 {
+        background: #453930;
+        color: #ffcc9d;
+      }
+      #profile {
+        min-width: 0;
+        padding: 0 0 0 5px;
+      }
+      #profile .nickname {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 6.5em;
+        font-size: 14px;
+      }
+      nav {
+        position: fixed;
+        z-index: 4;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        display: flex;
+        background: #121a20;
+        padding: 5px 8px calc(5px + env(safe-area-inset-bottom));
+        border-top: 1px solid var(--line);
+      }
+      nav button {
+        border-radius: 8px;
+        flex: 1;
+        flex-direction: column;
+        gap: 2px;
+        min-height: 55px;
+        font-size: 13px;
+        color: var(--fog);
+        padding: 0;
+      }
+      nav button[aria-current] {
+        color: var(--lime);
+      }
+      .heading {
+        margin: 22px 0 12px;
+      }
+      .heading .primary {
+        padding: 0 14px;
+      }
+      .notice {
+        gap: 7px;
+        font-size: 12px;
+        margin: 0 0 20px;
+        color: #aab8c2;
+        align-items: flex-start;
+      }
+      .notice svg {
+        color: #b2cb8b;
+        margin-top: 1px;
+      }
+      .layout,
+      .venues {
+        display: grid;
+        gap: 16px;
+        align-items: start;
+      }
+      .panel {
+        border: 1px solid var(--line);
+        background: var(--panel);
+        border-radius: 20px;
+        overflow: hidden;
+        min-width: 0;
+      }
+      .pad {
+        padding: 17px;
+      }
+      .events {
+        display: flex;
+        gap: 10px;
+        overflow-x: auto;
+        scroll-snap-type: x proximity;
+        scrollbar-width: thin;
+        scrollbar-color: #344349 var(--ink);
+        padding-bottom: 2px;
+      }
+      .event-btn {
+        border: 1px solid var(--line);
+        border-radius: 15px;
+        background: var(--panel);
+        padding: 12px 14px;
+        flex: none;
+        gap: 12px;
+        justify-content: flex-start;
+        text-align: left;
+        scroll-snap-align: start;
+      }
+      .event-btn[aria-current] {
+        background: #1c291e;
+        border-color: #88af4a;
+      }
+      .day {
+        display: grid;
+        place-content: center;
+        text-align: center;
+        flex: none;
+        width: 42px;
+        line-height: 1.2;
+        color: var(--fog);
+        border-right: 1px solid #3b484d;
+        padding-right: 12px;
+      }
+      .day strong {
+        color: white;
+        font-size: 23px;
+      }
+      .day span {
+        font-size: 12px;
+        font-weight: 500;
+      }
+      [aria-current] .day strong,
+      [aria-current] .day span {
+        color: var(--lime);
+      }
+      .event-btn b,
+      .event-btn small {
+        display: block;
+        white-space: nowrap;
+      }
+      .event-btn small {
+        font-weight: 450;
+        margin-top: 5px;
+      }
+      .event-btn svg {
+        margin-left: auto;
+      }
+      .event-heading {
+        display: none;
+      }
+      .hero {
+        background: linear-gradient(120deg, #1c3532, #112629);
+        overflow: hidden;
+        isolation: isolate;
+        min-height: 173px;
+        position: relative;
+        padding: 19px 17px 17px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .hero > svg {
+        position: absolute;
+        bottom: 0;
+        right: -26px;
+        height: 96%;
+        width: auto;
+        z-index: -1;
+      }
+      .hero:after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background: linear-gradient(90deg, #1b3331 0%, rgba(27, 51, 49, 0.88) 34%, transparent 72%);
+      }
+      .hero .when {
+        color: var(--lemon);
+        font-size: 14px;
+        font-weight: 650;
+      }
+      .time {
+        font-size: clamp(24px, 6vw, 35px);
+        font-weight: 730;
+        letter-spacing: -0.045em;
+        line-height: 1.22;
+        margin-top: 6px;
+      }
+      .hero h2 {
+        font-size: 18px;
+      }
+      .hero p {
+        color: #c9d8d5;
+        font-size: 13px;
+        margin-top: 3px;
+      }
+      .metrics {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr 1.5fr;
+        padding: 18px 0;
+        border-bottom: 1px solid var(--line);
+        text-align: center;
+      }
+      .metrics div + div {
+        border-left: 1px solid var(--line);
+      }
+      .metrics small,
+      .metrics strong {
+        display: block;
+      }
+      .metrics strong {
+        font-size: 16px;
+        margin-top: 3px;
+      }
+      .hero-foot {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 15px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 17px;
+      }
+      .hero-foot small {
+        font-size: 13px;
+      }
+      .hero-foot button {
+        flex: 1;
+      }
+      .count {
+        color: var(--lime);
+        font-size: 14px;
+      }
+      .count.full {
+        color: var(--peach);
+      }
+      .bar {
+        height: 6px;
+        background: #303d43;
+        margin: 13px 0 8px;
+        border-radius: 3px;
+        overflow: hidden;
+      }
+      .bar i {
+        display: block;
+        height: 100%;
+        background: var(--lime);
+        border-radius: 3px;
+      }
+      .person {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-height: 53px;
+      }
+      .person + .person {
+        border-top: 1px solid #253037;
+      }
+      .person b {
+        flex: 1;
+        font-size: 15px;
+      }
+      .person .quiet {
+        margin-left: auto;
+        font-weight: 500;
+      }
+      .friend-row {
+        min-height: 65px;
+        gap: 8px;
+      }
+      .friend-row b {
+        min-width: 0;
+      }
+      .friend-row .secondary {
+        color: var(--lemon);
+        padding-inline: 10px;
+        flex: none;
+        font-size: 14px;
+      }
+      .friend-row .quiet {
+        flex: none;
+      }
+      .chat-meta {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .chat-meta b {
+        font-size: 14px;
+      }
+      .chat-meta button {
+        flex: none;
+      }
+      .line-action {
+        background: #133e32;
+        color: #94fbbe;
+        border: 1px solid #326553;
+        font-size: 14px;
+      }
+      .line-action:not([href]):not(button) {
+        opacity: 0.5;
+        pointer-events: none;
+      }
+      .thread {
+        display: flex;
+        flex-direction: column;
+        padding: 14px 10px;
+        margin: 12px 0;
+        gap: 14px;
+        border: 1px solid var(--line);
+        background: #0d151a;
+        border-radius: 16px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        height: clamp(168px, 33dvh, 324px);
+        min-height: 168px;
+      }
+      .thread:empty {
+        display: none;
+      }
+      .chat-empty {
+        text-align: center;
+        margin: auto;
+        padding: 8px;
+      }
+      .chat-empty svg {
+        color: var(--lime);
+        margin-bottom: 10px;
+      }
+      .chat-empty p {
+        margin-top: 5px;
+      }
+      .turn {
+        display: flex;
+        gap: 7px;
+        max-width: 91%;
+        align-items: flex-start;
+        align-self: flex-start;
+      }
+      .turn .avatar {
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+      }
+      .turn > div {
+        min-width: 0;
+      }
+      .turn time {
+        display: block;
+        font-size: 11px;
+        color: var(--fog);
+        margin-top: 3px;
+      }
+      .turn.mine {
+        align-self: flex-end;
+      }
+      .turn.mine time {
+        text-align: right;
+      }
+      .bubble {
+        border-radius: 3px 14px 14px;
+        background: #263540;
+        padding: 9px 12px;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+      }
+      .mine .bubble {
+        background: #d0f996;
+        color: #162610;
+        border-radius: 14px 3px 14px 14px;
+      }
+      .bubble a {
+        padding: 0;
+        text-decoration: underline;
+        display: inline;
+        word-break: break-all;
+      }
+      .composer {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 8px;
+        align-items: end;
+      }
+      .composer textarea,
+      #lineText {
+        min-height: 48px;
+        max-height: 160px;
+        resize: vertical;
+        font-size: 16px;
+        line-height: 1.4;
+      }
+      .composer .primary {
+        min-height: 48px;
+      }
+      .chat-foot {
+        border-top: 1px solid var(--line);
+        margin-top: 10px;
+        padding-top: 5px;
+      }
+      .chat-foot small {
+        flex: 1;
+      }
+      .chat-foot .quiet {
+        font-size: 13px;
+      }
+      .chat-status {
+        font-size: 12px;
+      }
+      .line-note {
+        background: #101a20;
+        border-radius: 12px;
+        padding: 12px;
+      }
+      .line-note p {
+        margin-top: 6px;
+      }
+      .line-note a {
+        display: inline;
+        min-height: 0;
+        padding: 0;
+        color: var(--lemon);
+        text-decoration: underline;
+      }
+      .wait {
+        padding-top: 16px;
+        border-top: 1px solid var(--line);
+        margin-top: 8px;
+      }
+      .wait h3 {
+        color: #d7e0e6;
+        font-size: 15px;
+      }
+      .wait p {
+        font-size: 13px;
+        margin-top: 7px;
+      }
+      .wait .avatar {
+        background: #382e27;
+        color: var(--peach);
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        margin-top: 16px;
+      }
+      .actions button {
+        flex: 1;
+      }
+      .foot {
+        margin: 22px auto 0;
+        padding-bottom: calc(94px + env(safe-area-inset-bottom));
+        border-top: 1px solid var(--line);
+        padding-top: 8px;
+        font-size: 12px;
+      }
+      .foot .quiet {
+        flex: none;
+      }
+      .empty {
+        padding: 32px 20px;
+        text-align: center;
+      }
+      .empty > svg {
+        margin: 0 auto 13px;
+        display: block;
+        color: var(--lime);
+      }
+      .empty p {
+        margin: 8px auto 18px;
+        max-width: 32em;
+      }
+      .venue-art {
+        height: 147px;
+        display: flex;
+        align-items: end;
+        justify-content: center;
+        overflow: hidden;
+        background: #193534;
+      }
+      .venue-art svg {
+        width: 100%;
+        height: auto;
+        max-height: 100%;
+      }
+      .venue-art.blue {
+        background: #203854;
+      }
+      .venue-art.green {
+        background: #233d30;
+      }
+      .venue h2 {
+        margin: 4px 0 8px;
+      }
+      .venue p {
+        margin-bottom: 10px;
+      }
+      .venue .spread {
+        margin-top: 14px;
+      }
+      .district {
+        color: var(--lemon);
+        font-weight: 600;
+      }
+      .note {
+        background: #212b31;
+        padding: 12px 14px;
+        border-radius: 12px;
+        color: #ccd6db;
+        font-size: 13px;
+      }
+      dialog {
+        width: min(100%, 485px);
+        max-width: 100%;
+        max-height: 94vh;
+        max-height: 94dvh;
+        overscroll-behavior: contain;
+        border: 1px solid #34434c;
+        padding: 0;
+        border-radius: 22px 22px 0 0;
+        background: #151e24;
+        color: inherit;
+        margin: auto auto 0;
+      }
+      dialog::backdrop {
+        background: #03070bc9;
+      }
+      .sheet {
+        padding: 10px 20px calc(24px + env(safe-area-inset-bottom));
+      }
+      .sheet > .spread {
+        margin-bottom: 12px;
+      }
+      .sheet h2 {
+        font-size: 20px;
+      }
+      .sheet .icon {
+        margin-right: -10px;
+      }
+      form {
+        min-width: 0;
+      }
+      label {
+        display: grid;
+        min-width: 0;
+        gap: 6px;
+        font-weight: 550;
+        font-size: 14px;
+      }
+      input,
+      select,
+      textarea {
+        appearance: none;
+        min-width: 0;
+        max-width: 100%;
+        width: 100%;
+        border: 1px solid #3b4952;
+        background: #0d1419;
+        padding: 10px 11px;
+        border-radius: 11px;
+        font-size: 16px;
+        line-height: 1.4;
+        min-height: 46px;
+        font-weight: 450;
+      }
+      select {
+        appearance: auto;
+      }
+      input[type='date'],
+      input[type='time'] {
+        display: block;
+        appearance: auto;
+      }
+      textarea {
+        resize: vertical;
+        min-height: 200px;
+        line-height: 1.6;
+        font-size: 15px;
+      }
+      .fields {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 12px;
+      }
+      .pick {
+        width: 100%;
+        display: flex;
+        justify-content: flex-start;
+        padding: 8px 10px;
+        gap: 10px;
+        text-align: left;
+      }
+      .pick + .pick {
+        border-top: 1px solid var(--line);
+        border-radius: 0;
+      }
+      .pick svg {
+        margin-left: auto;
+        color: var(--lime);
+      }
+      #toast {
+        position: fixed;
+        bottom: calc(83px + env(safe-area-inset-bottom));
+        left: 50%;
+        transform: translateX(-50%);
+        width: max-content;
+        max-width: 90%;
+        padding: 11px 16px;
+        border-radius: 12px;
+        background: #e3f4d6;
+        color: #172716;
+        font-weight: 650;
+        box-shadow: 0 4px 12px #0005;
+        z-index: 5;
+      }
+      #toast:empty,
+      #error:empty {
+        display: none;
+      }
+      #error {
+        color: #ffb09e;
+        font-size: 14px;
+        margin-top: 14px;
+      }
+      @media (max-width: 354px) {
+        .wrap {
+          width: calc(100% - 24px);
+        }
+        .hero > svg {
+          right: -57px;
+        }
+        .pad,
+        .sheet {
+          padding-inline: 13px;
+        }
+        .hero-foot {
+          gap: 5px;
+        }
+        .hero-foot button {
+          flex-basis: 100%;
+        }
+        .hero h2 {
+          font-size: 16px;
+        }
+        .hero .when {
+          font-size: 13px;
+        }
+        nav button {
+          font-size: 12px;
+        }
+      }
+      @media (min-width: 600px) {
+        .wrap {
+          width: min(1080px, 100% - 64px);
+        }
+        .hero {
+          min-height: 196px;
+          padding: 25px;
+        }
+        .hero > svg {
+          right: 0;
+          height: 108%;
+        }
+        .hero h2 {
+          font-size: 22px;
+        }
+        .hero-foot {
+          padding: 14px 23px;
+        }
+        .hero-foot button {
+          flex: none;
+        }
+        .pad {
+          padding: 22px 24px;
+        }
+        .metrics strong {
+          font-size: 18px;
+        }
+        .venues {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        dialog {
+          margin: auto;
+          border-radius: 22px;
+        }
+        .sheet {
+          padding: 15px 24px 24px;
+        }
+      }
+      @media (min-width: 850px) {
+        .top {
+          min-height: 78px;
+        }
+        nav {
+          position: static;
+          background: none;
+          border: 0;
+          gap: 10px;
+          padding: 0;
+        }
+        nav button {
+          flex: none;
+          flex-direction: row;
+          font-size: 15px;
+          min-height: 43px;
+          padding: 0 16px;
+          gap: 9px;
+        }
+        nav button[aria-current] {
+          background: #202b21;
+        }
+        .heading {
+          margin: 35px 0 10px;
+        }
+        .heading .primary {
+          padding: 0 20px;
+          min-height: 48px;
+        }
+        .notice {
+          font-size: 14px;
+          margin-bottom: 27px;
+        }
+        .layout {
+          grid-template-columns: minmax(280px, 33%) minmax(0, 1fr);
+          gap: 28px;
+        }
+        .event-heading {
+          display: flex;
+          margin-bottom: 15px;
+        }
+        .event-heading h2 {
+          font-size: 18px;
+        }
+        .events {
+          display: grid;
+          gap: 12px;
+        }
+        .event-btn {
+          width: 100%;
+          padding: 17px 15px;
+          gap: 14px;
+        }
+        .event-btn b {
+          font-size: 16px;
+        }
+        .venues {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          align-items: stretch;
+        }
+        .venue {
+          display: flex;
+          flex-direction: column;
+        }
+        .venue .pad {
+          display: flex;
+          flex-direction: column;
+          flex: 1;
+          padding: 19px;
+        }
+        .venue .spread {
+          margin-top: auto;
+          padding-top: 12px;
+        }
+        .foot {
+          padding-bottom: 30px;
+        }
+        .foot small {
+          font-size: 13px;
+        }
+        #toast {
+          bottom: 28px;
+        }
+        .hero {
+          min-height: 218px;
+        }
+        .hero > svg {
+          right: 0;
+          height: 100%;
+        }
+      }
+      @media (hover: hover) {
+        button:hover:not(:disabled),
+        a:hover {
+          filter: brightness(1.12);
+        }
+        .quiet:hover {
+          color: white;
+        }
+        .pick:hover {
+          background: #26333a;
+        }
+        .event-btn:hover {
+          border-color: #8da39d;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="top wrap">
+        <div class="row brand">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="#c0f65a" aria-hidden="true">
+            <path d="M5 6H27a18 18 0 0 1 0 36H1l5.2-9H27a9 9 0 0 0 0-18H10z" />
+            <path d="M4 20h12l-4.5 8H0z" />
+            <circle cx="26" cy="24" r="5.4" /></svg
+          >DinkScope
+        </div>
+        <nav aria-label="主選單"></nav>
+        <button id="profile" data-act="profile" aria-label="編輯我的暱稱"></button>
+      </div>
+    </header>
+    <main class="wrap"></main>
+    <footer class="wrap foot spread">
+      <small id="saved"></small>
+      <button class="quiet" data-act="reset">清空資料</button>
+    </footer>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog aria-labelledby="title">
+      <div class="sheet">
+        <div class="spread">
+          <h2 id="title"></h2>
+          <button data-act="close" class="icon" aria-label="關閉"></button>
+        </div>
+        <div id="body"></div>
+        <div id="error" role="alert"></div>
+      </div>
+    </dialog>
+    <noscript>請開啟 JavaScript 後使用這份本機揪團原型。</noscript>
+
+    <script>
+      'use strict'
+      const $ = (q) => document.querySelector(q)
+      const venues = [
+        {
+          city: '臺北市',
+          area: '內湖',
+          name: '玩玩匹克',
+          address: '內湖區行善路 62 號 1 樓',
+          detail: '室內獨立場地，周邊緩衝空間有限，適合輕鬆練習。',
+          url: 'https://funpickleball.com.tw/',
+        },
+        {
+          city: '新北市',
+          area: '板橋',
+          name: '樂活匹克球館',
+          address: '板橋區大觀路一段 38 巷 156 弄 175 號之 2',
+          detail: '設有三面場地，可租場或參加 Open Play。',
+          url: 'https://banqiao.loho-pickleball.com/',
+        },
+        {
+          city: '新北市',
+          area: '三重',
+          name: '大都會公園',
+          address: '三重區二重疏洪道，大都會棒球場旁',
+          detail: '鄰近疏洪十二路的戶外練習場，出發前請確認天氣與開放狀況。',
+          url: 'https://wedid.ntpc.gov.tw/Governance/Detail/RApPko96Pe64',
+        },
+      ]
+      const pages = ['我的揪團', '場地探索', '球友名單']
+      const paths = {
+        calendar: 'M4 5h16v16H4zM8 3v5m8-5v5M4 11h16M8 15h2m4 0h2',
+        court: 'M2 5h20v14H2zM9 5v14m6-14v14M2 12h7m6 0h7M12 3v18',
+        friends:
+          'M3 20v-2a5 5 0 0 1 5-5h3a5 5 0 0 1 5 5v2M9.5 3a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7M16 4a3 3 0 0 1 0 6m2 4q3 1 3 5',
+        plus: 'M12 4v16M4 12h16',
+        close: 'M5 5l14 14M19 5 5 19',
+        next: 'M9 5l7 7-7 7',
+        down: 'M5 9l7 7 7-7',
+        copy: 'M9 8h11v13H9zM15 5V3H4v13h2',
+        message: 'M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2ZM8 9h8M8 13h5',
+        out: 'M10 4H4v16h16v-6M14 3h7v7M10 14 21 3',
+        info: 'M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20M12 11v5M12 7v.5',
+      }
+      function icon(name, size = 19) {
+        return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="${size}" height="${size}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="${paths[name]}"/></svg>`
+      }
+      function court(id, v) {
+        const [floor, zone] = [
+          ['#218175', '#54ae95'],
+          ['#2b60a3', '#6bb5c7'],
+          ['#2d7654', '#68af69'],
+        ][v]
+        return `<svg viewBox="0 0 358 210" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+   <radialGradient id="ball${id}" cx=".29" cy=".23" r=".83"><stop stop-color="#efffaa"/><stop offset=".6" stop-color="#c0f65a"/><stop offset="1" stop-color="#77ae2c"/></radialGradient>
+   <pattern id="net${id}" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 4V0H4" stroke="#c1e9d5" fill="none" stroke-width=".55"/></pattern>
+  </defs>
+  <circle cx="256" cy="120" r="109" fill="#a9edc0" opacity=".055"/>
+  <circle cx="256" cy="120" r="88" fill="#a9edc0" opacity=".06"/>
+  <path d="M10 145V102h35V86h23v11h24V68h21V91h18V56h22v27h19V70h12V90h12V62h20v24h24v-8h21v14h20V60h17v30h18V72h16v16h26v74Z" fill="#7ddbbe" opacity=".13"/>
+  <path d="M300 125V89h4l-2-9h3l-2-9h3l-2-9h3l-2-9h3l-2-9h4v-8h3V18h2v18h3v8h4l-2 9h3l-2 9h3l-2 9h3l-2 9h3l-2 9h4v36Z" fill="#9fe6d5" opacity=".43"/>
+  <path d="M6 210 117 99l281 38v80Z" fill="${floor}"/>
+  <path d="m68 152 144-41 65 9-157 57Z" fill="${zone}"/>
+  <g fill="none" stroke="#caf1dc" stroke-width="2">
+   <path d="m47 144 83-39 251 36-131 79zM68 152l144-41M120 177l157-57M78 130l41 8m124 11 62 17"/>
+  </g>
+  <path d="M82 164v-32l165-31v15Z" fill="#102523" opacity=".93"/><path d="M82 164v-32l165-31v15Z" fill="url(#net${id})"/>
+  <path d="M82 132l165-31" fill="none" stroke="#e1ffdf" stroke-width="3"/>
+  <path d="M82 127v39m165-69v21" stroke="#0b2022" stroke-width="5"/>
+  <path d="M68 90Q191-13 262 82" fill="none" stroke="#d6f898" stroke-dasharray="5 6" stroke-width="2" opacity=".65"/>
+  <ellipse cx="276" cy="180" rx="39" ry="7" fill="#0b312e" opacity=".47"/>
+  <g transform="translate(260 87) rotate(20)">
+   <circle r="37" fill="url(#ball${id})"/>
+   <g fill="#31562b"><circle r="6.1"/><circle cx="-19" cy="-13" r="5"/><circle cx="6" cy="-21" r="5.2"/><ellipse cx="-8" cy="-32" rx="4" ry="2.2"/><ellipse cx="25" cy="-8" rx="4" ry="5.2"/><ellipse cx="-27" cy="9" rx="3.8" ry="5"/><circle cx="-10" cy="20" r="5.4"/><circle cx="15" cy="15" r="5.5"/><ellipse cx="9" cy="31" rx="4.4" ry="2.3"/></g>
+  </g></svg>`
+      }
+      const esc = (x) =>
+        String(x)
+          .replaceAll('&', '&amp;')
+          .replaceAll('<', '&lt;')
+          .replaceAll('>', '&gt;')
+          .replaceAll('"', '&quot;')
+      const key = 'dinkscope.taiwan.demo.v1'
+      const now = () => new Date(Date.now() + 28800000).toISOString()
+      const date = (d) => new Date(Date.now() + 28800000 + d * 86400000).toISOString().slice(0, 10)
+      const stamp = (g) => g.date + 'T' + g.start
+      const locked = (g) => stamp(g) <= now().slice(0, 16)
+      const day = (g) =>
+        `${+g.date.slice(5, 7)}/${+g.date.slice(8)}（${'日一二三四五六'[new Date(g.date).getUTCDay()]}）`
+      const title = (g) => `${venues[g.v].area}・${venues[g.v].name}`
+      const fee = (g) => (g.fee ? 'NT$ ' + g.fee.toLocaleString('zh-TW') : '免分攤')
+      const status = (g) =>
+        locked(g)
+          ? '已截止'
+          : g.q.length >= g.cap
+            ? `額滿 · 候補 ${g.q.length - g.cap} 人`
+            : `還缺 ${g.cap - g.q.length} 人`
+      const blank = () => ({ me: '我', friends: [], games: [], chats: [], next: 1, selected: 0 })
+      function seed() {
+        return {
+          me: '小安',
+          friends: ['小晴', 'Max', '阿凱', '芋圓', '小田'],
+          games: [
+            {
+              id: 1,
+              v: 0,
+              date: date(1),
+              start: '19:00',
+              end: '21:00',
+              mode: '雙打',
+              level: '初階',
+              cap: 4,
+              fee: 200,
+              q: ['小安', '小晴', '阿凱'],
+              sample: true,
+            },
+            {
+              id: 2,
+              v: 1,
+              date: date(3),
+              start: '10:00',
+              end: '12:00',
+              mode: '雙打',
+              level: '中階',
+              cap: 4,
+              fee: 250,
+              q: ['小安', 'Max', '芋圓', '小晴', '小田'],
+              sample: true,
+            },
+          ],
+          next: 3,
+          selected: 1,
+        }
+      }
+      let state = blank(),
+        temporary = false,
+        tab = 0,
+        toastTimer
+      function save() {
+        try {
+          localStorage.setItem(key, JSON.stringify(state))
+          temporary = false
+        } catch {
+          temporary = true
+        }
+        $('#saved').textContent = temporary
+          ? '暫存模式，關閉或重新整理即遺失。'
+          : '僅存於此瀏覽器 · 不讀取通訊錄'
+      }
+      try {
+        const raw = localStorage.getItem(key)
+        const s = raw === null ? seed() : JSON.parse(raw)
+        if (s === null) state = blank()
+        else if (typeof s.me === 'string' && Array.isArray(s.friends) && Array.isArray(s.games)) state = s
+      } catch {
+        temporary = true
+        state = seed()
+      }
+      // Existing local rosters have no conversation data. Match by unique nickname, never by row number.
+      if (!Array.isArray(state.chats)) state.chats = []
+      const selected = () => state.games.find((g) => g.id === state.selected)
+      const available = (g) => [state.me, ...state.friends].filter((n) => !g.q.includes(n))
+      function avatar(n) {
+        const me = n === state.me
+        return `<span class="avatar ${me ? 'me' : 'c' + (state.friends.indexOf(n) % 4)}" aria-hidden="true">${esc(Array.from(n)[0])}</span>`
+      }
+      function toast(text) {
+        clearTimeout(toastTimer)
+        $('#toast').textContent = text
+        toastTimer = setTimeout(() => ($('#toast').textContent = ''), 3800)
+      }
+      const dialog = $('dialog')
+      function open(heading, html) {
+        $('#title').textContent = heading
+        $('#body').innerHTML = html
+        $('#error').textContent = ''
+        if (!dialog.open) dialog.showModal()
+        dialog.scrollTop = 0
+        const target = dialog.querySelector('[autofocus]') || dialog.querySelector('button')
+        target.focus({ preventScroll: true })
+      }
+      function finish(msg) {
+        save()
+        dialog.close()
+        render()
+        toast(msg)
+      }
+      function error(msg) {
+        $('#error').textContent = msg
+        $('#error').scrollIntoView({ block: 'nearest' })
+      }
+      function confirmAction(heading, text, action, yes) {
+        open(
+          heading,
+          `<p>${esc(text)}</p><div class="actions"><button class="secondary" data-act="close">先不要</button><button id="yes" class="destructive">${action}</button></div>`,
+        )
+        $('#yes').onclick = yes
+      }
+      function render() {
+        $('nav').innerHTML = pages
+          .map(
+            (p, i) =>
+              `<button data-act="tab" data-i="${i}"${tab === i ? ' aria-current="page"' : ''}>${icon(['calendar', 'court', 'friends'][i], 20)}${p}</button>`,
+          )
+          .join('')
+        $('#profile').innerHTML =
+          avatar(state.me) + `<span class="nickname">${esc(state.me)}</span>` + icon('down', 15)
+        const friends = tab === 2
+        $('main').innerHTML =
+          `<div class="spread heading"><h1>${tab === 0 ? '雙北揪團' : pages[tab]}</h1>
+ <button class="primary" data-act="${friends ? 'friend' : 'new'}">${icon('plus')}${friends ? '新增球友' : '發起活動'}</button></div>
+ <p class="row notice">${icon('info', 16)}<span>${friends ? '單機體驗。名單與對話只存在這台裝置，對方不會收到訊息。' : '單機體驗。尚未訂場，不會自動通知球友。'}</span></p>` +
+          (friends ? friendsPage() : tab === 1 ? venuePage() : gamePage())
+        const rail = $('.events'),
+          current = $('.event-btn[aria-current]')
+        if (rail && current) rail.scrollLeft = current.offsetLeft - rail.offsetLeft
+      }
+      function gamePage() {
+        const g = selected()
+        if (!g)
+          return `<section class="panel empty">${icon('calendar', 40)}<h2>還沒有活動</h2><p>挑一座雙北球場，再和球友約個時間。</p><button class="secondary" data-act="tab" data-i="1">探索場地${icon('next')}</button></section>`
+        const active = g.q.slice(0, g.cap),
+          waiting = g.q.slice(g.cap)
+        const list = (names, offset) =>
+          names
+            .map(
+              (n, i) =>
+                `<li class="person">${offset ? `<span class="avatar">${i + 1}</span>` : avatar(n)}<b>${esc(n)}${n === state.me && n !== '我' ? ' <small>（我）</small>' : ''}</b><button class="quiet" data-act="leave" data-i="${offset + i}" aria-label="取消 ${esc(n)} 的報名">取消報名</button></li>`,
+            )
+            .join('')
+        const sorted = [...state.games].sort(
+          (a, b) => Number(locked(a)) - Number(locked(b)) || stamp(a).localeCompare(stamp(b)),
+        )
+        return `<div class="layout"><aside style="min-width:0"><div class="spread event-heading"><h2>我的活動</h2><small>${sorted.length} 場</small></div>
+ <div class="events" aria-label="切換活動">${sorted
+   .map(
+     (
+       t,
+     ) => `<button class="event-btn" data-act="pick" data-i="${t.id}"${t === g ? ' aria-current="true"' : ''}>
+ <span class="day"><span>${+t.date.slice(5, 7)} 月</span><strong>${t.date.slice(8)}</strong></span>
+ <span><b>${venues[t.v].area} ${t.mode} · ${t.start}</b><small>${t.level}　${status(t)}</small></span>${icon('next', 16)}</button>`,
+   )
+   .join('')}</div></aside>
+ <div class="stack">
+ <article class="panel">
+  <div class="hero">${court('feature', g.v)}
+  <div><div class="when">${g.date === date(0) ? '今天 · ' : g.date === date(1) ? '明天 · ' : g.date.slice(0, 4) + ' / '}${day(g)}</div><div class="time">${g.start} – ${g.end}</div></div>
+  <div><h2>${title(g)}</h2><p>${g.sample ? '範例活動 · ' : ''}${locked(g) ? '報名已截止' : '尚未訂場'}</p></div></div>
+  <div class="metrics"><div><small>賽制</small><strong>${g.mode}</strong></div><div><small>程度</small><strong>${g.level}</strong></div><div><small>預估每人分攤</small><strong>${fee(g)}</strong></div></div>
+  <div class="hero-foot"><small>實際費用請向場館確認</small><button class="secondary" data-act="invite" ${locked(g) ? 'disabled' : ''}>${icon('copy', 17)}LINE 邀請文字</button></div>
+ </article>
+ <section class="panel pad">
+  <div class="spread"><h2>正取 ${active.length} / ${g.cap}</h2><b class="count ${active.length === g.cap ? 'full' : ''}">${status(g)}</b></div>
+  <div class="bar"><i style="width:${(100 * active.length) / g.cap}%"></i></div>
+  <ul aria-label="正取名單">${list(active, 0)}</ul>
+  <div class="wait"><h3>候補 ${waiting.length} 人</h3><p>正取取消時，依候補順序自動遞補。</p><ul aria-label="候補名單">${list(waiting, g.cap)}</ul></div>
+  <div class="actions"><button class="primary" data-act="add" ${locked(g) ? 'disabled' : ''}>${icon('plus')}${active.length === g.cap ? '加入候補' : '登記報名'}</button></div>
+ </section>
+ <div class="spread"><button class="quiet" data-act="venue">${icon('court')}查看場地</button><button class="danger" data-act="cancel">取消活動</button></div>
+ </div></div>`
+      }
+      function venuePage() {
+        return `<div class="venues">${venues
+          .map(
+            (
+              v,
+              i,
+            ) => `<section class="panel venue"><div class="venue-art ${['', 'blue', 'green'][i]}">${court(i, i)}</div>
+ <div class="pad"><small class="district">${v.city} · ${v.area}</small><h2>${v.name}</h2><p>${v.address}</p><p>${v.detail}</p>
+ <div class="spread"><a class="link" rel="noopener noreferrer" target="_blank" href="${v.url}">${i === 2 ? '市府資訊' : '場館官網'}${icon('out', 16)}</a>
+ <button class="secondary" data-act="new" data-i="${i}" aria-label="在${v.area}揪團">在這裡揪團</button></div></div></section>`,
+          )
+          .join('')}</div>
+ <p class="note" style="margin-top:16px">開啟外部連結需要網路。場地規則、費用與時段以各場館或市府公告為準。</p>`
+      }
+      function friendsPage() {
+        return `<div class="panel pad"><div class="person">${avatar(state.me)}<b>${esc(state.me)} <small>（我）</small></b><button class="link" data-act="profile">編輯暱稱</button></div>
+ <div class="wait"><h3>球友 ${state.friends.length} 人</h3><p>${state.friends.length ? '先聊聊想打球的時間，再到 LINE 約細節。' : '新增球友後，就可以試用一對一對話。'}</p></div>
+ <ul>${state.friends.map((n, i) => `<li class="person friend-row">${avatar(n)}<b>${esc(n)}</b><button class="secondary" aria-label="和 ${esc(n)} 對話" data-act="chat" data-i="${i}">${icon('message', 17)}對話</button><button class="quiet" aria-label="移除 ${esc(n)}" data-act="remove" data-i="${i}">移除</button></li>`).join('')}</ul>
+ </div>`
+      }
+      function conversation(name) {
+        if (!state.friends.includes(name)) return
+        const thread = state.chats.find((t) => t.name === name) || { name, items: [] }
+        const people = [state.me, name],
+          drafts = ['', '']
+        let speaker = 0
+
+        function history() {
+          const list = $('#messages')
+          list.innerHTML = thread.items.length
+            ? ''
+            : `
+            <div class="chat-empty">${icon('message', 30)}
+            <h3>打個招呼吧</h3><p>這週末想一起打球嗎？</p></div>`
+          for (const item of thread.items) {
+            const mine = item.by === speaker
+            const when = new Date(item.at).toLocaleString('zh-TW', {
+              month: 'numeric',
+              day: 'numeric',
+              hour: '2-digit',
+              minute: '2-digit',
+              hourCycle: 'h23',
+              timeZone: 'Asia/Taipei',
+            })
+            // Only make a standalone personal LINE invitation clickable. All other text stays literal.
+            const body = /^https:\/\/line\.me\/ti\/p\/[a-zA-Z0-9_~.-]+$/.test(item.text)
+              ? `<a href="${esc(item.text)}" target="_blank" rel="noopener noreferrer">開啟 LINE 加好友連結 ${icon('out', 14)}</a>`
+              : esc(item.text)
+            list.insertAdjacentHTML(
+              'beforeend',
+              `<div class="turn ${mine ? 'mine' : ''}">
+                ${mine ? '' : avatar(people[item.by])}<div>
+                <div class="bubble">${body}</div>
+                <time>${esc(people[item.by])}　${esc(when)}</time>
+                </div></div>`,
+            )
+          }
+          list.scrollTop = list.scrollHeight
+          $('#clearThread').hidden = !thread.items.length
+          $('#chatStatus').textContent = temporary
+            ? '暫存模式，重新整理後對話會消失。'
+            : '模擬對話只存在這台裝置，不會送達對方。'
+        }
+
+        function show() {
+          const other = people[1 - speaker]
+          open(
+            '和 ' + other + ' 對話',
+            `
+            <p class="chat-status" id="chatStatus" role="status"></p>
+            <div id="messages" class="thread" role="log" aria-label="對話紀錄" tabindex="0"></div>
+            <form class="composer" id="composer">
+              <textarea rows="1" id="msg" maxlength="300" aria-label="訊息" placeholder="輸入訊息" autocomplete="off"></textarea>
+              <button class="primary" type="submit">送出</button>
+            </form>
+            <div class="spread" style="margin-top:10px">
+              <button class="line-action" id="handoff">${icon('out', 16)}轉到 LINE</button>
+              <button class="quiet" id="clearThread">清除對話</button>
+            </div>
+            <div class="chat-meta chat-foot"><small>目前以 ${esc(people[speaker])} 發言</small>
+              <button class="quiet" id="switchPerson">切換模擬身分</button>
+            </div>`,
+          )
+          const field = $('#msg'),
+            send = $('#composer button')
+          function updateDraft() {
+            drafts[speaker] = field.value
+            send.disabled = !field.value.trim()
+          }
+          field.value = drafts[speaker]
+          field.oninput = updateDraft
+          updateDraft()
+          history()
+          $('#composer').onsubmit = (e) => {
+            e.preventDefault()
+            const text = field.value.trim()
+            if (!text || text.length > 300) return
+            if (!state.chats.includes(thread)) state.chats.push(thread)
+            thread.items.push({ by: speaker, text, at: Date.now() })
+            save()
+            field.value = ''
+            updateDraft()
+            history()
+            field.focus({ preventScroll: true })
+          }
+          $('#switchPerson').onclick = () => {
+            speaker = 1 - speaker
+            show()
+          }
+          $('#clearThread').onclick = () => {
+            open(
+              '清除對話',
+              `<p>清除和 ${esc(name)} 的本機對話？球友名單與報名不受影響。</p>
+              <div class="actions"><button id="back" class="secondary">返回對話</button>
+              <button id="erase" class="destructive">確認清除</button></div>`,
+            )
+            $('#back').onclick = show
+            $('#erase').onclick = () => {
+              thread.items = []
+              drafts.fill('')
+              state.chats = state.chats.filter((t) => t !== thread)
+              save()
+              show()
+            }
+          }
+          $('#handoff').onclick = () => linePreview(drafts[speaker].trim(), show)
+        }
+        show()
+      }
+
+      function linePreview(draft, back) {
+        open(
+          '轉到 LINE',
+          `<div class="stack">
+           <p>確認下方文字後，到 LINE 選擇收件人。對話紀錄不會一併帶出。</p>
+           <label>要分享的文字<textarea id="lineText" rows="3" maxlength="300" aria-label="LINE 文字"></textarea></label>
+           <div class="fields"><button class="secondary" id="copyLine">${icon('copy', 16)}複製文字</button>
+             <a class="line-action" id="shareLine" target="_blank" rel="noopener noreferrer">開啟 LINE${icon('out', 16)}</a></div>
+           <p id="lineFeedback" role="status">若無法開啟 LINE，可以複製文字後自行貼上。</p>
+           <div class="line-note"><b>還沒加 LINE 好友？</b>
+            <p>雙方同意後，可從 LINE <a href="https://help.line.me/line/?contentId=200000585&amp;lang=zh-Hant" target="_blank" rel="noopener noreferrer">複製加好友連結</a>，私下交換。原型只供試用，請勿輸入真實聯絡資料。</p></div>
+           <button class="quiet" id="returnChat">返回對話</button>
+         </div>`,
+        )
+        const field = $('#lineText'),
+          share = $('#shareLine'),
+          copy = $('#copyLine'),
+          note = $('#lineFeedback')
+        field.value = draft || '嗨，這週末有空一起打匹克球嗎？'
+        const hint = note.textContent
+        field.oninput = () => {
+          const valid = !!field.value.trim()
+          copy.disabled = !valid
+          if (valid) {
+            const text = new URLSearchParams([['text', field.value]]).get('text')
+            share.href = 'https://line.me/R/share?text=' + encodeURIComponent(text)
+          } else share.removeAttribute('href')
+          note.textContent = valid ? hint : '請先輸入要分享的文字。'
+        }
+        field.oninput()
+        copy.onclick = () => copyText(field, note)
+        $('#returnChat').onclick = back
+      }
+      async function copyText(field, note) {
+        try {
+          await navigator.clipboard.writeText(field.value)
+          note.textContent = '已複製，尚未發送。請自行貼到 LINE。'
+        } catch {
+          field.focus()
+          field.select()
+          field.setSelectionRange(0, field.value.length)
+          note.textContent = '瀏覽器無法自動複製，請長按上方文字或使用鍵盤複製。'
+        }
+      }
+      function create(v) {
+        open(
+          '發起活動',
+          `<form id="create" class="stack">
+ <label>球場<select name="v">${venues.map((a, i) => `<option value="${i}" ${i === v ? 'selected' : ''}>${a.area}・${a.name}</option>`).join('')}</select></label>
+ <label>活動日期（台灣時間）<input type="date" name="date" required min="${date(0)}" value="${date(1)}"></label>
+ <div class="fields">
+ <label>開始時間<input type="time" name="start" value="19:00" required></label>
+ <label>結束時間<input type="time" name="end" value="21:00" required></label>
+ <label>賽制<select name="mode"><option>雙打</option><option>單打</option></select></label>
+ <label>程度<select name="level">${['不限', '新手', '初階', '中階', '進階', '競技'].map((v) => `<option>${v}</option>`).join('')}</select></label>
+ <label>正取席位<input type="number" required name="cap" min="4" max="99" value="4" inputmode="numeric"></label>
+ <label>每人分攤（元）<input type="number" required name="fee" min="0" step="1" max="99999" inputmode="numeric" value="0"></label></div>
+ <p class="note">建立後會先替你登記一席。金額由揪團人預估，請另行確認場地與費用，這裡不會訂場或收款。</p>
+ <button class="primary">建立活動</button></form>`,
+        )
+        const form = $('#create')
+        form.elements.mode.onchange = () => {
+          const cap = form.elements.cap
+          const min = form.elements.mode.value === '雙打' ? 4 : 2
+          if (+cap.value === +cap.min || +cap.value < min) cap.value = min
+          cap.min = min
+        }
+        form.onsubmit = (e) => {
+          e.preventDefault()
+          const data = Object.fromEntries(new FormData(form))
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(data.date) || locked(data)) return error('請選擇未來的開始時間。')
+          if (data.end <= data.start) return error('結束時間須晚於開始時間，且在同一天。')
+          const g = { ...data, id: state.next++, v: +data.v, cap: +data.cap, fee: +data.fee, q: [state.me] }
+          state.games.push(g)
+          state.selected = g.id
+          tab = 0
+          finish('已建立活動，請另外確認訂場。')
+        }
+      }
+      function nickname(mine = false, join = false) {
+        open(
+          mine ? '編輯我的暱稱' : '新增球友',
+          `<form id="nickname" class="stack"><label>${mine ? '我的暱稱' : '球友暱稱'}<input type="text" name="nickname" required maxlength="16" autocomplete="off" autofocus value="${mine ? esc(state.me) : ''}" placeholder="最多 16 個字"></label>
+ <p>暱稱僅供本機辨識，不讀取通訊錄。</p><button class="primary">${mine ? '儲存暱稱' : join ? '新增並報名' : '加入名單'}</button></form>`,
+        )
+        $('#nickname').onsubmit = (e) => {
+          e.preventDefault()
+          const name = e.target.elements.nickname.value.trim().normalize('NFC')
+          if (!name) return error('請輸入暱稱。')
+          const all = mine ? state.friends : [state.me, ...state.friends]
+          if (all.some((n) => n.toLowerCase() === name.toLowerCase()))
+            return error('這個暱稱已使用，請換一個。')
+          if (mine) {
+            for (const g of state.games) g.q = g.q.map((n) => (n === state.me ? name : n))
+            state.me = name
+            finish('已更新暱稱。')
+          } else {
+            if (join && locked(selected())) return error('報名已截止。')
+            state.friends.push(name)
+            if (join) register(name)
+            else finish('已加入球友名單。')
+          }
+        }
+      }
+      function register(name) {
+        const g = selected()
+        if (locked(g)) return error('報名已截止。')
+        if (!available(g).includes(name)) return error('這位球友已登記。')
+        g.q.push(name)
+        finish(`${name} 已列入${g.q.length > g.cap ? '候補第 ' + (g.q.length - g.cap) + ' 位' : '正取'}。`)
+      }
+      function invite(g) {
+        const v = venues[g.v]
+        const msg = `【雙北匹克球揪團${g.sample ? ' · 範例' : ''}】${g.mode} · ${g.level}
+${g.date.slice(0, 4)}/${day(g)} ${g.start}–${g.end}（台灣時間）
+${title(g)}
+${v.city}${v.address}
+正取 ${Math.min(g.cap, g.q.length)}/${g.cap} 人，${status(g)}
+預估每人${g.fee ? '分攤 ' + fee(g) : '免分攤'}
+想參加請直接回覆${state.me === '我' ? '我' : state.me}，額滿依序候補。
+尚未訂場，時段與費用待確認。
+場地資訊 ${v.url}`
+        open(
+          'LINE 邀請文字',
+          `<div class="stack"><textarea aria-label="邀請內容" readonly rows="10">${esc(msg)}</textarea><p id="copyNote" role="status">只複製文字，請自行貼到 LINE。這裡不會發送或同步報名。</p><button class="primary" id="copy">${icon('copy')}複製邀請文字</button></div>`,
+        )
+        const note = $('#copyNote'),
+          field = dialog.querySelector('textarea')
+        $('#copy').onclick = () => copyText(field, note)
+      }
+      document.addEventListener('click', (e) => {
+        const b = e.target.closest('[data-act]')
+        if (!b) return
+        const a = b.dataset.act,
+          i = Number(b.dataset.i || 0),
+          g = selected()
+        if (a === 'tab' || a === 'venue') {
+          tab = a === 'venue' ? 1 : i
+          render()
+          window.scrollTo(0, 0)
+        } else if (a === 'pick') {
+          state.selected = i
+          save()
+          render()
+        } else if (a === 'new') create(i)
+        else if (a === 'profile') nickname(true)
+        else if (a === 'friend') nickname(false)
+        else if (a === 'chat') conversation(state.friends[i])
+        else if (a === 'close') dialog.close()
+        else if (a === 'join-new') nickname(false, true)
+        else if (a === 'add') {
+          if (locked(g)) return render()
+          const names = available(g)
+          open(
+            g.q.length >= g.cap ? '加入候補' : '登記報名',
+            `<p>${names.length ? '選擇要登記的球友。每位球友限一席。' : '所有球友都已登記，還可以新增球友。'}</p>
+  ${names.map((n, j) => `<button class="pick" data-act="register" data-i="${j}">${avatar(n)}${esc(n)}${n === state.me ? '（我）' : ''}${icon('plus')}</button>`).join('')}
+  <button class="secondary wide" style="margin-top:15px" data-act="join-new">${icon('plus')}新增球友並報名</button>`,
+          )
+        } else if (a === 'register') register(available(g)[i])
+        else if (a === 'leave') {
+          const next = i < g.cap && g.q[g.cap],
+            name = g.q[i]
+          confirmAction(
+            '取消報名',
+            `取消 ${name} 的報名？${next ? `候補第 1 位 ${next} 會自動遞補。` : ''}`,
+            '確認取消報名',
+            () => {
+              g.q.splice(i, 1)
+              finish(next ? `${next} 已遞補為正取。` : `已取消 ${name} 的報名。`)
+            },
+          )
+        } else if (a === 'cancel') {
+          confirmAction(
+            '取消活動',
+            `取消 ${day(g)} ${g.start} 的${title(g)}活動？本機報名名單將移除，不會通知球友或取消場館預約。`,
+            '確認取消活動',
+            () => {
+              state.games = state.games.filter((t) => t !== g)
+              state.selected = state.games[0]?.id || 0
+              finish('已取消活動，請自行告知球友。')
+            },
+          )
+        } else if (a === 'remove') {
+          const name = state.friends[i]
+          if (state.games.some((t) => t.q.includes(name)))
+            return toast('這位球友仍有報名紀錄，請先取消報名。')
+          confirmAction('移除球友', `移除 ${name} 並刪除與這位球友的本機對話？`, '確認移除', () => {
+            state.chats = state.chats.filter((thread) => thread.name !== name)
+            state.friends.splice(i, 1)
+            finish('已移除球友。')
+          })
+        } else if (a === 'reset') {
+          confirmAction(
+            '清空本機資料',
+            '清除這份揪團原型的暱稱、球友、對話與所有活動？清空後無法還原。',
+            '確認清空',
+            () => {
+              state = blank()
+              tab = 0
+              finish('已清空本機揪團資料。')
+            },
+          )
+        } else if (a === 'invite') {
+          if (locked(g)) return render()
+          invite(g)
+        }
+      })
+      $('[data-act="close"]').innerHTML = icon('close', 22)
+      save()
+      render()
+    </script>
+  </body>
+</html>

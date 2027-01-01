@@ -1,0 +1,10 @@
+{
+  "appId": "app.dinkscope.coach",
+  "appName": "DinkScope",
+  "webDir": "dist",
+  "backgroundColor": "#0b1014",
+  "plugins": { "SystemBars": { "style": "DARK" } },
+  "ios": { "contentInset": "never", "preferredContentMode": "mobile" },
+  "android": { "allowMixedContent": false, "webContentsDebuggingEnabled": false },
+  "loggingBehavior": "debug"
+}

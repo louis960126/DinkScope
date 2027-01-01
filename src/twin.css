@@ -1,0 +1,173 @@
+.twin {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  min-width: 0;
+  padding: 12px 0;
+  border-block: 1px solid #303c44;
+  font-variant-numeric: tabular-nums;
+}
+.twin-films,
+.twin-settings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.twin-track {
+  overflow: hidden;
+  border-radius: 11px;
+  background: #06090b;
+}
+.twin-caption,
+.twin-time,
+.twin-play,
+.twin-fine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.twin-caption {
+  background: #212b31;
+  padding: 7px 12px;
+  color: #d5dfe5;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+.twin-caption b,
+.twin-point b,
+.twin-time strong {
+  color: #c0f65a;
+}
+.twin-track:nth-child(2) b,
+.twin-point:nth-child(2) b {
+  color: #55e6ff;
+}
+.twin .twin-track video {
+  position: static;
+  display: block;
+  width: 100%;
+  height: clamp(150px, 27vw, 42vh);
+  object-fit: contain;
+}
+.twin-time {
+  margin-top: 4px;
+}
+.twin-slider {
+  position: relative;
+  margin: -8px 0;
+}
+.twin input[type='range'] {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 36px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #c0f65a;
+}
+.twin-point:nth-child(2) input[type='range'] {
+  accent-color: #55e6ff;
+}
+.twin-slider i {
+  position: absolute;
+  pointer-events: none;
+  height: 7px;
+  top: 1px;
+  border-left: 2px solid #fff;
+}
+.twin-play {
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.twin-play select {
+  width: auto;
+  padding: 8px 6px;
+}
+.twin-align {
+  min-width: 0;
+  font-size: 14px;
+}
+.twin-align summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 9px 0;
+}
+.twin-align summary span {
+  font-size: 13px;
+  color: #a1afb9;
+  font-weight: 400;
+  margin-left: 10px;
+}
+.twin-point {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  background: #1b242b;
+  border-radius: 10px;
+  padding: 12px;
+  margin: 10px 0;
+}
+.twin-fine button {
+  flex: 1;
+}
+.twin-point .link {
+  min-height: 36px;
+}
+@media (max-width: 600px) {
+  .twin-films,
+  .twin-settings {
+    gap: 7px;
+  }
+  .twin-caption {
+    gap: 2px;
+    font-size: 12px;
+    padding: 6px;
+  }
+  .twin-settings {
+    grid-template-columns: minmax(0, 1fr);
+    margin: 8px 0;
+  }
+  .twin-point {
+    margin: 0;
+  }
+  .twin-play {
+    gap: 7px;
+  }
+  .twin-time strong {
+    font-size: 13px;
+  }
+  .twin-time small {
+    font-size: 12px;
+  }
+}
+@media (max-width: 600px) and (min-height: 620px) {
+  /* Keep the result of fine adjustments visible above the expanded controls. */
+  .twin-films {
+    position: sticky;
+    top: env(safe-area-inset-top, 0);
+    z-index: 2;
+    background: #141b21;
+    padding-bottom: 5px;
+  }
+}
+@media (max-width: 455px) {
+  .twin-films {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .twin .twin-track video {
+    height: clamp(110px, 44vw, 24vh);
+  }
+  .twin-caption {
+    padding: 4px 9px;
+  }
+  .twin-play .btn {
+    min-height: 39px;
+    padding-inline: 6px;
+  }
+  .twin-play .btn svg {
+    display: none;
+  }
+}

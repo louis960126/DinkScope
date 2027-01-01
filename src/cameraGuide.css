@@ -1,0 +1,112 @@
+.camera-guide {
+  display: grid;
+  gap: 13px;
+  min-width: 0;
+  color: #edf2f5;
+}
+.camera-guide p {
+  margin: 0;
+  line-height: 1.55;
+  font-size: 14px;
+}
+.camera-guide small {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+.camera-guide [role='status']:empty {
+  display: none;
+}
+.guide-stage {
+  width: 100%;
+  position: relative;
+  background: #080e13;
+  border-radius: 14px;
+  overflow: hidden;
+  justify-self: center;
+  box-shadow: 0 0 0 1px var(--edge);
+}
+.guide-stage svg:not(.lucide),
+.guide-stage video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.guide-stage video[hidden] {
+  display: none;
+}
+.guide-stage polygon,
+.guide-stage ellipse,
+.guide-stage rect {
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  stroke: var(--lime);
+  fill: #c0f65a0d;
+}
+.guide-stage ellipse {
+  fill: var(--lime);
+  stroke: var(--ink);
+  stroke-width: 1.3;
+}
+.guide-stage rect {
+  fill: none;
+  stroke: #60dafa;
+  stroke-width: 1.5;
+}
+.guide-off {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 10px;
+  color: var(--muted);
+  min-height: 115px;
+}
+.guide-off svg {
+  color: var(--lime);
+}
+.guide-select {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+}
+.guide-select select {
+  min-width: 0;
+  width: auto;
+}
+.guide-readings {
+  display: grid;
+  gap: 10px;
+}
+.guide-reading {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.45;
+  font-size: 14px;
+}
+.guide-reading strong {
+  display: block;
+  font-weight: 650;
+}
+.guide-reading svg {
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.guide-good svg {
+  color: var(--lime);
+}
+.guide-adjust svg,
+.guide-notice {
+  color: #ffcd84;
+}
+.guide-wait svg {
+  color: #78cfee;
+}
+.camera-guide .link {
+  font-size: 14px;
+  min-height: 36px;
+}

@@ -1,0 +1,219 @@
+.court-panel {
+  font-size: 14px;
+}
+.court-panel > summary {
+  min-height: 42px;
+  font-size: 16px;
+}
+.court-panel summary small {
+  color: var(--lime);
+  margin-left: 4px;
+}
+.court-panel input[type='range'] {
+  width: 100%;
+  min-height: 32px;
+  margin: 0;
+  accent-color: var(--lime);
+}
+.court-panel .link {
+  min-height: 36px;
+}
+.court-layout {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.court-layout > div {
+  flex: 1 1 210px;
+}
+.court-map {
+  width: min(100%, 226px);
+  display: block;
+  margin-inline: auto;
+  background: #0a151d;
+  border: 1px solid #314551;
+  border-radius: 12px;
+  cursor: crosshair;
+}
+.court-map text {
+  text-anchor: middle;
+  font-size: 1.85px;
+  fill: #c0d2d7;
+}
+.court-zone {
+  display: grid;
+  grid-template-columns: 4.5em 1fr 3em;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.court-zone b {
+  text-align: right;
+}
+.court-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  font-size: 13px;
+}
+.court-panel [data-result] {
+  fill: currentColor;
+  color: #e6e9ef;
+}
+.court-panel [data-result='success'] {
+  color: #68ddff;
+}
+.court-panel [data-result='error'] {
+  color: #ff9e79;
+}
+.court-log {
+  max-height: 270px;
+  overflow: auto;
+}
+.court-log > div {
+  padding: 10px 0;
+  border-top: 1px solid var(--edge);
+}
+.court-log small {
+  display: block;
+}
+dialog:has(.court-edit) {
+  max-width: min(96%, 900px);
+  max-height: 95dvh;
+  /* Keep the frame still when the magnifier or validation message appears. */
+  margin-block: 2.5dvh auto;
+  overflow-anchor: none;
+  scrollbar-gutter: stable;
+}
+.modalbody:has(.court-edit) {
+  gap: 8px;
+  padding: 14px;
+}
+.court-edit .court-photo {
+  margin-inline: auto;
+  max-width: 100%;
+  position: relative;
+  background: #060a0d;
+  isolation: isolate;
+  overflow: hidden;
+}
+.court-photo video {
+  object-fit: fill;
+}
+.court-photo > small {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  background: var(--ink);
+  padding: 5px;
+}
+.court-target,
+.court-target svg {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.court-target {
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.court-target:focus-visible {
+  outline-offset: -2px;
+}
+.court-target span {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+  background: var(--lime);
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--ink);
+  font-size: 13px;
+  font-weight: bold;
+}
+.court-target span[data-active='true'] {
+  background: #6ee6ff;
+  outline: 2px solid #fff;
+}
+.court-corners,
+.court-results,
+.court-seek,
+.court-adjust,
+.court-adjust > div > div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.court-corners,
+.court-adjust {
+  flex-wrap: wrap;
+}
+.court-corners {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 460px) {
+  .court-corners {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.court-corners button,
+.court-results button,
+.court-seek button,
+.court-adjust button:not(.link) {
+  flex: 1 1 0;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  background: var(--soft);
+  padding: 4px;
+  min-height: 40px;
+  font-size: 13px;
+}
+.court-edit [aria-pressed='true'] {
+  color: var(--lime);
+  border-color: var(--lime);
+}
+.court-edit .court-seek input {
+  width: min(35%, 150px);
+  padding: 7px;
+}
+.court-adjust {
+  justify-content: center;
+  gap: 9px;
+}
+.court-adjust button:not(.link) {
+  min-width: 40px;
+  font-size: 17px;
+}
+.court-adjust > span {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  background: #000;
+}
+.court-adjust canvas {
+  width: 100%;
+  height: 100%;
+}
+.court-adjust > span::before,
+.court-adjust > span::after {
+  content: '';
+  position: absolute;
+  inset: 50% 0 auto;
+  height: 1px;
+  background: #c0f65a;
+  box-shadow: 0 0 2px black;
+}
+.court-adjust > span::after {
+  transform: rotate(90deg);
+}

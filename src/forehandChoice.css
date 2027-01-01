@@ -1,0 +1,73 @@
+.forehand-choice {
+  container-type: inline-size;
+  width: 100%;
+  min-width: 0;
+  color: #d2e4e6;
+}
+.forehand-choice .fh-content {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px 16px;
+  padding: 8px 13px;
+  background: #102327;
+  border-radius: 12px;
+}
+.forehand-choice .fh-switch {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.forehand-choice .fh-switch span {
+  padding-right: 10px;
+  white-space: nowrap;
+}
+.forehand-choice .fh-switch button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #c2d6d9;
+  background: #09181e;
+  font-size: 14px;
+  font-weight: 650;
+  border: 1px solid #354e54;
+  border-radius: 8px;
+  padding: 0 16px;
+  min-height: 40px;
+  white-space: nowrap;
+}
+.forehand-choice .fh-switch button:hover {
+  border-color: #8ac0b7;
+}
+.forehand-choice .fh-switch button[aria-pressed='true'] {
+  color: #acffee;
+  background: #1d443c;
+  border-color: #5aa89c;
+}
+.forehand-choice .fh-switch button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 1px;
+}
+.forehand-choice .fh-content p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #b9d2d3;
+}
+@container (max-width: 545px) {
+  .forehand-choice .fh-switch {
+    flex: 1 0 100%;
+  }
+  .forehand-choice .fh-switch button {
+    flex: 1;
+    padding: 0 4px;
+  }
+  .forehand-choice .fh-content {
+    padding: 8px 10px;
+  }
+  .forehand-choice .fh-content p {
+    font-size: 13px;
+  }
+}

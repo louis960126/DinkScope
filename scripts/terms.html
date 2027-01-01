@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; media-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'"
+    />
+    <title>DinkScope｜台灣球場用語與教練口令</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #0c2826;
+        --green: #115d4b;
+        --line: #d6dfd7;
+        --lime: #c4f761;
+        --muted: #49615c;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f8faf5;
+        color: var(--ink);
+        font:
+          16px/1.65 system-ui,
+          'Microsoft JhengHei',
+          sans-serif;
+      }
+      main,
+      header,
+      footer {
+        width: min(100% - 40px, 960px);
+        margin: auto;
+      }
+      .top {
+        background: #0b2524;
+        color: white;
+      }
+      .brand,
+      .nav,
+      .actions,
+      .cue,
+      .label {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .brand {
+        padding: 21px 0 19px;
+        font:
+          bold 22px Arial,
+          sans-serif;
+        border-bottom: 1px solid #36534f;
+      }
+      .brand svg {
+        width: 32px;
+      }
+      .brand small {
+        font: 500 13px system-ui;
+        margin-left: auto;
+        color: #c4d7d3;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(34px, 5.4vw, 58px);
+        line-height: 1.22;
+        letter-spacing: -0.045em;
+      }
+      h1 span {
+        color: var(--lime);
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr 220px;
+        gap: 32px;
+        align-items: center;
+        padding: 38px 0 41px;
+      }
+      .hero p {
+        color: #ccded9;
+        max-width: 36em;
+        margin: 15px 0 24px;
+      }
+      .court {
+        position: relative;
+        isolation: isolate;
+        transform: rotate(-5deg);
+        margin-right: 14px;
+      }
+      .court svg {
+        display: block;
+        width: 100%;
+        overflow: visible;
+      }
+      button,
+      input,
+      a {
+        font: inherit;
+      }
+      button,
+      a {
+        touch-action: manipulation;
+      }
+      button,
+      .nav a {
+        cursor: pointer;
+        display: inline-flex;
+        gap: 9px;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        font-size: 15px;
+        font-weight: 650;
+        text-align: left;
+        text-decoration: none;
+        padding: 9px 15px;
+        border: 1px solid transparent;
+        border-radius: 11px;
+        background: #e3f1e5;
+        color: #115841;
+      }
+      button:hover,
+      .nav a:hover {
+        background: #d5ecbd;
+        color: var(--ink);
+      }
+      button:focus-visible,
+      a:focus-visible,
+      input:focus-visible {
+        outline: 3px solid #ef852d;
+        outline-offset: 3px;
+      }
+      .top button {
+        background: var(--lime);
+        color: var(--ink);
+      }
+      .nav a {
+        color: white;
+        border-color: #52716a;
+        background: transparent;
+      }
+      button[i],
+      i {
+        flex: none;
+      }
+      button i {
+        width: 0;
+        height: 0;
+        border-left: 10px solid;
+        border-bottom: 6px solid transparent;
+        border-top: 6px solid transparent;
+      }
+      button[aria-pressed='true'] {
+        background: #0a5b47;
+        color: white;
+      }
+      .top button[aria-pressed='true'] {
+        background: #fff;
+        color: var(--ink);
+      }
+      button[aria-pressed='true'] i {
+        width: 11px;
+        height: 11px;
+        border: 0;
+        background: currentColor;
+      }
+      section {
+        padding: 36px 0 12px;
+      }
+      h2 {
+        font-size: 25px;
+        line-height: 1.35;
+      }
+      section > p,
+      .label,
+      footer {
+        color: var(--muted);
+        font-size: 15px;
+      }
+      section > p {
+        margin: 6px 0 20px;
+      }
+      article {
+        display: grid;
+        grid-template-columns: 30% 1fr;
+        gap: 20px;
+        padding: 20px 0;
+        border-top: 1px solid var(--line);
+      }
+      h3 {
+        font-size: 19px;
+        line-height: 1.42;
+      }
+      .was {
+        font-size: 14px;
+        color: #536562;
+        display: block;
+        margin-bottom: 5px;
+      }
+      .was:before {
+        content: '原用語　';
+        color: #657770;
+      }
+      article button {
+        margin-top: 10px;
+      }
+      #library {
+        border-top: 2px solid var(--ink);
+        scroll-margin: 10px;
+        margin-top: 15px;
+      }
+      #filters {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin: 14px 0;
+      }
+      #filters button {
+        font-size: 14px;
+        border: 1px solid #c4d2ca;
+        background: transparent;
+        color: var(--ink);
+        padding: 8px 13px;
+      }
+      #filters button[aria-pressed='true'] {
+        background: var(--ink);
+        color: white;
+      }
+      .actions {
+        align-items: stretch;
+      }
+      input {
+        border: 1px solid #b3c6bd;
+        background: #fff;
+        min-width: 0;
+        max-width: 100%;
+        border-radius: 11px;
+        padding: 10px 14px;
+        color: var(--ink);
+        flex: 1;
+      }
+      #hits {
+        min-height: 24px;
+      }
+      .label {
+        justify-content: space-between;
+        margin: 14px 0 8px;
+        gap: 6px;
+      }
+      #list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+      }
+      .cue {
+        padding: 12px 14px;
+        background: white;
+        border: 1px solid var(--line);
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        color: var(--ink);
+        gap: 11px;
+      }
+      .cue small {
+        margin-left: auto;
+        flex: none;
+        opacity: 0.84;
+      }
+      .cue i {
+        margin-right: 4px;
+      }
+      #now {
+        background: var(--lime);
+        color: var(--ink);
+        font-size: 15px;
+        position: sticky;
+        bottom: 10px;
+        border: 1px solid #97c950;
+        z-index: 2;
+        padding: 10px 13px;
+        align-items: center;
+        justify-content: space-between;
+        display: flex;
+        gap: 10px;
+        border-radius: 14px;
+        margin: 12px auto 0;
+        max-width: 520px;
+        box-shadow: 0 7px 16px #0c30241c;
+      }
+      #now[hidden] {
+        display: none;
+      }
+      #stop {
+        background: var(--ink);
+        color: white;
+        flex: none;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        margin-top: 34px;
+        padding: 24px 0 44px;
+      }
+      footer p {
+        margin-bottom: 12px;
+      }
+      a {
+        color: var(--green);
+        text-underline-offset: 4px;
+      }
+      @media (max-width: 680px) {
+        main,
+        header,
+        footer {
+          width: calc(100% - 32px);
+        }
+        .court {
+          display: none;
+        }
+        .hero,
+        article,
+        #list {
+          grid-template-columns: 1fr;
+        }
+        .hero {
+          padding: 30px 0;
+        }
+        .hero p {
+          margin: 12px 0 18px;
+        }
+        article {
+          gap: 8px;
+          padding: 17px 0;
+        }
+        h2 {
+          font-size: 22px;
+        }
+        .brand {
+          font-size: 20px;
+          gap: 8px;
+        }
+        .brand small {
+          font-size: 12px;
+        }
+        #filters {
+          gap: 6px;
+        }
+        #filters button {
+          padding: 7px 10px;
+        }
+        .nav {
+          gap: 8px;
+        }
+        .nav button,
+        .nav a {
+          font-size: 14px;
+          padding: 8px 10px;
+        }
+        .actions input {
+          flex: 1 0 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top">
+      <header>
+        <div class="brand">@@LOGO@@ DinkScope<small>@@VERSION@@　台灣華語</small></div>
+        <div class="hero">
+          <div>
+            <h1>從<span>拉拍</span>開始，<br />聽懂每一句提醒。</h1>
+            <p>正手拉拍太高，手要放低。丁克球拉拍太大，左右擺幅就縮小。戴上耳機，聽聽兩句有什麼不同。</p>
+            <div class="nav">
+              <button id="sample"><i></i>試聽兩句</button><a href="#library">找 82 句教練口令 ↓</a>
+            </div>
+          </div>
+          <div class="court" aria-hidden="true">
+            <svg viewBox="0 0 180 215" fill="none">
+              <path d="M16 8H164V207H16z" fill="#12473f" stroke="#49897a" stroke-width="2" />
+              <path d="M16 74H164V141H16z" fill="#246452" />
+              <path d="M16 74H164M16 141H164M90 8V74M90 141V207" stroke="#72af93" stroke-width="2" />
+              <path d="M9 107H171" stroke="#d5e6db" stroke-width="4" />
+              <path
+                d="M30 178Q91 185 124 44"
+                stroke="#c4f761"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-dasharray="3 7"
+              />
+              <circle cx="124" cy="43" r="18" fill="#c4f761" />
+              <path
+                d="M121 33h.1m-8 10h.1m19-2h.1m-10 10h.1"
+                stroke="#457738"
+                stroke-width="5"
+                stroke-linecap="round"
+              />
+              <circle cx="29" cy="178" r="6" stroke="#c4f761" stroke-width="3" />
+            </svg>
+          </div>
+        </div>
+      </header>
+    </div>
+    <main>
+      <section>
+        <h2>球場上怎麼說</h2>
+        <p>
+          四拍跟練喊「拉拍、擊球、送拍、回位」。送拍指擊球後順勢往前上方隨揮。丁克球動作小，第三拍喊「輕推」。
+        </p>
+        <p>對照原用語和現在的說法。按綠色按鈕，試聽 App 實際播放的提醒。</p>
+        @@CHANGES@@
+      </section>
+      <section id="library">
+        <h2>教練口令試聽</h2>
+        <p>只想聽某個動作，可以選分類或搜尋。練球時會依動作播放需要的提醒。</p>
+        <div id="filters" role="group" aria-label="口令分類"></div>
+        <div class="actions">
+          <input type="search" id="q" aria-label="搜尋口令" placeholder="搜尋拉拍、放低、站穩…" /><button
+            id="play"
+          >
+            <i></i>依序播放
+          </button>
+        </div>
+        <div class="label">
+          <span id="hits" role="status"></span><a href="#library" id="clear">清除篩選</a>
+        </div>
+        <div id="list"></div>
+      </section>
+      <div id="now" hidden><b id="state" role="status"></b><button id="stop">停止</button></div>
+    </main>
+    <footer>
+      <p>
+        教練口令由 Gemini 3.8 Flash-Lite TTS 的 Leda
+        女聲預先合成。這一頁可離線播放，不開啟相機或麥克風。示範用語適用於指定的單人慢練，無法單靠手腕路徑判定發球是否合法。
+      </p>
+      <p>
+        用語參考<a
+          href="https://www.tksh.ntpc.edu.tw/uploads/1631663993328RKTithau.pdf#page=1"
+          target="_blank"
+          rel="noopener noreferrer"
+          >淡江高中匹克球課程</a
+        >、<a
+          href="https://pickleball.org.tw/wp-content/uploads/2022/10/fb9ca8fa921c7e069b40128ce3b55bcf.pdf#page=2"
+          target="_blank"
+          rel="noopener noreferrer"
+          >中華民國匹克球協會教材</a
+        >和<a href="https://www.ctpf.org.tw/blog/pickleball-rules/" target="_blank" rel="noopener noreferrer"
+          >中華民國匹克球總會規則說明</a
+        >。開啟外部教材需要網路。
+      </p>
+    </footer>
+    <script>
+      const {sets,labels,sounds,times}=@@DATA@@
+      const el=id=>document.getElementById(id),audio=new Audio()
+      let category=-1, shown=[], token=0, timer, active
+      function pressed(button,value){button.setAttribute('aria-pressed',String(value))}
+      function stop(){
+       token++;clearTimeout(timer);audio.onended=null;audio.pause()
+       if(active)pressed(active,false)
+       document.querySelectorAll('[data-cue]').forEach(b=>pressed(b,false))
+       active=undefined;el('now').hidden=true
+      }
+      function play(button,keys){
+       const toggle=button===active;stop()
+       if(!keys.length||toggle)return
+       active=button;pressed(button,true)
+       const current=token
+       function begin(i){
+         if(current!==token)return
+         if(i>=keys.length){stop();return}
+         const key=keys[i]
+         document.querySelectorAll('[data-cue]').forEach(b=>pressed(b,b.dataset.cue===key))
+         el('now').hidden=false;el('state').textContent=(keys.length>1?(i+1)+' / '+keys.length+'　':'')+labels[key]
+         audio.onended=()=>{if(current===token)timer=setTimeout(()=>begin(i+1),340)}
+         audio.src=sounds[key];audio.play().catch(()=>{if(current===token){stop();el('now').hidden=false;el('state').textContent='播放失敗，請再按一次。'}})
+       }
+       begin(0)
+      }
+      function bind(b,key){b.dataset.cue=key;pressed(b,false);b.onclick=()=>play(b,[key])}
+      document.querySelectorAll('[data-cue]').forEach(b=>bind(b,b.dataset.cue))
+      function filter(){
+       stop()
+       const q=el('q').value.trim().replace(/[，、！？。\s]/g,'')
+       shown=(category<0?sets.flatMap(s=>s[1]):sets[category][1]).filter(id=>labels[id].replace(/[，、！？。\s]/g,'').includes(q))
+       el('list').replaceChildren()
+       for(const key of shown){
+        const b=document.createElement('button');b.className='cue';bind(b,key)
+        const sec=document.createElement('small');sec.textContent=times[key]+' 秒'
+        b.append(document.createElement('i'),labels[key],sec);el('list').append(b)
+       }
+       Array.from(el('filters').children).forEach((b,i)=>pressed(b,category===i-1))
+       el('hits').textContent=shown.length?'共 '+shown.length+' 句':'找不到口令，請換個字或清除篩選。'
+       el('play').disabled=!shown.length
+      }
+      for(const [i,title] of ['全部',...sets.map(s=>s[0])].entries()){
+       const b=document.createElement('button');b.textContent=title;b.onclick=()=>{category=i-1;filter()};el('filters').append(b)
+      }
+      el('q').oninput=filter
+      el('clear').onclick=()=>{category=-1;el('q').value='';filter()}
+      el('play').onclick=()=>play(el('play'),shown)
+      el('sample').onclick=()=>play(el('sample'),['foreLow','dinkSmall'])
+      el('stop').onclick=stop
+      document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()})
+      document.addEventListener('keydown',e=>{if(e.key==='Escape')stop()})
+      window.addEventListener('pagehide',stop)
+      filter()
+    </script>
+  </body>
+</html>

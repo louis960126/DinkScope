@@ -1,0 +1,388 @@
+{
+  "result": {
+    "format": "doubles",
+    "corners": [
+      {
+        "x": 0.3902281797439188,
+        "y": 0.17824368672642987
+      },
+      {
+        "x": 0.5941659791132312,
+        "y": 0.17624491152197921
+      },
+      {
+        "x": 0.8073103911213447,
+        "y": 0.7538733189447907
+      },
+      {
+        "x": 0.1950653898881676,
+        "y": 0.758220447362369
+      }
+    ],
+    "start": 0,
+    "end": 2475.833333,
+    "sourceDuration": 2475.833333,
+    "width": 640,
+    "height": 360,
+    "mode": "發球掃描 · WebCodecs",
+    "frames": 14855,
+    "skipped": 10502,
+    "autoCourt": true,
+    "autoFormat": false,
+    "speed": false,
+    "points": [],
+    "events": [],
+    "speeds": [],
+    "lineups": []
+  },
+  "guide": {
+    "marks": [
+      {
+        "time": 112.25,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 148.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 171.517,
+        "end": "near",
+        "relation": -0.24
+      },
+      {
+        "time": 198.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 230.417,
+        "end": "far",
+        "relation": -0.955
+      },
+      {
+        "time": 244.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 268.35,
+        "end": "near",
+        "relation": -0.387
+      },
+      {
+        "time": 279.85,
+        "end": "near",
+        "relation": 0.387
+      },
+      {
+        "time": 309.23,
+        "end": "near",
+        "relation": 1,
+        "uncertain": true
+      },
+      {
+        "time": 333.017,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 359.683,
+        "end": "far",
+        "relation": 0.287
+      },
+      {
+        "time": 390.25,
+        "end": "far",
+        "relation": -0.287
+      },
+      {
+        "time": 396.75,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 425.083,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 445.027,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 466.73,
+        "end": "near",
+        "relation": -0.311
+      },
+      {
+        "time": 491.027,
+        "end": "near",
+        "relation": 1,
+        "uncertain": true
+      },
+      {
+        "time": 528.583,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 548.517,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 566.75,
+        "end": "far",
+        "relation": -1
+      },
+      {
+        "time": 606.75,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 631.917,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 664.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 697.36,
+        "end": "near",
+        "relation": -1
+      },
+      {
+        "time": 727.083,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 851.25,
+        "end": "far",
+        "relation": 0.847
+      },
+      {
+        "time": 879.417,
+        "end": "far",
+        "relation": -1
+      },
+      {
+        "time": 906.35,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 922.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 952.23,
+        "end": "near",
+        "relation": 1
+      },
+      {
+        "time": 970.36,
+        "end": "near",
+        "relation": -0.526
+      },
+      {
+        "time": 994.417,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1015.683,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 1043.083,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 1068.75,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 1087.25,
+        "end": "far",
+        "relation": -1
+      },
+      {
+        "time": 1236.417,
+        "end": "far",
+        "relation": 0.843
+      },
+      {
+        "time": 1273.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1292.527,
+        "end": "near",
+        "relation": -1
+      },
+      {
+        "time": 1312.417,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1333.25,
+        "end": "far",
+        "relation": 0.707
+      },
+      {
+        "time": 1367.083,
+        "end": "far",
+        "relation": 0.941
+      },
+      {
+        "time": 1381.017,
+        "end": "far",
+        "relation": -0.85
+      },
+      {
+        "time": 1430.517,
+        "end": "far",
+        "relation": 0.85
+      },
+      {
+        "time": 1463.73,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1492.35,
+        "end": "near",
+        "relation": 0.591
+      },
+      {
+        "time": 1516.36,
+        "end": "near",
+        "relation": 0.591
+      },
+      {
+        "time": 1558.36,
+        "end": "near",
+        "relation": -0.711
+      },
+      {
+        "time": 1580.563,
+        "end": "near",
+        "relation": 0.711
+      },
+      {
+        "time": 1631.86,
+        "end": "near",
+        "relation": 0.724
+      },
+      {
+        "time": 1764.85,
+        "end": "near",
+        "relation": 0.724
+      },
+      {
+        "time": 1786.517,
+        "end": "near",
+        "relation": 0.289
+      },
+      {
+        "time": 1808.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1828.85,
+        "end": "far",
+        "relation": -1
+      },
+      {
+        "time": 1862.193,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 1890.73,
+        "end": "near",
+        "relation": -0.748
+      },
+      {
+        "time": 1934.85,
+        "end": "near",
+        "relation": 0.988
+      },
+      {
+        "time": 1962.183,
+        "end": "near",
+        "relation": 1
+      },
+      {
+        "time": 1982.36,
+        "end": "near",
+        "relation": 1
+      },
+      {
+        "time": 2006.75,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2045.583,
+        "end": "far",
+        "relation": 0.765
+      },
+      {
+        "time": 2065.75,
+        "end": "far",
+        "relation": -0.754
+      },
+      {
+        "time": 2105.917,
+        "end": "far",
+        "relation": 0.754
+      },
+      {
+        "time": 2219.25,
+        "end": "far",
+        "relation": 1
+      },
+      {
+        "time": 2241.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2272.683,
+        "end": "near",
+        "relation": -1
+      },
+      {
+        "time": 2374.397,
+        "end": "near",
+        "relation": 1
+      }
+    ],
+    "settings": {
+      "format": "doubles",
+      "firstNear": "A",
+      "target": 11,
+      "winBy": 2,
+      "bestOf": 3
+    }
+  }
+}

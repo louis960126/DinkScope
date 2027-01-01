@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DinkScope · 逐球核對實測</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        color-scheme: dark;
+        --bg: #0b1419;
+        --panel: #152229;
+        --edge: #2c4049;
+        --muted: #aec2ca;
+        --accent: #c5f26b;
+        --sand: #ffd18f;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: #f3f7f5;
+        font:
+          16px/1.65 'Microsoft JhengHei',
+          system-ui,
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      main {
+        max-width: 1100px;
+        padding: 22px clamp(12px, 3.5vw, 36px) 40px;
+        margin: auto;
+      }
+      header,
+      .row,
+      nav,
+      .key {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+      header {
+        border-bottom: 1px solid var(--edge);
+        padding-bottom: 15px;
+      }
+      header b {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        letter-spacing: 0.04em;
+        font-size: 19px;
+      }
+      header small,
+      .quiet,
+      small,
+      footer {
+        color: var(--muted);
+        font-size: 14px;
+      }
+      h1 {
+        font-size: clamp(27px, 4vw, 44px);
+        line-height: 1.3;
+        letter-spacing: 0.01em;
+        margin: 26px 0 10px;
+      }
+      h2 {
+        margin: 0;
+        font-size: 18px;
+      }
+      p {
+        margin: 8px 0;
+      }
+      em {
+        font-style: normal;
+        color: var(--accent);
+      }
+      nav {
+        justify-content: start;
+        margin: 22px 0 14px;
+        gap: 6px;
+      }
+      button,
+      select {
+        border: 1px solid var(--edge);
+        font: inherit;
+        font-size: 14px;
+        cursor: pointer;
+        background: #192931;
+        color: inherit;
+        border-radius: 10px;
+        min-height: 42px;
+        padding: 8px 14px;
+      }
+      button:hover,
+      select:hover {
+        border-color: #bdd6e1;
+      }
+      :focus-visible {
+        outline: 3px solid white;
+        outline-offset: 3px;
+      }
+      button:disabled {
+        opacity: 0.4;
+        cursor: auto;
+      }
+      nav button[aria-pressed='true'] {
+        background: var(--accent);
+        color: #132516;
+        font-weight: bold;
+      }
+      nav select {
+        margin-left: auto;
+      }
+      #stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+      }
+      #stats div,
+      section,
+      aside,
+      details {
+        border: 1px solid var(--edge);
+        border-radius: 16px;
+        background: var(--panel);
+        padding: 18px;
+      }
+      #stats b {
+        display: block;
+        font-size: clamp(25px, 3vw, 34px);
+        letter-spacing: 0.005em;
+        line-height: 1.35;
+      }
+      #stats b span {
+        font-weight: 400;
+        font-size: 17px;
+        color: var(--muted);
+      }
+      #stats div:nth-child(3) b {
+        color: var(--accent);
+      }
+      #story {
+        margin: 16px 0 20px;
+        color: #e2ecee;
+      }
+      #workspace {
+        display: grid;
+        grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr);
+        align-items: start;
+        gap: 14px;
+      }
+      #cells {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(39px, 1fr));
+        gap: 6px;
+        margin-top: 12px;
+      }
+      #cells b {
+        grid-column: 1/-1;
+        font-size: 14px;
+        color: var(--muted);
+        margin: 6px 0 0;
+      }
+      #cells button {
+        min-height: 36px;
+        padding: 4px 0;
+        border-radius: 7px;
+        font-size: 14px;
+        position: relative;
+      }
+      #cells button[aria-pressed='true'] {
+        outline: 2px solid #fff;
+        outline-offset: 1px;
+      }
+      .good {
+        background: #1b493e;
+        color: #bdffe2;
+      }
+      .miss {
+        background: #2c3b43;
+        color: #d0d8dd;
+      }
+      .wrong {
+        background: #612f34;
+        color: #ffd3d6;
+      }
+      .unsure {
+        background: #513f28;
+        color: var(--sand);
+      }
+      .key {
+        margin: 12px 0 0;
+        justify-content: flex-start;
+        gap: 6px;
+        font-size: 13px;
+      }
+      .key span,
+      #status {
+        border-radius: 6px;
+        padding: 2px 8px;
+      }
+      aside {
+        position: sticky;
+        top: 12px;
+        border-top: 3px solid var(--accent);
+      }
+      #status {
+        font-size: 14px;
+        display: inline-block;
+      }
+      #detail table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 10px 0;
+        font-size: 15px;
+      }
+      th,
+      td {
+        border-bottom: 1px solid var(--edge);
+        padding: 9px 0;
+        text-align: right;
+      }
+      th,
+      td:first-child {
+        font-weight: 400;
+        color: var(--muted);
+      }
+      td:first-child {
+        text-align: left;
+      }
+      #detail p {
+        font-size: 14px;
+        color: #e2ecee;
+      }
+      aside .row:last-child {
+        margin-top: 16px;
+      }
+      details {
+        margin-top: 16px;
+        font-size: 15px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 700;
+      }
+      footer {
+        margin: 22px 0;
+      }
+      a {
+        color: #bdedff;
+        text-underline-offset: 4px;
+      }
+      @media (max-width: 780px) {
+        #workspace {
+          grid-template-columns: 1fr;
+        }
+        aside {
+          position: static;
+          grid-row: 1;
+        }
+        #stats {
+          grid-template-columns: 1fr 1fr;
+          gap: 8px;
+        }
+        nav select {
+          margin-left: 0;
+        }
+        #stats div,
+        section,
+        aside,
+        details {
+          padding: 13px;
+        }
+        #cells {
+          grid-template-columns: repeat(auto-fill, minmax(34px, 1fr));
+        }
+        nav button {
+          padding: 7px 10px;
+          flex: 1;
+        }
+        nav select {
+          width: 100%;
+        }
+        header small {
+          font-size: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <b
+          ><svg width="28" height="28" viewBox="0 0 30 30" aria-hidden="true">
+            <circle cx="15" cy="15" r="14" fill="#c5f26b" />
+            <g fill="#193121">
+              <circle cx="15" cy="15" r="3" />
+              <circle cx="7" cy="9" r="2.5" />
+              <circle cx="18" cy="6" r="2.3" />
+              <circle cx="24" cy="15" r="2.4" />
+              <circle cx="18" cy="24" r="2.3" />
+              <circle cx="7" cy="21" r="2.5" />
+            </g></svg
+          >DinkScope</b
+        ><small>1.3.0　／　2026.12.20　／　離線實測</small>
+      </header>
+      <h1>發球自動找，勝方逐球核對</h1>
+      <p>
+        兩場完整轉播共 167 球。自動定位有 <em>163 球</em>對上發球時間。再核對局別和勝方，自動定位有
+        <em>130 球</em>相符，手動標四角有 <em>160 球</em>相符。
+      </p>
+      <p class="quiet">
+        這兩場用來開發程式。跨場地測試另用一支剪輯，比分推斷受漏球影響。App 預設只列發球時間和場端。
+      </p>
+      <nav aria-label="比較場次">
+        <button data-game="s">單打</button><button data-game="d">雙打</button
+        ><button data-game="holdout">混雙剪輯</button>
+        <select id="mode" aria-label="球場定位">
+          <option value="auto-">自動定位</option>
+          <option value="">手動標四角</option>
+        </select>
+      </nav>
+      <div id="stats"></div>
+      <p id="story"></p>
+      <div id="workspace">
+        <section>
+          <div class="row">
+            <h2>逐球檢查</h2>
+            <select id="filter" aria-label="篩選結果">
+              <option value="all">全部回合</option>
+              <option value="issue">勝方待查或判反</option>
+              <option value="server">發球方判反</option>
+              <option value="miss">未配對</option>
+              <option value="unsure">待查</option>
+              <option value="wrong">勝方判反</option>
+            </select>
+          </div>
+          <div class="key">
+            <span class="good">勝方相符</span><span class="wrong">勝方判反</span
+            ><span class="unsure">待查</span><span class="miss">未配對</span>
+          </div>
+          <div id="cells"></div>
+        </section>
+        <aside>
+          <div id="detail" aria-live="polite"></div>
+          <div class="row"><button id="prev">← 上一球</button><button id="next">下一球 →</button></div>
+        </aside>
+      </div>
+      <details open>
+        <summary>如何解讀這一組結果</summary>
+        <p id="explain"></p>
+        <p class="quiet" id="extra"></p>
+      </details>
+      <details>
+        <summary>核對方法與限制</summary>
+        <p>
+          完整轉播移除音訊，遮掉計分圖層和場邊計分屏。以每秒 6 格處理，單雙打由使用者指定。開局近端為 A
+          隊，發球得分制，先得 11 分且領先 1
+          分，三局兩勝。時間取目測發球時刻或第一個可見動作，官方紀錄提供勝方和局別。
+        </p>
+        <p>
+          時間配對採前後 3
+          秒的容許範圍，每球最多配一次，保留順序。完整比賽的主指標還要求局別相同。色格依參考順序，配對時不參考隊名、勝方或比分。分母包含未配對與無建議的回合。混雙剪輯用人工標記的近遠端，勝方不明的球不算判反。
+        </p>
+        <p>
+          單打、雙打用過來調整程式。混雙剪輯也用來檢查動作訊號，先存下預測再開啟人工標記。樣本很少，結果無法代表其他比賽。正式計分仍須人員逐球確認。
+        </p>
+      </details>
+      <footer>
+        原片及核對來源　<a
+          href="https://archive.org/details/full-ly-hoa-ng-nam-vs-phu-c-huy-nh-asia-open-pickleball-championship-2026"
+          >單打影片</a
+        >
+        · <a href="https://ph.baseline.live/matches/63051df7-d04e-42d2-9ead-917bc249f080">單打紀錄</a> ·
+        <a
+          href="https://archive.org/details/full-ly-hoa-ng-nam-nick-khampi-vs-quang-duo-ng-harsh-asia-open-pickleball-championship-2026"
+          >雙打影片</a
+        >
+        · <a href="https://my.baseline.live/matches/30770d5a-649e-42cb-ac24-5999c9cdd536">雙打紀錄</a> ·
+        <a
+          href="https://github.com/avilaroman/pickleball/tree/42828d998bc4f9396af5d786a7fa121e5928b447/VideoInput"
+          >混雙剪輯</a
+        ><br />本頁不含影片。只有點選來源時才需連網。
+      </footer>
+    </main>
+    <script>
+      const data = __SCAN_DATA__
+      const $ = (id) => document.getElementById(id)
+      const statusName = { good: '勝方相符', wrong: '勝方判反', miss: '未配對', unsure: '待查' }
+      const statusOf = (r) => (r.time == null ? 'miss' : r.ok == null ? 'unsure' : r.ok ? 'good' : 'wrong')
+      function team(x) {
+        return x === 'near' ? '近端' : x === 'far' ? '遠端' : x || '—'
+      }
+      function clock(t) {
+        if (t == null) return '—'
+        const n = Math.round(t * 10)
+        return (
+          String(Math.floor(n / 600)).padStart(2, '0') +
+          ':' +
+          String(Math.floor(n / 10) % 60).padStart(2, '0') +
+          '.' +
+          (n % 10)
+        )
+      }
+      const notes = {
+        'auto-s': [
+          '第 47 球的發球端判反，程式把決勝局開局從第 59 球延到第 68 球，後面的隊別也受影響。',
+          '若只看時間，100 球配對，其中 99 球場端相符。看過參考紀錄後，把第 47 筆改成近端再按順序試算，三局回到 11–5、1–11、5–11。此處上方統計仍是修正前的結果。',
+        ],
+        'auto-d': [
+          '程式找到 67 筆，官方紀錄有 66 球。多出的候選讓比分從第 12 球起失準，即使不少勝方仍能對上。',
+          '事後檢查發現 06:30.3 和 06:36.8 兩個相近的候選。略過前一筆，再按順序試算，兩局回到 4–11、6–11。請先回看片段，確認是否真的多出一筆。',
+        ],
+        s: [
+          '手動標四角後有 100 球的時間、局別及勝方都相符。第 31 球超出配對範圍。',
+          '若忽略時間，改按每局先後順序核對，101 球的勝方都相符。這是輔助檢查，沒有把超時的一球加進主成績。',
+        ],
+        d: [
+          '第 10 至 12 球不確定何時換成搭檔發球，計分試算停在第 10 球。另有 3 球時間超出範圍。',
+          '下載版練習簿使用此組資料。在 App 勾選連續比賽，篩選「勝方不明」，將第 12 筆改成「換搭檔發球」。三球會出現建議，匯入後仍須逐一確認。這是看過參考紀錄後的操作示範。',
+        ],
+        holdout: [
+          '16 段交換有 13 段可核對發球端，這 13 段都相符。另 3 段切入時已在對打。精華剪輯會跳過回合，無法從下一球可靠地推斷勝方。',
+          '在程式和人工都給出勝方的 11 球中，只有 6 球相符，5 球判反。同一批若一律猜近端會猜對 10 球。另有 1 球程式未判、1 球人工無法確認、3 球未配對。此測試刻意模擬誤用連續比賽功能。請保留預設的只看發球模式。',
+        ],
+      }
+      let game = 's',
+        view = [],
+        selected = 47
+      function draw() {
+        const clip = game === 'holdout'
+        $('mode').hidden = clip
+        document
+          .querySelectorAll('nav button')
+          .forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.game === game)))
+        const key = clip ? game : $('mode').value + game
+        const set = data.find((d) => d.key === key),
+          s = set.stats
+        $('stats').innerHTML = [
+          ['發球候選', s.detected],
+          ['配對成功', s.paired, s.refs],
+          ['勝方相符', s.winnerOK, s.refs],
+          ['勝方判反', s.wrong],
+        ]
+          .map(
+            ([a, v, t]) =>
+              '<div><small>' + a + '</small><b>' + v + (t ? '<span> / ' + t + '</span>' : '') + '</b></div>',
+          )
+          .join('')
+        $('story').textContent = notes[key][0]
+        $('explain').textContent = notes[key][1]
+        $('extra').textContent = set.extra.length
+          ? '未配上的候選時間包括 ' + set.extra.map((r) => clock(r.time)).join('、') + '。'
+          : '所有候選都找到對應片段。'
+        const f = $('filter').value
+        view = set.lines.filter(
+          (r) =>
+            f === 'all' ||
+            (f === 'server' && r.side === false) ||
+            (f === 'issue' ? statusOf(r) !== 'good' : statusOf(r) === f),
+        )
+        if (!view.some((r) => r.n === selected)) selected = view[0]?.n
+        let group = -1
+        $('cells').replaceChildren()
+        for (const r of view) {
+          if (group !== r.game) {
+            group = r.game
+            const h = document.createElement('b')
+            h.textContent = clip ? '剪輯順序' : '第 ' + group + ' 局'
+            $('cells').append(h)
+          }
+          const b = document.createElement('button')
+          b.textContent = r.n
+          b.className = statusOf(r)
+          b.setAttribute('aria-label', '第 ' + r.n + ' 球，' + statusName[b.className])
+          b.onclick = () => {
+            selected = r.n
+            detail()
+            if (innerWidth <= 780) document.querySelector('aside').scrollIntoView({ block: 'nearest' })
+          }
+          $('cells').append(b)
+        }
+        detail()
+      }
+      function detail() {
+        const i = view.findIndex((r) => r.n === selected),
+          r = view[i]
+        $('prev').disabled = i < 1
+        $('next').disabled = i < 0 || i === view.length - 1
+        document
+          .querySelectorAll('#cells button')
+          .forEach((b) => b.setAttribute('aria-pressed', String(+b.textContent === selected)))
+        if (!r) {
+          $('detail').textContent = '此條件下沒有回合。'
+          return
+        }
+        const k = statusOf(r)
+        const t = (a, b, c) => '<tr><td>' + a + '</td><td>' + b + '</td><td>' + c + '</td></tr>'
+        const why =
+          r.time == null
+            ? '在指定範圍內找不到對應候選。'
+            : !r.winner
+              ? '人工核對也無法確認這一球的勝方。'
+              : r.reason
+        $('detail').innerHTML =
+          '<div class="row"><h2>第 ' +
+          r.n +
+          ' 球</h2><span id="status" class="' +
+          k +
+          '">' +
+          statusName[k] +
+          '</span></div><table><tr><th></th><th>參考</th><th>程式</th></tr>' +
+          t('時間', clock(r.ref), clock(r.time)) +
+          t('發球', team(r.server), team(r.end) + (r.side === false ? '　⚠' : '')) +
+          t('勝方', team(r.winner), team(r.proposal)) +
+          '</table><p>' +
+          (r.side === false
+            ? '<strong style="color:var(--sand)">發球方判反。請一併核對前一球及後續換邊。</strong><br>'
+            : '') +
+          why +
+          '</p>' +
+          (r.time == null
+            ? ''
+            : '<small>候選第 ' +
+              r.estimated +
+              ' 筆　時間差 ' +
+              (r.delta > 0 ? '+' : '') +
+              r.delta.toFixed(2) +
+              ' 秒</small>')
+      }
+      function reset() {
+        $('filter').value = 'all'
+        selected = game === 's' ? ($('mode').value ? 47 : 31) : game === 'd' ? ($('mode').value ? 12 : 10) : 1
+        draw()
+      }
+      document.querySelectorAll('nav button').forEach(
+        (b) =>
+          (b.onclick = () => {
+            game = b.dataset.game
+            reset()
+          }),
+      )
+      $('mode').onchange = reset
+      $('filter').onchange = draw
+      for (const [k, v] of [
+        ['prev', -1],
+        ['next', 1],
+      ])
+        $(k).onclick = () => {
+          const r = view[view.findIndex((x) => x.n === selected) + v]
+          if (r) {
+            selected = r.n
+            detail()
+          }
+        }
+      draw()
+    </script>
+  </body>
+</html>

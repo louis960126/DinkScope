@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src blob:; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>DinkScope · 單打發球模型試用版</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#091519;color:#f1f7f4;font:16px/1.65 system-ui,"Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums;color-scheme:dark}
+main{max-width:990px;margin:auto;padding:22px clamp(14px,3vw,28px) 40px}
+header,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{padding-bottom:14px;border-bottom:1px solid #304147}header strong{font-size:21px;letter-spacing:.02em}
+header span,em{color:#c3ef76;font-style:normal}
+h1,h2,p{margin:0}h1{font-size:clamp(25px,4vw,36px);line-height:1.35;margin:20px 0 8px}h2{font-size:18px}
+small,#status,.caption{font-size:14px;color:#b1c6ca}
+button,.btn,select{border:1px solid #3c535c;padding:10px 14px;background:#203239;color:inherit;border-radius:10px;font:inherit;font-weight:650;cursor:pointer;min-height:44px}
+button:disabled{opacity:.52;cursor:default}
+button:not(:disabled):hover,.btn:hover{border-color:#c7f57f}
+:focus-visible,.btn:focus-within{outline:2px solid white;outline-offset:3px}
+#save,.btn{background:#c6f271;color:#142116;border-color:transparent}
+#file{position:absolute;width:1px;height:1px;opacity:0}
+.tools{margin:18px 0 10px;justify-content:start}
+#status{overflow-wrap:anywhere}
+video{display:block;max-height:48vh;width:100%;background:#030708;border-radius:14px;margin:14px auto}
+progress{width:100%;accent-color:#c6f271} [hidden]{display:none!important}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.cards div,section,aside{background:#142329;border:1px solid #2a4048;border-radius:16px;padding:18px}
+.cards b{display:block;color:#c3ef76;font-size:32px;line-height:1.3}.cards div:nth-child(2) b{color:#ffc783}
+.layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,1fr);gap:14px;align-items:start}
+aside{display:grid;gap:12px}select{font-size:14px}
+#entries{max-height:440px;overflow:auto;overscroll-behavior:contain}
+.entry{border-top:1px solid #32454e;padding-top:12px;margin-top:13px}
+.entry label{display:flex;gap:8px;align-items:center;margin:7px 0}
+.entry input{width:20px;height:20px;accent-color:#c6f271}
+.entry .time{font-weight:650;color:#c6e6f4}
+.entry small{display:block;margin-top:4px}
+#entries:empty:after{content:"這個分類沒有候選。";display:block;padding:12px 0;color:#b1c6ca}
+footer{margin-top:18px;border-top:1px solid #304147;padding-top:16px}
+footer strong{margin-right:12px;color:#d8ebee}
+@media(max-width:700px){.layout{grid-template-columns:1fr}.cards{gap:6px}.cards div{padding:12px 7px}.cards small{font-size:13px}.cards b{font-size:26px}section,aside{padding:14px}.tools{gap:6px}.tools>*{padding:9px;font-size:14px}}
+</style></head><body><main>
+<header><strong><em>◉</em> DinkScope</strong><span>單打模型試用版</span></header>
+<h1>核對發球在近端還是遠端</h1>
+<p class="caption">比較 1.3.0 原判讀與新模型。動作中斷時，模型會改看單格站位。請逐筆查看有差異的發球。</p>
+<div class="row tools"><label class="btn">選擇單打影片<input id="file" type="file" accept="video/*"></label><button id="run" disabled>開始比對</button><button id="cancel" hidden>取消掃描</button><button id="demo">載入範例</button></div>
+<div id="status" role="status"></div>
+<progress hidden id="progress" max="1" aria-label="掃描進度"></progress>
+<video controls playsinline muted hidden></video>
+<div id="results"><div class="cards">
+<div><small>發球候選</small><b id="total"></b></div>
+<div><small>判讀不同</small><b id="diff"></b></div>
+<div><small>模型未判</small><b id="abstained"></b></div></div>
+<div class="layout">
+<section><div class="row"><h2>逐球比對</h2><select id="filter" aria-label="篩選結果"><option value="diff">判讀不同</option><option value="abstained">模型未判</option><option value="all">全部發球</option></select></div><div id="entries"></div></section>
+<aside><h2>帶回 DinkScope</h2><p id="changes"></p><button id="save">匯出發球練習簿</button>
+<small>到「球員管理」選「從球員備份還原」。檔案不附影片，所有勝方仍待核對。要回看，請連結同一份原片。</small></aside>
+</div></div>
+<footer class="caption"><p><strong>測試範圍</strong>只用一場單打的第一局訓練。開發時看過同場後兩局的錯誤，效果仍需其他場地驗證。雙打、精華剪輯與自動計分不在本次測試範圍。</p>
+<p>建議使用電腦版 Chrome 或 Edge，選兩條底線都入鏡、長度 1 秒至 90 分鐘的 H.264 MP4。影片只在裝置上處理，關閉頁面即結束。</p></footer>
+</main><script>/*BUNDLE*/</script></body></html>

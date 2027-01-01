@@ -1,0 +1,31 @@
+.lc-setup .cue-volume,
+.tr-shell .cue-volume {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 12px;
+  color: #caddda;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 500;
+}
+.cue-volume span:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: #aeebd9;
+}
+.cue-volume input[type='range'] {
+  width: 100%;
+  margin: 0;
+  min-width: 0;
+  min-height: 38px;
+  padding: 0;
+  border: 0;
+  accent-color: #aee8d1;
+  background: transparent;
+  cursor: pointer;
+}
+.tr-samples .cue-volume {
+  max-width: 410px;
+  margin-bottom: 6px;
+}

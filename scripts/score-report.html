@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>DinkScope ｜ 完整轉播計分盲測</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--lime:#caff75;--ink:#f3f6f6;--dim:#b0bfc3;--line:#33434a;--plate:#142128;--sky:#89ceff;--orange:#ffac83;--dark:#0b1318}
+body{margin:0;background:var(--dark);color:var(--ink);font:16px/1.65 system-ui,"Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1060px;margin:auto;padding:0 30px 50px}
+header,.bar,.tabs,.between{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.between{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+header b{color:var(--lime);font-size:21px;letter-spacing:.02em}
+header i{display:inline-block;border:2px solid var(--lime);width:28px;height:18px;transform:skew(-14deg);vertical-align:middle;margin-right:10px;background:linear-gradient(90deg,transparent 45%,var(--lime) 45% 54%,transparent 54%)}
+h1{font-size:clamp(30px,4.3vw,48px);line-height:1.2;margin:32px 0 14px}
+h2{font-size:22px;margin:32px 0 12px}
+h3{font-size:18px;margin:0 0 7px}
+p{margin:8px 0;color:var(--dim)}
+b,summary{color:var(--ink)}
+small,.muted,footer{font-size:14px;color:var(--dim)}
+a{color:var(--sky);text-underline-offset:4px}
+.hero{font-size:18px;max-width:830px}
+.statrow,.duo{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr));margin:22px 0}
+.duo{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:10px}
+.stat,article,details{padding:20px;border-radius:15px;background:var(--plate);border:1px solid var(--line)}
+.stat strong{display:block;font-size:clamp(28px,3vw,37px);line-height:1.3;margin:5px 0;color:var(--lime)}
+.stat:first-child strong{color:var(--orange)}.stat:nth-child(2) strong{color:var(--sky)}
+.stat small{display:block}
+button,select{min-height:40px;background:#18272f;color:var(--ink);border:1px solid #4a5d65;border-radius:9px;padding:6px 13px;font:inherit;cursor:pointer}
+button[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#18251b;font-weight:bold}
+.tabs{gap:6px}.tabs button{min-width:78px}
+button:hover,button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid white;outline-offset:2px}
+#scores{font-size:20px;font-weight:bold;letter-spacing:.04em;color:var(--lime)}
+.teams{display:grid;grid-template-columns:1fr auto;gap:16px;margin:16px 0;align-items:center}
+.teams b{color:var(--lime)}
+.strip{display:flex;gap:3px;margin:7px 0 12px}
+.strip button{min-height:27px;border:none;border-radius:3px;flex:1;min-width:0;background:#50606a;padding:0}
+.strip button.ok,.dot.ok{background:#94ce64}.strip button.warn,.dot.warn{background:var(--orange)}
+.strip button.skip,.dot.skip{background:repeating-linear-gradient(135deg,#8a999f 0 2px,#3d4950 2px 4px)}
+.strip button.active{outline:2px solid white;outline-offset:2px;z-index:1}
+.dot{display:inline-block;width:11px;height:11px;border-radius:2px;background:#50606a;margin-right:5px}
+#focus{margin-top:18px;background:#0b171e;padding:15px;border-radius:10px}
+#focus span{color:var(--sky);font-weight:bold}
+#story{color:var(--dim);font-size:15px}
+#method{margin:16px 0}
+label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.scroll{overflow:auto;max-height:390px;border:1px solid var(--line);border-radius:10px;margin-top:12px}
+table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-size:14px}
+td,th{padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--dim);background:#192831;position:sticky;top:0}
+tr.chosen{background:#18353c}
+td.bad,.bad{color:var(--orange)}.good{color:var(--lime)}
+td button{font-size:14px;min-height:32px;padding:1px 9px}
+aside{border-left:3px solid var(--sky);padding-left:15px;margin:18px 0}
+summary{cursor:pointer;font-weight:bold}
+details{margin:12px 0}footer{border-top:1px solid var(--line);padding-top:16px;margin-top:22px}code{overflow-wrap:anywhere}
+@media(max-width:740px){body{font-size:15px}main{padding:0 15px 35px}.statrow,.duo,.teams{grid-template-columns:1fr}.stat,article,details{padding:14px}.statrow{gap:8px}.stat{display:grid;grid-template-columns:auto auto;gap:0 6px;align-items:center}.stat strong{justify-self:end;font-size:25px}.stat small{grid-column:1/-1}.tabs button{min-width:0;padding:6px 12px}.strip{gap:2px}.hero{font-size:16px}h2{font-size:20px}#scores{font-size:18px}#focus{padding:12px}.teams{gap:4px}select{max-width:100%}}
+</style>
+</head>
+<body>
+<main>
+<header><b><i aria-hidden="true"></i>DinkScope</b><small>1.2.0　／　2026.12.20</small></header>
+<h1>遮住比分，能靠影像算完一場嗎？</h1>
+<p class="hero">兩場完整轉播，合計 92 分 7 秒、5 局、167 個回合。<b>目前需要人工確認。</b>轉播切鏡會造成漏球和重複計算，雙打還得分清哪位隊員在發球。</p>
+<div class="statrow">
+<div class="stat"><b>App 自動判出勝方</b><strong>0 / 167</strong><small>追球流程未組成可判定的交換，無法估算判對率。</small></div>
+<div class="stat"><b>人工盲審判對勝方</b><strong>161 / 167</strong><small>按時間配對，2 球判錯，4 球超出時間窗。按順序核對為 165 球正確。</small></div>
+<div class="stat"><b>計分規則重算吻合</b><strong>167 / 167</strong><small>輸入官方逐球勝方，核對每球前後比分、場端及發球次序。</small></div>
+</div>
+<h2>逐球檢查</h2>
+<article>
+<div class="between">
+<div class="tabs"><button id="d" aria-pressed="true">雙打</button><button id="s" aria-pressed="false">單打</button></div>
+<small id="length"></small></div>
+<div class="teams"><div id="teams"></div><div><small>官方局分　A 在左</small><div id="scores"></div></div></div>
+<label>比對方法<select id="method"><option value="assisted">人工盲審 · 依時間</option><option value="ordinal">人工盲審 · 依回合順序</option><option value="automatic">實驗站位法 · 依時間</option></select></label>
+<div id="summary"></div><p id="story"></p>
+<div class="bar muted"><span><i class="dot ok"></i>勝方正確</span><span><i class="dot warn"></i>判反</span><span><i class="dot"></i>未知</span><span><i class="dot skip"></i>未配對</span></div>
+<div id="strips"></div>
+<small>每格代表一個官方回合。點選方格或下表編號，查看比分如何變化。</small>
+<div id="focus" aria-live="polite"></div>
+<div class="between" style="margin-top:16px">
+<label>顯示<select id="filter"><option value="all">全部回合</option><option value="issues">錯誤、未知或未配對</option><option value="points">有得分</option><option value="out">換發球隊</option></select></label><small id="count"></small>
+</div>
+<div class="scroll"><table><thead><tr><th>回合</th><th>局</th><th>時間</th><th>發球</th><th>官方勝方</th><th>預判勝方</th><th>官方比分</th><th>推算比分</th></tr></thead><tbody id="body"></tbody></table></div>
+</article>
+<h2>兩個容易看走眼的地方</h2>
+<div class="duo">
+<article><h3>雙打 · 一次換人，影響兩球</h3>
+<p>第 7 球發球時，轉播仍在重播。盲審以為 A 隊由原發球員續發，第 6 球就提早加成 1 比 0。官方紀錄顯示 A 隊換二發，第 7 球結束才得分。</p>
+<p>兩次誤判抵銷，終場比分完全相同。只核對最後一格會漏掉這個錯誤。</p><button id="jumpD">查看第 6 球</button></article>
+<article><h3>單打 · 中斷畫面也像一次發球</h3>
+<p>第 40 球後，主鏡拍到場內工作人員。實驗站位法誤認下一球換隊，少給 B 一分。後面還有一個鏡頭包含兩次發球。</p>
+<p>即使站位法在 99 個配對回合全都認對發球方，只有 39 個回合的局別及累計比分正確。</p><button id="jumpS">查看第 40 球</button></article>
+</div>
+<h2>四種測試如何分開</h2>
+<details open><summary>遮罩、時間與限制</summary>
+<p>兩支全場原片共 331,627 幀。遮罩版維持時長，轉為每秒 30 幀、640 × 360 像素，無聲音、字幕軌與原始檔案標籤。遮掉計分角標及側屏，轉場、特寫和大比分圖卡等非主鏡畫面以黑畫面代替。左上角標內部共 165,814 幀逐一解碼，最高像素值為零。</p>
+<p>僅保留 51,706 幀主鏡畫面，約占總時長 31%。有些發球被重播或遮罩蓋住。兩場來自同一場地，站位方法也使用這兩場設計，結果只代表這次開發測試。</p>
+<p>預測先封存再核對。時間配對限同一局，依順序一對一。參考時間須落在候選起點前 3 秒至終點後 2 秒之間。雙打人工標記採單一時刻，4 球超窗。回看原片後發現是參考時間偏差，主結果仍採原始標記。另按每局順序列出診斷數字。</p></details>
+<details><summary>追球、站位、人工及規則</summary>
+<p><b>App 追球</b>　預先指定四角、單雙打和主鏡。重用 App 解碼、追人、追球及交換判讀程式。單打找到 1 個候選擊球，雙打 12 個，兩場均無可判勝方的交換。</p>
+<p><b>實驗站位法</b>　事先指定換邊時間。程式依站位猜發球隊，並以後一球的發球隊推回前一球勝方。單打配對 99 球、判對 94 球。雙打配對 64 球、僅能判定 23 球，皆符合，遇到同隊換人時可能無從判斷。此方法仍在獨立腳本中。</p>
+<p><b>人工盲審</b>　檢視無聲遮罩畫面，合併或拆開主鏡段、排除走動，辨認發球隊，雙打再分辨發球者。若同隊換搭檔發球，上一球為接發方贏。若缺少下一次發球，假定局末由發球隊贏。使用後續畫面，限賽後回看。</p>
+<p><b>規則重算</b>　按本賽事的發球得分、三局兩勝、先得 11 分即勝。全場只輸入賽制、首發、開局場端和各球勝方，局間不手動歸零。167 個回合共 76 次得分、74 次換發球隊，另有 17 次同隊改二發。</p>
+</details>
+<details><summary>原轉播與賽事資料</summary>
+<p>2026 Fitgon Asian Open Pickleball Championship</p>
+<p><a href="https://archive.org/details/full-ly-hoa-ng-nam-vs-phu-c-huy-nh-asia-open-pickleball-championship-2026">單打全場轉播</a>　<a href="https://ph.baseline.live/matches/63051df7-d04e-42d2-9ead-917bc249f080">單打逐球紀錄</a></p>
+<p><a href="https://archive.org/details/full-ly-hoa-ng-nam-nick-khampi-vs-quang-duo-ng-harsh-asia-open-pickleball-championship-2026">雙打全場轉播</a>　<a href="https://my.baseline.live/matches/30770d5a-649e-42cb-ac24-5999c9cdd536">雙打逐球紀錄</a>　<a href="https://my.baseline.live/tournaments/6a815a5e-aa6d-4f0c-a76c-538194812a97/information">賽事規程</a></p>
+<p>預測封存清單 SHA-256<br><code>d8147410e34277abec990b530dac101e2017f8347048516700de773b10d8199f</code></p>
+</details>
+<footer>本頁可離線操作，未嵌入原片。時間為原轉播約略位置。比分均依開場近端 A、遠端 B 排列，換邊後沿用。逐球結果僅供這兩場比賽的計分測試。</footer>
+</main>
+<script>
+const data=/*DATA*/null
+const el=id=>document.getElementById(id)
+let index=1,focus=6
+const time=t=>[Math.floor(t/60),Math.floor(t%60)].map(n=>String(n).padStart(2,'0')).join('∶')
+const score=a=>a?a.join('–'):'—'
+const status=e=>!e?'skip':e.winnerCorrect===null?'':e.winnerCorrect?'ok':'warn'
+function change(i,n,method){
+ index=i;focus=n;el('method').value=method;el('filter').value='all';render()
+}
+function select(n){
+ focus=n;const row=data[index].rows[n-1],z=row[el('method').value]
+ const note=!z?'未配對，不判定對錯。':!z.winner?'無法確認勝方。':z.winnerCorrect?'勝方相符。':'勝方判反。'
+ const name=index?'第 '+row.serverNumber+' 發':'發球'
+ const actual=row.point?row.point+' 隊得分':row.sideOut?'換發球隊':'同隊改二發'
+ el('focus').innerHTML='<div class="between"><b>第 '+row.game+' 局　全場第 '+row.n+' 球　'+time(row.time)+'</b><div class="bar"><button id="prev" aria-label="上一球">←</button><button id="next" aria-label="下一球">→</button></div></div>'+
+ '<p>官方　'+row.server+' 隊'+name+'，'+row.winner+' 隊贏回合。'+actual+'，<span>'+score(row.scoreBefore)+' → '+score(row.scoreAfter)+'</span></p>'+
+ '<p>推算　'+(z?(z.winner?z.winner+' 隊勝':'待確認')+'，'+(z.score?'第 '+z.game+' 局 '+score(z.score):'暫停累計')+'。':'')+note+'</p>'
+ el('prev').disabled=n===1;el('next').disabled=n===data[index].rows.length
+ el('prev').onclick=()=>select(n-1);el('next').onclick=()=>select(n+1)
+ document.querySelectorAll('[data-n]').forEach(b=>{const active=+b.dataset.n===focus;b.classList.toggle(b.tagName==='TR'?'chosen':'active',active)})
+}
+function table(){
+ const m=el('method').value,f=el('filter').value
+ const rows=data[index].rows.filter(r=>f==='all'||(f==='out'&&r.sideOut)||(f==='points'&&r.point)||(f==='issues'&&(!r[m]?.winnerCorrect||!r[m]?.scoreCorrect||!r[m]?.serverCorrect)))
+ el('body').innerHTML=rows.map(r=>{
+  const x=r[m]
+  return '<tr data-n="'+r.n+'"><td><button data-row="'+r.n+'">'+r.n+'</button></td><td>'+r.game+'</td><td>'+time(r.time)+'</td><td>'+r.server+(index?' · '+r.serverNumber:'')+'</td><td>'+r.winner+'</td><td class="'+(x?.winnerCorrect?'good':'bad')+'">'+(x?x.winner||'未知':'未配對')+'</td><td>'+score(r.scoreAfter)+'</td><td class="'+(x?.scoreCorrect?'':'bad')+'">'+(x?.score&&x.game!==r.game?'局 '+x.game+'　':'')+score(x?.score)+'</td></tr>'
+ }).join('')
+ el('count').textContent=rows.length+' / '+data[index].rows.length+' 個回合'
+ document.querySelectorAll('[data-row]').forEach(b=>b.onclick=()=>select(+b.dataset.row))
+ select(focus)
+}
+function render(){
+ const a=data[index],m=el('method').value,s=a[m],mcount=a.rows.length
+ el('d').setAttribute('aria-pressed',String(index===1));el('s').setAttribute('aria-pressed',String(index===0))
+ el('length').textContent=(index?'41 分 16 秒':'50 分 51 秒')+'　／　'+mcount+' 回合'
+ el('teams').innerHTML=index?'<b>A</b>　Lý Hoàng Nam ／ Nicholas Khamphi<br><b>B</b>　Quang Duong ／ Harsh Rajesh Mehta':'<b>A</b>　Phúc Huỳnh<br><b>B</b>　Lý Hoàng Nam'
+ el('scores').textContent=a.games.map(g=>score(g.score)).join('　')
+ el('summary').innerHTML='<b>配對 '+s.paired+' 球　判對勝方 '+s.winnerCorrect+' 球　局別與比分吻合 '+s.scoreCorrect+' 球</b>'
+ el('story').textContent=m==='automatic'?'漏 '+s.missed+' 球，另有 '+s.extra+' 段多計。'+(index?'第 6 筆無法確認勝方，比分停在第一局 0 比 0。':'累計至第三局 6 比 7，未能判定完賽。'):m==='ordinal'?'盲審各局筆數與官方相同，依先後順序比對，忽略時間差。':index?'雙打有 4 球超出時間窗。切換「依回合順序」可查看這些球的勝方。':'單打三局都符合。第 74 段因切鏡，使用相鄰發球站位推測。'
+ el('strips').innerHTML=a.games.map(g=>'<small>第 '+g.game+' 局　'+g.rallies+' 球</small><div class="strip">'+a.rows.filter(r=>r.game===g.game).map(r=>'<button data-n="'+r.n+'" aria-label="第 '+r.n+' 球" title="第 '+r.n+' 球　'+time(r.time)+'" class="'+status(r[m])+'"></button>').join('')+'</div>').join('')
+ document.querySelectorAll('button[data-n]').forEach(b=>b.onclick=()=>select(+b.dataset.n))
+ table()
+}
+el('d').onclick=()=>change(1,6,el('method').value)
+el('s').onclick=()=>change(0,40,el('method').value)
+el('method').onchange=render;el('filter').onchange=table
+el('jumpD').onclick=()=>{change(1,6,'assisted');el('focus').scrollIntoView({block:'center'})}
+el('jumpS').onclick=()=>{change(0,40,'automatic');el('focus').scrollIntoView({block:'center'})}
+render()
+</script>
+</body>
+</html>

@@ -1,0 +1,330 @@
+{
+  "test": {
+    "text": "耳機試音，聽得清楚嗎？",
+    "hash": "f9f0dbf05c456c42d14f8ed0233e0b75040de361b6fa1c6ba9f63d9ff1524add"
+  },
+  "ready": {
+    "text": "預備姿勢，維持兩秒。",
+    "hash": "d4dc4845cb08e1071f400ed743ce182871a760c93d3c3b461dc2b3cbef18c25b"
+  },
+  "go": {
+    "text": "好，開始囉！",
+    "hash": "969ceb651a0e532ac9fc421d6b980c1eb29656949a966a62fbe48d4468cf9099"
+  },
+  "single": {
+    "text": "請一個人入鏡。",
+    "hash": "2b588a7270527bc766c394a0cbc8bbe05822e91dd84b1f343415d5acf3a4d600"
+  },
+  "upper": {
+    "text": "讓肩膀、手腕和腰部入鏡。",
+    "hash": "8b8ec828c0bfb116530dabb2fc6832a6e5806c5bb70ff9ed2b7c57fdcf5d59c4"
+  },
+  "leg": {
+    "text": "腰、膝蓋、腳踝都要入鏡。",
+    "hash": "2f2b8928feac2061b6b26479defdfe28bf7b924f012b7f88be6672af06df03c7"
+  },
+  "feet": {
+    "text": "退後一點，雙腳入鏡。",
+    "hash": "05c7a206f3e67a07307f9e3cf7cda8108ffdfb55bad609bae96cbc57f93097ae"
+  },
+  "closer": {
+    "text": "靠近鏡頭一點。",
+    "hash": "9b55392493f0beb029bc52d5bc36cf697a12f88510d62fc21ecb5e984794df09"
+  },
+  "raise": {
+    "text": "拿拍的手抬高一點。",
+    "hash": "943ff598f2dbab9c3e93c28a489249b21cc9803f1b95cbcfa880e77bcc8fe927"
+  },
+  "lower": {
+    "text": "拿拍的手放低一點。",
+    "hash": "223083b4cab973b92f87c6d569f24d762665486471c4c026aa644132c7d09063"
+  },
+  "bend": {
+    "text": "膝蓋再彎一點。",
+    "hash": "3991751da1de40cd214c2062bdee7d5e0c5ed3397529c425ca99f49502991f99"
+  },
+  "rise": {
+    "text": "稍微站高一點。",
+    "hash": "2a88052f18426afde0fd24068d4ba1a8935c82484976c566210f51c22364f1fd"
+  },
+  "wider": {
+    "text": "雙腳打開一點。",
+    "hash": "8fb295df31c37b4abaab7334b55a825c45a5d8bafa73410fb8f252572c71c369"
+  },
+  "narrow": {
+    "text": "雙腳靠近一點。",
+    "hash": "54c57a1478047a11a6f8097f59a24d1e54dc78c9b83636c6379a045bc617960f"
+  },
+  "good": {
+    "text": "很好，回到預備位置了。",
+    "hash": "4ab2e706253a2da4b8a339024113f9842bd41fbe53ae37fe4bdd47e56d117338"
+  },
+  "end": {
+    "text": "這組完成，休息一下。",
+    "hash": "713f5eae666f1f40f75d86c890df093f6c6a2dc400f11bef1cd126054d99855c"
+  },
+  "front": {
+    "text": "面向鏡頭。",
+    "hash": "13b10f2d7a0941efadf435d64120fe8f679987609feeab48a65b4a02a323d6ae"
+  },
+  "side": {
+    "text": "側身對著鏡頭。",
+    "hash": "0625e850870d2026fb36aa9217ff4a92b2e06b46cec5994c2e60e3011d602e43"
+  },
+  "lost": {
+    "text": "請回到鏡頭前。",
+    "hash": "aca83d1307733714727b351d50b83ff815aad5564c9e573b9347431fb4210c0c"
+  },
+  "startForm": {
+    "text": "一個人入鏡，先擺好預備姿勢。",
+    "hash": "923a0d0b87f665f0b3482638282bbc8df6864c2979664b0166236a6b39a6341a"
+  },
+  "foreStart": {
+    "text": "正手，放鬆肩膀再拉拍。",
+    "hash": "e2ffa4169be73a9734d92ee28704573d626d5530ac59621590d6c1dc3668c7b9"
+  },
+  "backStart": {
+    "text": "反手，拉拍過身體中線。",
+    "hash": "1138bb009afbe420b3c2adcc38597f7befa89854092d80bf7ee4ad36a5b47a7b"
+  },
+  "serveStart": {
+    "text": "下手發球，從低往上帶。",
+    "hash": "0b4c89147f7d579fea4ae9eab1d56279807301465e976142f71b5d139044550c"
+  },
+  "dinkStart": {
+    "text": "丁克球，輕輕推就好。",
+    "hash": "2e1765b8b9e69fca15be500eefef726bfa0afd1da725309374796347ca5a5d25"
+  },
+  "foreSide": {
+    "text": "從正手邊開始。",
+    "hash": "56d7211ec85bf69f1446f9b920f9006eec53643f66b531acd2bf3768a026814e"
+  },
+  "backSide": {
+    "text": "先把手移到反手邊。",
+    "hash": "5af4db42aab4d0a63af00a783ef76b2182800a7e10f98f363c61b959fdc32f38"
+  },
+  "foreLow": {
+    "text": "正手拉拍，再放低一點。",
+    "hash": "5fbc6507d8119fd9ea313d9c3dc7fb361c9aa27aafba92f750e83f42a1aeb641"
+  },
+  "backLow": {
+    "text": "反手拉拍，再放低一點。",
+    "hash": "304a6133e2bd59b972ac97f00dc7f474098091c6c73563bfa65136e7a82faf7c"
+  },
+  "foreLift": {
+    "text": "正手，往前上方送。",
+    "hash": "57ef37f89b854693f3bfdd9311f4bf4741585461a121cd972bd6accbad368f91"
+  },
+  "backLift": {
+    "text": "反手，往前上方送。",
+    "hash": "02948711fed709819e315809781ea0901ea4352feb43c0bb3e8f9fd62c4cd58b"
+  },
+  "serveLow": {
+    "text": "發球起手，再放低一點。",
+    "hash": "93490559e09738b56694a60146f7ec58fb76d55b2879dc379d4d250637db537a"
+  },
+  "serveLift": {
+    "text": "發球，手從低往上帶。",
+    "hash": "d1ec00e58f486ebd2f16995924d660d3acd050753d5f9ca31abe63674418b6eb"
+  },
+  "dinkSmall": {
+    "text": "丁克球，拉拍再小一點。",
+    "hash": "2e42a68b44c0131133c4ca2dbecf2090b7a093341a9c5d011e3af387d2a0910e"
+  },
+  "dinkLift": {
+    "text": "丁克球，輕輕往上送。",
+    "hash": "046990772c2ea7a7b09ddc04709ac7141d0719e37142665ab78df70af11d0c65"
+  },
+  "dinkFinish": {
+    "text": "丁克球，收拍別太高。",
+    "hash": "fa77f66b178764c49fd897236790b8fce8474e09c07d0f4e06cfb40f0efb856b"
+  },
+  "resetHand": {
+    "text": "揮完，手回到身前。",
+    "hash": "690ab7ab719c75508f336fae877ed4412ba2c24c06d4fe434a3623a51cde65b3"
+  },
+  "readyHigh": {
+    "text": "預備時，手再放低一點。",
+    "hash": "557539d0cc2d7fc9797b7280cb179a43ca28e142335da6f6dafb98fc02d6bfb8"
+  },
+  "readyLow": {
+    "text": "預備時，手抬到腰和胸之間。",
+    "hash": "b9507dc5b2d5b5341871965652a3a0a99d0342e508da2e3bde3f1e6353aa827a"
+  },
+  "centerHand": {
+    "text": "預備時，手移回正中間。",
+    "hash": "7133dd9eb7f401a5dd672d967568753a87eb589e5a5ac9c7ace150c739a765de"
+  },
+  "niceSwing": {
+    "text": "這一拍，手腕有到位。",
+    "hash": "1d35142dd9516ae6d412fd7d2d90d2c86df1d610af3ce6579baa6f8221d8af69"
+  },
+  "slowSwing": {
+    "text": "放慢一點，再試一次。",
+    "hash": "da2e9e89b5d440bf5ec1fe2c2dbee03a326973578e42e05d3b793d8543d2b7f7"
+  },
+  "bothHips": {
+    "text": "雙肩和腰部都要入鏡。",
+    "hash": "82301aa5d7cae6ec929d4cad04dde8240d08bbe85e9e3f5ab6fc6dea6e3a5a2a"
+  },
+  "backDinkStart": {
+    "text": "反手丁克，輕輕往上推。",
+    "hash": "8bc0c1abc0a7449e66d353c00d47d6fb748cab454a48c3fc36b748edc54c0a23"
+  },
+  "backDinkSide": {
+    "text": "反手丁克，從反手邊輕推。",
+    "hash": "d6e286e84c01704829ac111d617fb6e52fba7de289b4469ee1cb80bd5d508586"
+  },
+  "dinkSide": {
+    "text": "正手丁克，從正手邊輕推。",
+    "hash": "88c0fd4091dd98fbdbd6ae3ab5975ecf2a2aec992835d827ec496dd2352297b2"
+  },
+  "fiveStart": {
+    "text": "這組練五拍，先擺好預備姿勢。",
+    "hash": "96b82ade647085057f0dd9261d336a57e3118a2d1979b4d1d9d5fe68022e3c1f"
+  },
+  "fiveDone": {
+    "text": "五拍完成，休息一下。",
+    "hash": "ac0c2b40512612c5a4ac5df3f2af7784c116d8486d0b24e67b92475a382b1898"
+  },
+  "lostSwing": {
+    "text": "這一拍沒看清楚，再試一次。",
+    "hash": "8add7b3fd6c149948c036b3fca01c6f25aa83c0402f3ac2ff818155f3c416dc9"
+  },
+  "slowCamera": {
+    "text": "畫面太慢，請先關閉其他程式。",
+    "hash": "bfaedd911d3f0fa7f77b6be707ad9cc5fc9630bab7c8aa1a3d55d29e57e172b1"
+  },
+  "holdStill": {
+    "text": "先停穩，再揮拍。",
+    "hash": "90f44efef87d7c64ce8683551207af57c0a13f09fb7b1470147694f3f6c1c8c2"
+  },
+  "stanceStart": {
+    "text": "練丁克，先讓全身入鏡。",
+    "hash": "c5ccd8de3a7da5a81aa0d4727d167d1351c019f9b33123bd3120573e248ffe4f"
+  },
+  "stanceFive": {
+    "text": "這組練五拍，全身入鏡。",
+    "hash": "802859d506d4287b1734798c1c2680145f3d91f7da628563413ba15359773372"
+  },
+  "feetReady": {
+    "text": "雙腳打開，跟肩膀差不多寬。",
+    "hash": "9f6cfbd018b79c5f671b3a3fa73e0e3b27fb312b52116bf3053f3dbde4caba2c"
+  },
+  "feetNarrow": {
+    "text": "站得太開了，收一點。",
+    "hash": "e97b93092dad142b8f2c749adaa682e0613bfdd0c62c048db676e76da89c6d85"
+  },
+  "feetFrame": {
+    "text": "退後一點，讓雙腳入鏡。",
+    "hash": "60c7f82ab0a88167cd74fdf3cf3f48f160ebce7668d371a0ff74c6de8ae19925"
+  },
+  "feetFront": {
+    "text": "先面向鏡頭，雙腳站穩。",
+    "hash": "60be44e6dbdbeb71313e94c3123316c75d573a46e3cbc1b4814737f32f902112"
+  },
+  "recovered": {
+    "text": "這一拍有調整，很棒。",
+    "hash": "abab7a031ed8f0a8ecbefd7448e9b74d3b74f6dd0ea0350ee7dc1c6397a25adc"
+  },
+  "matchLow": {
+    "text": "這次拉拍，手有放低了。",
+    "hash": "7748c612453da59c2c02209f6cffc0f71c8f932042f1bb05633dd84098b79ef0"
+  },
+  "guidedStart": {
+    "text": "這組五拍，聽到口令再揮拍。",
+    "hash": "40b1223a0f39ddc7bf172cbde9f910cb8095a4bc7beabee9ea10c0c6cf9f891b"
+  },
+  "guidedFull": {
+    "text": "先站穩，雙腳也要入鏡。",
+    "hash": "1612e2714a2b0cac9f0cf4cee1804b0e8f6e30ec00a9ee4e65c976cb1c1ab5e5"
+  },
+  "oneFore": {
+    "text": "第一拍，正手。",
+    "hash": "ebcd17a346707bd8ad45cb1f3bc9f61f56216cf536c3127c12ff496063732521"
+  },
+  "oneBack": {
+    "text": "第一拍，反手。",
+    "hash": "df61ea97f86b1f6cf9aadc29c841120cf8845981235eb53028f0866c23a929f8"
+  },
+  "oneServe": {
+    "text": "第一拍，下手發球。",
+    "hash": "50b34947e88162f3f9ad6aec6576a46820d280b24291086188a5e29c68913444"
+  },
+  "oneDink": {
+    "text": "第一拍，正手丁克。",
+    "hash": "9629053bd63017b0b9b0f5df27b73d47a6bd309333b83e49452933f82681a016"
+  },
+  "oneReverse": {
+    "text": "第一拍，反手丁克。",
+    "hash": "d4483498ef30789a58b00e220dd83aaa710fbd184fb2fdc5daf90d6c51a30a78"
+  },
+  "countTwo": {
+    "text": "第二拍，來囉。",
+    "hash": "f53836de8e6bb273d9236f4a445956b94dfe621357c5e44ee9c6c562b61ef32b"
+  },
+  "countThree": {
+    "text": "第三拍，繼續。",
+    "hash": "bfc6e8beb280d1244b022c8e5bebc438cd7859b89600251d4ab097883c2a07de"
+  },
+  "countFour": {
+    "text": "第四拍，穩穩來。",
+    "hash": "8c88aab5d2d2ec5b0e7ab3c443eb18babb10e6963179d35805a16499683c7666"
+  },
+  "countFive": {
+    "text": "第五拍，加油。",
+    "hash": "906f6197520ae96e0526cb6fb8167dd4ed8c7a34a4908d0f57e99e560081f9d9"
+  },
+  "lastTip": {
+    "text": "下一組，試著這樣調整。",
+    "hash": "85503df282801bbc027297b50b23b69b4657c1654e945606c560a8ca916b0e71"
+  },
+  "fiveClean": {
+    "text": "五拍完成，手腕都有到位。",
+    "hash": "cf1382f2942b4408ee42d535547fcc40a6a87c483740be96666a4139fbba235e"
+  },
+  "timedOut": {
+    "text": "時間到了，先休息一下。",
+    "hash": "de0789274837b0eafc38a0238d6286816446826f9d259fdcd7c95b2566826e90"
+  },
+  "remindPace": {
+    "text": "先回到身前，等口令。",
+    "hash": "8047381c7bf85e0efd712c82f27ae4e9a6c3875784f8dbf61492b1b0c459f2ac"
+  },
+  "againPace": {
+    "text": "再來一次，聽到口令再出手。",
+    "hash": "3d78a375d7ea609392a6cabe45a701e4a5f55f4490feff076525a53ba9ea8453"
+  },
+  "turnTogether": {
+    "text": "拉拍時，肩膀跟髖部一起轉。",
+    "hash": "b40ace70b2b357802d8656563507e83bcb1105a59f9c8396600759142e89cc9e"
+  },
+  "turnFore": {
+    "text": "正手，沒拿拍的肩膀朝前。",
+    "hash": "d9350317737eefd023e9ab605bff6f0450d057ab5ce47ecfe3311cd97422ad8e"
+  },
+  "turnBack": {
+    "text": "反手，拿拍的肩膀朝前。",
+    "hash": "85d8b05403dc1fa116cc4a546c7e7c3e224454810ab0716ff793ab9ab0831fdf"
+  },
+  "turnHip": {
+    "text": "轉肩時，髖部也跟著轉。",
+    "hash": "2d53fe043f2ba37bb28f24094556081b24f5e0e95ed828dc4186469c95afb4af"
+  },
+  "turnServe": {
+    "text": "發球時，讓髖部帶動揮拍。",
+    "hash": "0e2a433788f0f54d0fa81f8853da5d0028b158a93e125bae83d1059a2edd6455"
+  },
+  "turnDink": {
+    "text": "丁克球，轉身幅度小一點。",
+    "hash": "72553750699756eaa0b83ed4e1422433fe2f790543c8bda8dcbbfb71f0407ed8"
+  },
+  "turnThrough": {
+    "text": "送拍時，身體順勢轉回來。",
+    "hash": "713b6c76f71a2ae705acf84aa3410e47f88858438808fabb01b385484ff4496f"
+  },
+  "quietDink": {
+    "text": "輕輕推，身體保持穩定。",
+    "hash": "4e6427970753feb3eb13646af9f52143c25dd2eaf5b613600abc648e17576d45"
+  }
+}

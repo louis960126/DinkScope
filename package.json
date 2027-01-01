@@ -1,0 +1,89 @@
+{
+  "name": "dinkscope",
+  "productName": "DinkScope",
+  "version": "1.19.0",
+  "private": true,
+  "license": "MIT",
+  "description": "匹克球揮拍示範、台灣華語四拍跟練與離線比賽分析",
+  "type": "module",
+  "main": "desktop/main.cjs",
+  "overrides": {
+    "app-builder-lib": {
+      "semver": "7.8.6",
+      "minimatch@10.2.6": "11.0.19",
+      "minimatch@9.0.9": "11.0.19"
+    },
+    "tar": "8.1.10"
+  },
+  "build": {
+    "appId": "app.dinkscope.coach",
+    "directories": {
+      "output": "release"
+    },
+    "extraFiles": [
+      {
+        "from": "release/store/FFmpeg-Electron-45.8.2-source.zip",
+        "to": "FFmpeg-Electron-45.8.2-source.zip"
+      },
+      {
+        "from": "release/store/FFmpeg-Electron-45.8.2-source.zip.sha256",
+        "to": "FFmpeg-Electron-45.8.2-source.zip.sha256"
+      }
+    ],
+    "files": [
+      "dist/**/*",
+      "desktop/main.cjs",
+      "!node_modules/**/*"
+    ],
+    "npmRebuild": false,
+    "win": {
+      "icon": "art/icon.ico",
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "deleteAppDataOnUninstall": false
+    }
+  },
+  "scripts": {
+    "dev": "node scripts/assets.mjs && vite",
+    "build": "node scripts/assets.mjs && tsc --noEmit && vite build && node scripts/offline.mjs",
+    "preview": "vite preview",
+    "test": "tsx --test tests/*.test.ts",
+    "smoke": "node tests/smoke.mjs",
+    "mobile": "npm run build && cap sync",
+    "windows": "node scripts/check-windows.mjs && npm run build && electron-builder --win nsis --x64 --publish never"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.7.1",
+    "@capacitor/app": "8.1.2",
+    "@capacitor/core": "8.7.1",
+    "@capacitor/filesystem": "8.1.6",
+    "@capacitor/ios": "8.7.1",
+    "@capacitor/share": "8.0.3",
+    "@mediapipe/tasks-vision": "1.5.0",
+    "idb": "8.0.4",
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.7.1",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "playwright": "1.66.1",
+    "png-to-ico": "3.0.2",
+    "prettier": "3.10.3",
+    "sharp": "0.35.6",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3",
+    "vite": "8.4.4"
+  }
+}

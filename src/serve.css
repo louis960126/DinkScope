@@ -1,0 +1,65 @@
+.mx-serves > summary {
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.mx-serves > div {
+  margin-top: 14px;
+}
+.mx-serves select {
+  max-width: 100%;
+  min-width: 0;
+}
+.mx-serves label {
+  min-width: 0;
+}
+.serve-tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.serve-tiles div {
+  font-size: 0.8rem;
+  text-align: center;
+  padding: 10px 2px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #0e181d;
+  color: #c8d8d9;
+}
+.serve-tiles b {
+  display: block;
+  color: #c4f45f;
+  font-size: 1.4rem;
+}
+.serve-tiles div:nth-child(2) b {
+  color: #ffce90;
+}
+.serve-mark {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+.serve-mark summary {
+  cursor: pointer;
+  font-size: 0.86rem;
+  color: var(--accent);
+  padding: 9px 0;
+}
+.serve-mark .mx-jump {
+  width: auto;
+  min-height: 42px;
+}
+.serve-mark > small {
+  display: block;
+  margin: 3px 0;
+}
+.serve-mark label {
+  display: block;
+}
+.serve-mark select {
+  display: block;
+  width: 100%;
+}
+.mx-serves > div > .between select {
+  width: auto;
+}

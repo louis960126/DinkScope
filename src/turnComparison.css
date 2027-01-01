@@ -1,0 +1,94 @@
+.tc {
+  display: grid;
+  gap: 7px;
+  border: 1px solid #315055;
+  border-radius: 14px;
+  background: #0c1c23;
+  padding: 10px;
+  margin: 0 0 12px;
+}
+.tc-key {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  font-size: 13px;
+}
+.tc-key b {
+  color: #d9f5f3;
+  margin-right: auto;
+}
+.tc-key span {
+  color: #77f5e6;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.tc-key span:last-child {
+  color: #ffc27d;
+}
+.tc-key span::before {
+  content: '';
+  display: inline-block;
+  width: 14px;
+  height: 3px;
+  background: currentColor;
+  border-radius: 4px;
+}
+.tc-pair {
+  display: grid;
+  grid-template-columns: minmax(38px, 0.56fr) repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+}
+.tc-pair strong {
+  color: #c7efdd;
+  font-size: 12px;
+  text-align: center;
+  line-height: 1.55;
+}
+.tc-pair > button,
+.tc-pair > div {
+  display: grid;
+  justify-items: center;
+  min-width: 0;
+  text-align: center;
+  font-weight: 500;
+  border: 1px solid transparent;
+  padding: 4px 0;
+  line-height: 1.5;
+  font-size: 12px;
+  color: #e1f6f2;
+}
+.tc-pair > button {
+  background: #132f38;
+  border-radius: 10px;
+  color: #b8faff;
+  border-color: #396368;
+}
+.tc-pair > button:is(:focus-visible, :hover, [aria-current]) {
+  border-color: #82fbd5;
+  background: #16423e;
+}
+.tc time {
+  white-space: nowrap;
+}
+.tc-pair svg {
+  display: block;
+  width: 100%;
+  max-width: 78px;
+  max-height: 78px;
+}
+.tc-other {
+  border-top: 1px dashed #746481;
+  padding-top: 5px;
+}
+.tc-other strong,
+.tc-other > div {
+  color: #edccff;
+}
+.tc small {
+  color: #b7cdd0;
+  line-height: 1.5;
+}

@@ -1,0 +1,4 @@
+{
+ "name":"DinkScope 匹克球分析室","short_name":"DinkScope","display":"standalone","lang":"zh-Hant-TW","start_url":"./","scope":"./","theme_color":"#0b1014","background_color":"#0b1014",
+ "icons":[{"src":"icon-192.png","type":"image/png","sizes":"192x192"},{"src":"icon-512.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}]
+}

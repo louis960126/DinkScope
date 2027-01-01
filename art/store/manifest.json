@@ -1,0 +1,52 @@
+{
+  "renderer": "159.0.8154.112",
+  "inputs": {
+    "art/player.png": "06f0762003ddf42f0120973e0081424cee817da89ed5e6e71d642f09c7eb4e6e",
+    "public/mark.svg": "c21c7ad9d2efd19fea144e62dce47333ebe08a01ec46c6f4216255bba5023418"
+  },
+  "output": [
+    {
+      "filename": "google-play-feature-zh-TW.png",
+      "width": 1024,
+      "height": 500,
+      "channels": 3,
+      "bytes": 588811,
+      "titleContrastFloor": 11.31,
+      "sha256": "902c76fe334d86786d7d0d66c219f4c92d73385a8b76881258a014a618121c51"
+    },
+    {
+      "filename": "google-play-icon.png",
+      "width": 512,
+      "height": 512,
+      "channels": 4,
+      "bytes": 14960,
+      "sha256": "63e33d7e4ed62783a975b2a84a07c4e1b53c3e77a07fc63502884d2b0c6016d2"
+    },
+    {
+      "filename": "microsoft-store-poster-zh-TW.png",
+      "width": 720,
+      "height": 1080,
+      "channels": 3,
+      "bytes": 774616,
+      "titleContrastFloor": 7.95,
+      "sha256": "f9394ca7931107832bab02fcd2ed9c6dea26d2885a4ecdb46d56c569bd83267f"
+    },
+    {
+      "filename": "microsoft-store-box-zh-TW.png",
+      "width": 1080,
+      "height": 1080,
+      "channels": 3,
+      "bytes": 1195677,
+      "titleContrastFloor": 7.62,
+      "sha256": "2f5c5acc1485480c857e17d0dadb5b008388b9ad17dd0a3d681e575ef0433ada"
+    },
+    {
+      "filename": "microsoft-store-tile.png",
+      "width": 300,
+      "height": 300,
+      "channels": 4,
+      "bytes": 7930,
+      "sha256": "a900587ac549ea5dd6d1a328c6dbf30137a287054904976b33dea8794d58adad"
+    }
+  ]
+}

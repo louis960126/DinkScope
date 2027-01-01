@@ -1,0 +1,558 @@
+{
+  "result": {
+    "format": "singles",
+    "corners": [
+      {
+        "x": 0.3912385676875245,
+        "y": 0.1753128652245701
+      },
+      {
+        "x": 0.5945351321767336,
+        "y": 0.1768744196629764
+      },
+      {
+        "x": 0.807739023110012,
+        "y": 0.7542409976572928
+      },
+      {
+        "x": 0.19579929246922384,
+        "y": 0.7566876373122357
+      }
+    ],
+    "start": 0,
+    "end": 3051.3,
+    "sourceDuration": 3051.3,
+    "width": 640,
+    "height": 360,
+    "mode": "發球掃描 · WebCodecs",
+    "frames": 18308,
+    "skipped": 12818,
+    "autoCourt": true,
+    "autoFormat": false,
+    "speed": false,
+    "points": [],
+    "events": [],
+    "speeds": [],
+    "lineups": []
+  },
+  "guide": {
+    "marks": [
+      {
+        "time": 34.73,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 50.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 68.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 86.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 110.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 125.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 153.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 171.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 186.397,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 265.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 281.85,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 297.85,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 318.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 340.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 369.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 403.183,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 420.85,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 436.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 461.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 489.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 515.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 535.183,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 556.85,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 582.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 606.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 621.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 651.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 672.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 694.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 720.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 750.917,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 780.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 802.183,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 844.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 994.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1007.183,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1024.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1046.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1066.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1096.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1186.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1202.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1220.85,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1244.017,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1268.517,
+        "end": "near",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 1288.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1312.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1336.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1375.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1402.397,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1426.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1437.917,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1466.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1489.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1591.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1603.897,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1622.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1644.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1783.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1799.183,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1815.397,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1829.183,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1846.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1870.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1899.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 1926.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 1958.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2057.23,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2074.017,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2088.25,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2113.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2128.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2152.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2180.683,
+        "end": "far",
+        "relation": 0,
+        "uncertain": true
+      },
+      {
+        "time": 2200.017,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2296.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2311.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2327.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2347.35,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2445.23,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2458.397,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2473.017,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2523.917,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2538.85,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2552.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2579.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2600.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2617.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2635.183,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2665.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2690.683,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2712.683,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2735.517,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2760.85,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2784.017,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2845.75,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2866.517,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 2890.35,
+        "end": "near",
+        "relation": 0
+      },
+      {
+        "time": 2916.85,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 3018.017,
+        "end": "far",
+        "relation": 0
+      },
+      {
+        "time": 3039.183,
+        "end": "near",
+        "relation": 0
+      }
+    ],
+    "settings": {
+      "format": "singles",
+      "firstNear": "A",
+      "target": 11,
+      "winBy": 2,
+      "bestOf": 3
+    }
+  }
+}
