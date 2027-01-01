@@ -1,5 +1,9 @@
 # DinkScope ｜ 匹克球影片分析
 
+**[⬇ 下載 Android 試用版 APK（28.9 MB）](https://github.com/louis960126/DinkScope/releases/download/v1.19.0/DinkScope-1.19.0-android.apk)**　·　[安裝說明與檔案校驗](https://github.com/louis960126/DinkScope/releases/tag/v1.19.0)
+
+支援 Android 7.0 以上。用手機點上方連結，下載後開啟 APK 即可安裝。這是使用測試簽章的 1.19.0 公開試用版，更新前建議先[備份](docs/backup.md)。
+
 **匯入一段比賽，從發球、落地到接發逐拍回看。** DinkScope 在裝置上追蹤球員和球路，提供繁體中文操作介面、台灣華語四拍跟練，以及練習影片的手腕與肩髖動作比對。
 
 DinkScope is a local-first pickleball video analysis app for reviewing rallies, player positioning and stroke mechanics. The interface is in Traditional Chinese. Practice cues are in Taiwanese Mandarin.
