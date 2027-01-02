@@ -2,7 +2,7 @@
 
 **[⬇ 下載 Android 試用版 APK（28.9 MB）](https://github.com/louis960126/DinkScope/releases/download/v1.19.0/DinkScope-1.19.0-android.apk)**　·　[安裝說明與檔案校驗](https://github.com/louis960126/DinkScope/releases/tag/v1.19.0)
 
-支援 Android 7.0 以上。用手機點上方連結，下載後開啟 APK 即可安裝。這是使用測試簽章的 1.19.0 公開試用版，更新前建議先[備份](docs/backup.md)。
+**Android 7.0 以上**可直接用手機下載。開啟 `DinkScope-1.19.0-android.apk`，依系統提示安裝即可。這是已用測試憑證簽署的公開試用版，安裝時不需要電腦或開發工具。更新前建議先[備份資料](docs/backup.md)。
 
 **匯入一段比賽，從發球、落地到接發逐拍回看。** DinkScope 在裝置上追蹤球員和球路，提供繁體中文操作介面、台灣華語四拍跟練，以及練習影片的手腕與肩髖動作比對。
 
@@ -22,9 +22,18 @@ DinkScope is a local-first pickleball video analysis app for reviewing rallies, 
 
 目前版本為 **1.19.0**。即時相機帶練已暫停，四拍按固定節奏播放。影片在本機處理，執行分析及播放口令都不需雲端 API 金鑰。[隱私說明](docs/privacy.md) · [備份與換機](docs/backup.md)
 
+## 各平台
+
+| 平台 | 如何使用 | 開發文件 |
+| --- | --- | --- |
+| Android | [下載 1.19.0 公開試用版](https://github.com/louis960126/DinkScope/releases/tag/v1.19.0)，適用於 Android 7.0 以上 | [自行建置與測試](docs/android.md) |
+| 瀏覽器 | 從原始碼啟動網頁版，在 Chrome 或 Edge 開啟 | [在電腦執行](#在電腦執行) |
+| iPhone / iPad | 目前提供原始碼，尚未完成模擬器與實機驗證 | [用 Mac 和 Xcode 建置](docs/ios.md) |
+| Windows | 目前提供原始碼，可自行封裝桌面版 | [Windows x64 封裝](docs/windows.md) |
+
 ## 在電腦執行
 
-使用 Node.js 24 或更新版本及 npm。在專案根目錄執行以下指令。首次安裝需要網路。
+以下步驟供自行執行網頁版或參與開發的人使用。請先安裝 Node.js 24 或更新版本及 npm。下載並解壓縮原始碼，或用 Git 複製專案後，在含有 `package.json` 的資料夾執行以下指令。首次安裝套件需要網路。
 
 ```sh
 npm ci
@@ -41,16 +50,7 @@ npm run preview -- --host 127.0.0.1
 
 使用 Chrome 或 Edge 完整載入一次後即可測試離線操作。網頁建置輸出在 `dist/`，部署時請使用 HTTPS。只開發網頁或手機版時，可在安裝前設定環境變數 `ELECTRON_SKIP_BINARY_DOWNLOAD=1`。
 
-## 各平台
-
-| 平台 | 建置方式 | 目前狀態 |
-| --- | --- | --- |
-| 瀏覽器 | React、TypeScript、Vite、MediaPipe | 已測試 Chrome 離線分析與練習 |
-| Android | [JDK 21、SDK 36 與 Gradle](docs/android.md) | 1.19.0 測試版已在 ASUS 手機安裝並啟動 |
-| iPhone / iPad | [macOS、Xcode 與 Capacitor](docs/ios.md) | 已附原生專案，尚未驗證 Apple 實機 |
-| Windows | [Electron 封裝及相依套件](docs/windows.md) | 需另外準備 Windows 發行檔 |
-
-`npm run mobile` 會建置網頁並同步 Android 與 iOS 專案。首次安裝到自己的手機時，請使用自己的開發簽章。
+自行開發手機版時，執行 `npm run mobile` 可建置網頁並同步 Android 與 iOS 專案。簽章與裝置測試步驟請見上方各平台的開發文件。
 
 ## 專案導覽
 
@@ -65,4 +65,4 @@ npm run preview -- --host 127.0.0.1
 
 ## 授權
 
-自有程式碼和說明文件採用 [MIT 授權](LICENSE)。第三方程式、模型、品牌、圖像與語音請見 [NOTICE.md](NOTICE.md) 及[第三方聲明](public/notices.txt)。本儲存庫不含私人影片、簽章金鑰或安裝檔。
+自有程式碼和說明文件採用 [MIT 授權](LICENSE)。第三方程式、模型、品牌、圖像與語音請見 [NOTICE.md](NOTICE.md) 及[第三方聲明](public/notices.txt)。原始碼不含私人影片、簽章金鑰或安裝檔。Android 試用版 APK 另放在 [GitHub Releases](https://github.com/louis960126/DinkScope/releases/tag/v1.19.0)。

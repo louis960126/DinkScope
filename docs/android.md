@@ -1,12 +1,22 @@
-# DinkScope Android 建置與安裝驗收
+# DinkScope Android 安裝與建置
 
-DinkScope 1.19.0 內測版的 `versionCode` 為 24。下列檔名與步驟供建置及驗收使用，實際執行結果依該次測試紀錄為準。
+## 在手機安裝試用版
 
-專案本機的 `.tools` 有 JDK 21、Android SDK 36 與 35、Gradle 快取和專用 Android 16 AVD，均排除於原始碼壓縮檔。使用其他電腦時，先依 [Android 官方工具](https://developer.android.com/studio)安裝所需套件並設定 `JAVA_HOME`、`ANDROID_HOME`。使用 SDK Platform 36、Build Tools 36.0.0、Platform Tools 及 Gradle Wrapper。
+1. 用 Android 7.0 以上的手機開啟 [GitHub 發布頁](https://github.com/louis960126/DinkScope/releases/tag/v1.19.0)，點選「下載 Android 試用版 APK」。
+2. 開啟下載的 `DinkScope-1.19.0-android.apk`，依系統提示安裝。這個檔案已使用測試簽章，無需連接電腦或自行簽章。
+3. 開啟 DinkScope，依照[第一次使用](../README.md#第一次使用)匯入比賽影片或開始四拍跟練。
 
-## Windows 重新建置
+若手機已有舊版，請先[備份資料](backup.md)。不同簽章的版本可能無法直接覆蓋安裝。
 
-根目錄用 PowerShell 7.4 或以上版本。使用 Node.js 24 或更新版本。全新環境需能連線取得 npm、Gradle 及 AndroidX 套件。
+## 在 Windows 從原始碼建置
+
+以下步驟供開發與測試使用。DinkScope 1.19.0 的 `versionCode` 為 24。
+
+1. 安裝 PowerShell 7.4 以上、Node.js 24 以上、npm 和 JDK 21。
+2. 使用 [Android 開發工具](https://developer.android.com/studio)安裝 Android SDK Platform 36、Build Tools 36.0.0 和 Platform Tools。
+3. 將 `JAVA_HOME` 設為 JDK 目錄，`ANDROID_HOME` 設為 Android SDK 目錄。專案附有 Gradle Wrapper，首次建置需連網下載相依套件。
+
+在專案根目錄開啟 PowerShell，執行以下指令。
 
 ```powershell
 npm.cmd ci
@@ -25,7 +35,7 @@ npm.cmd test
 
 ## 原生測試
 
-在測試機開啟 USB 偵錯並確認裝置序號。只操作選定的測試機。建議用獨立的模擬器。以下為已安裝工具環境的範例，先設定 `ANDROID_SERIAL`。
+以下指令使用上一步建置的 `-test.apk`。請選用獨立的模擬器，或在測試手機上啟用 USB 偵錯。確認裝置序號後，將 `ANDROID_SERIAL` 設為該序號。
 
 ```powershell
 if (!$env:ANDROID_SERIAL) { throw 'Select one test device' }

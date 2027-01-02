@@ -45,6 +45,6 @@
 ## 驗證與重跑
 
 - 直接執行 `node scripts/ball-summary.mjs` 可由[逐格狀態](ball-checks.csv)核對[統計](ball-results.json)與權重雜湊，產生離線報告及 CSV。T、F、M 分別代表正確、誤標、漏標。U 為未定、U+ 為未定但有標記。CSV 的 probe 在 PPA 為資料夾及影格，d11 為原影格編號，其他為零起算的取樣序號。
-- 僅在保有研究素材的原工作區可完整重訓。使用 Python 3.12、NumPy 2.3.5、SciPy 1.16.2、OpenCV 4.12、scikit-learn 1.7.2、OMP_NUM_THREADS=2 及專案 Node 相依套件。執行 `python scripts/ball-prep.py .work/corpus/single-fit.json` 和 `python scripts/ball-fit.py`，後者會重寫權重。擬合與校準不讀測試組。
+- 完整重訓需另備原始研究影片、標註及訓練清單。這些素材未隨原始碼提供。使用 Python 3.12、NumPy 2.3.5、SciPy 1.16.2、OpenCV 4.12、scikit-learn 1.7.2、OMP_NUM_THREADS=2 及專案 Node 相依套件。執行 `python scripts/ball-prep.py .work/corpus/single-fit.json` 和 `python scripts/ball-fit.py`，後者會重寫權重。擬合與校準不讀測試組。
 - 在 `.work/corpus` 準備各組本機媒體及標註後，執行 `python scripts/ball-compare.py ppa ppa2 ppa2full aopc doubles fiesta40 tustin35 944593 1032572 d11`，再以相同參數執行 `scripts/ball-report.py`。核對輸出 checks.csv 和 result.json。媒體、完整標註與私有建置環境沒有隨包重發。
 - 測試用 train-m1-r1 前 200 格以 30 fps 轉成 H.264 MP4，左上遮罩相同。Chrome 及 Windows 安裝包逐四格取樣，50 格中 49 格可評，不先跑原追蹤，27 正確、22 漏標、0 誤標。Android 16 模擬器單打和雙打各九次跳轉，六個不同時間，顯示影格均正確。單打三個不同時間出現提示，誤差低於原始 1920 寬的 4 像素。雙打不顯示。模擬器無法代表所有手機，iOS 僅同步專案。
